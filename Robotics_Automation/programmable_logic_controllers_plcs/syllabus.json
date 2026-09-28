@@ -1,0 +1,797 @@
+{
+  "topic": "Programmable Logic Controllers (PLCs)",
+  "topic_slug": "programmable_logic_controllers_plcs",
+  "generated_at": "2026-09-27T04:37:26.569307",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Industrial Automation and PLCs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "History and Evolution of Programmable Logic Controllers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Relay Logic Systems and Their Limitations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PLC vs PC-Based Control vs Distributed Control Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PLC vs PAC (Programmable Automation Controller)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Major PLC Manufacturers and Platform Ecosystems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industries and Applications Using PLCs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regulatory Bodies and Industry Standards Overview"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "PLC Hardware Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Central Processing Unit (CPU) Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Power Supply Units and Sizing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modular, Compact, and Rack-Based PLC Designs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital and Analog Input Modules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital, Analog, Relay, and Transistor Output Modules"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Communication and Expansion Modules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Memory Types and Organization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Backplanes and Chassis Configuration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "PLC Scan Cycle and Processing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The PLC Scan Cycle Explained"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Input Scan, Program Execution, and Output Scan Phases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scan Time and Its Impact on Control Performance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Watchdog Timers and Fault Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interrupts and Immediate I/O Updates"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Synchronous vs Asynchronous Execution Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Number Systems and Data Representation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Binary Number System Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Octal and Hexadecimal Number Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Binary Coded Decimal (BCD)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Boolean Logic and Truth Tables"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bit, Byte, Word, and Double Word Data Types"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integer, Floating Point, and String Data Types"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Signed vs Unsigned Number Representation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "IEC 61131-3 Programming Languages",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Overview of the IEC 61131-3 Standard"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ladder Diagram (LD) Language"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Function Block Diagram (FBD) Language"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Structured Text (ST) Language"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Instruction List (IL) Language"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sequential Function Chart (SFC) Language"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Ladder Logic Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Contacts, Coils, and Basic Rungs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Normally Open and Normally Closed Logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Series and Parallel Rung Logic"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Latching and Unlatching (Set/Reset) Instructions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "On-Delay, Off-Delay, and Retentive Timers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Up, Down, and Up/Down Counters"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Comparison Instructions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Math and Arithmetic Instructions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Intermediate and Advanced Ladder Logic",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Move and Copy Instructions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Jump, Label, and Subroutine Instructions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Master Control Relay Instructions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Indirect and Indexed Addressing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Arrays and User-Defined Data Structures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bit Shift and Sequencer Instructions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Modular Program Organization Units"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Structured Text and Function Block Programming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structured Text Syntax and Control Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Loops and Conditional Statements in Structured Text"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Creating and Using User-Defined Function Blocks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Encapsulation and Reusable Code Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sequential Function Chart Design Patterns"
+        },
+        {
+          "item_index": 6,
+          "item_title": "State Machine Programming Techniques"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Input/Output (I/O) Systems and Wiring",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discrete I/O Wiring Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sourcing vs Sinking Configurations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analog Signal Types and Scaling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Distributed I/O and Remote I/O Racks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Intrinsically Safe I/O for Hazardous Locations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "I/O Addressing Conventions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Signal Conditioning and Isolation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Sensors and Field Devices",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inductive and Capacitive Proximity Sensors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Photoelectric Sensors and Configurations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Limit Switches and Mechanical Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pressure, Temperature, Flow, and Level Sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Incremental and Absolute Encoders"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Basic Machine Vision Sensor Integration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor Selection Criteria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Motor Control and Drives",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Motor Starters, Contactors, and Overloads"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Variable Frequency Drive Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Integrating Variable Frequency Drives with PLCs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Servo Motor Control Basics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stepper Motor Control Basics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Soft Starters and Motor Protection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Industrial Networking and Communication Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Serial Communication Using RS-232 and RS-485"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Modbus RTU and Modbus TCP"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EtherNet/IP Fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PROFIBUS and PROFINET"
+        },
+        {
+          "item_index": 5,
+          "item_title": "DeviceNet and ControlNet"
+        },
+        {
+          "item_index": 6,
+          "item_title": "OPC DA and OPC UA"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industrial Ethernet Topologies and Switches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Human-Machine Interfaces (HMI)",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "HMI Hardware Types and Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "HMI Software and Screen Design Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tag Database Configuration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Alarming and Event Logging"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trending and Historical Data Display"
+        },
+        {
+          "item_index": 6,
+          "item_title": "HMI to PLC Communication Setup"
+        },
+        {
+          "item_index": 7,
+          "item_title": "User Access Levels and HMI Security"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "SCADA Systems Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SCADA Architecture Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PLC to SCADA Data Exchange"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Remote Terminal Units vs PLCs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Telemetry and Remote Monitoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Historian Systems and Data Logging"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Redundancy and Failover in SCADA Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Process Control Concepts",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Open-Loop vs Closed-Loop Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PID Control Theory Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PID Tuning Methods in PLCs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cascade and Ratio Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Feedforward Control Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Introduction to Batch Process Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Safety Systems and Functional Safety",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Safety PLCs and Safety-Rated I/O"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Emergency Stop Circuit Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Relays and Light Curtains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety Integrity Levels and Performance Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IEC 61508 and IEC 62061 Overview"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lockout/Tagout (LOTO) Integration with Control Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Risk Assessment for Machine Safety"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "PLC Programming Software Platforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Siemens TIA Portal and STEP 7"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rockwell Automation Studio 5000 and RSLogix"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Schneider Electric EcoStruxure and Unity Pro"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mitsubishi GX Works"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Omron Sysmac Studio"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CODESYS and Vendor-Neutral Platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Project Development Workflow",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Interpreting P&IDs and Electrical Schematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Developing I/O Lists and Tag Naming Conventions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Functional Specification Writing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modular Program Structuring and Design Patterns"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Version Control for PLC Programs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Documentation Standards and Deliverables"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Installation and Commissioning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Control Panel Layout and Wiring Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Grounding, Bonding, and Shielding Practices"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Electrical Noise and EMI Mitigation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pre-Commissioning Checks and I/O Verification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Loop Checking and Point-to-Point Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Startup Sequencing and System Handover"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Troubleshooting and Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Diagnostic Tools and Status Indicators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Systematic Fault-Finding Methodology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Using Force and Override Functions Safely"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Firmware Updates and Version Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Preventive Maintenance Practices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Common Failure Modes and Root Cause Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Industrial Control System Security",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ICS Security Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network Segmentation and DMZ Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Access Control and Authentication for PLCs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Firmware and Patch Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IEC 62443 Overview"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Common ICS Vulnerabilities and Attack Vectors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Incident Response Planning for Control Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Industry 4.0 and IIoT Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of PLCs in the Industrial Internet of Things"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Edge Computing in Industrial Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MQTT and Industrial Data Streaming Protocols"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Connectivity for Industrial Data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Twins in Automation Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Predictive Maintenance Using PLC Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Motion Control and Robotics Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Motion Control Instructions and Profiles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coordinated Multi-Axis Motion Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Integrating Industrial Robots with PLCs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Machine Vision System Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Synchronizing Motion and Discrete Logic"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Industry-Specific PLC Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing and Packaging Automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Oil, Gas, and Petrochemical Applications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Water and Wastewater Treatment Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Food and Beverage Processing Automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building Automation and HVAC Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Simulation, Virtual Commissioning, and Career Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLC Simulation Software and Emulators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Twin-Based Virtual Commissioning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hardware-in-the-Loop Testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industry Certifications and Credentialing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Continuing Education and Career Pathways in Automation"
+        }
+      ]
+    }
+  ]
+}

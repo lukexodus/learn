@@ -1,0 +1,761 @@
+{
+  "topic": "Sensors & Measurement (Robotics & Automation Context)",
+  "topic_slug": "sensors_measurement_robotics_automation_context",
+  "generated_at": "2026-09-27T01:10:02.693691",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Measurement Science",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The International System of Units and Dimensional Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Accuracy, Precision, Resolution, and Sensitivity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Systematic Error, Random Error, and Error Propagation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Measurement Uncertainty Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Static Sensor Characteristics: Linearity, Hysteresis, and Dead Band"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dynamic Sensor Characteristics: Response Time, Bandwidth, and Settling Time"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Measurement Traceability and Reference Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Sensor and Transducer Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor, Transducer, and Actuator Definitions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Active Versus Passive Sensing Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analog Versus Digital Sensor Output"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Contact Versus Non-Contact Sensing Modalities"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Proprioceptive, Exteroceptive, and Exproprioceptive Classification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor Classification by Measurand and Application Domain"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Signal Conditioning Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Operational Amplifiers and Instrumentation Amplifiers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Wheatstone Bridge Circuits for Resistive Sensors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analog Filtering: Low-Pass, High-Pass, Band-Pass, and Notch"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Noise Sources and Coupling Mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Grounding, Shielding, and Twisted-Pair Wiring Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Galvanic Isolation and Signal Level Shifting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Analog-to-Digital Conversion and Sampling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ADC Architectures: SAR, Sigma-Delta, and Flash"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sampling Theory and the Nyquist Criterion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quantization Error and Effective Resolution"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Anti-Aliasing Filter Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital-to-Analog Conversion for Feedback and Control Loops"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Position and Displacement Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Potentiometric Position Sensors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Linear and Rotary Variable Differential Transformers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Incremental Rotary Encoders"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Absolute Rotary Encoders"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resolvers and Synchro Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capacitive and Inductive Displacement Sensors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Magnetostrictive Linear Position Sensors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Velocity, Acceleration, and Inertial Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tachogenerators and Rotational Velocity Sensing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Piezoelectric Accelerometers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MEMS Capacitive Accelerometers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "MEMS Vibratory Gyroscopes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fiber Optic and Ring Laser Gyroscopes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inertial Measurement Unit Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IMU Bias, Drift, and Scale-Factor Error"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Force, Torque, and Tactile Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Strain Gauge Principles and Configurations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Load Cell Design Topologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Piezoelectric and Piezoresistive Force Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Joint Torque Sensing in Robotic Manipulators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Six-Axis Force and Torque Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tactile Sensor Arrays and Robotic Skin"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Soft and Flexible E-Skin Sensing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Proximity and Short-Range Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inductive Proximity Sensors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capacitive Proximity Sensors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ultrasonic Ranging Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Infrared Proximity Sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Photoelectric Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time-of-Flight Proximity Sensors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Pressure, Flow, and Fluidic Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Piezoresistive Pressure Sensors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capacitive Pressure Sensors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Differential Pressure and Flow Measurement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pneumatic and Hydraulic Sensing in Robotic Actuation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vacuum Sensing for End-Effector Grippers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Temperature and Thermal Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Thermocouple Principles and Cold-Junction Compensation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resistance Temperature Detectors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Thermistors and Their Nonlinear Response"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Infrared and Non-Contact Temperature Sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Semiconductor Temperature Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Thermal Imaging for Robotic Perception"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Vision and Imaging Sensors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CCD Versus CMOS Sensor Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Global Shutter Versus Rolling Shutter Tradeoffs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stereo Vision Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Structured Light Depth Sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "RGB-D Depth Camera Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Event-Based and Neuromorphic Vision Sensors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thermal and Hyperspectral Imaging Sensors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Laser and Time-of-Flight Ranging",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "LiDAR Operating Principles: Pulsed, Phase-Shift, and FMCW"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mechanical Spinning LiDAR Architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Solid-State and MEMS LiDAR"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Flash LiDAR and Optical Phased Arrays"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Point Cloud Data Representation and Processing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "LiDAR Performance Metrics and Environmental Limitations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Magnetic, Chemical, and Environmental Sensing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hall Effect Sensing Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Magnetometers and Electronic Compass Sensing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metal Oxide and Electrochemical Gas Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Humidity Sensing Techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "pH and Liquid Chemical Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Radiation Sensing for Robotic Applications"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Acoustic Sensing and Robotic Audition",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microphone Arrays for Robotic Audition"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Beamforming and Sound Source Localization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Acoustic Emission Sensing for Structural and Fault Monitoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ultrasonic Sensing for Level, Flow, and Non-Destructive Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Sensor Fusion and Estimation Theory",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rationale for Sensor Fusion: Redundancy and Complementarity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bayesian Estimation Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Kalman Filter"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Extended Kalman Filter"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unscented Kalman Filter"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Particle Filters"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Complementary Filters"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Factor Graph and Optimization-Based Estimation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Localization, Odometry, and SLAM",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Wheel Odometry and Dead Reckoning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Visual Odometry"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Visual-Inertial Odometry"
+        },
+        {
+          "item_index": 4,
+          "item_title": "GNSS Fundamentals for Robotic Localization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "INS and GNSS Integration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simultaneous Localization and Mapping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Loop Closure and Pose Graph Optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Sensor Calibration Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Intrinsic Camera Calibration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Extrinsic Multi-Sensor Calibration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IMU Bias and Scale-Factor Calibration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "LiDAR-Camera Extrinsic Calibration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Temporal Synchronization Across Sensor Streams"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Calibration Target Design and Procedures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Sensor Interfacing and Embedded Acquisition",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "I2C, SPI, and UART Sensor Interfacing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CAN Bus for Robotic and Automotive Sensing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "4 to 20 mA Analog Current-Loop Interfaces"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IO-Link and Smart Sensor Protocols"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industrial Fieldbus Protocols: Profibus, Profinet, and EtherNet/IP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Acquisition System Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Real-Time Sampling Constraints in Embedded Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Sensor Middleware and Software Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS and ROS2 Sensor Driver Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sensor Message Standards and Timestamping"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensor Data Logging and Playback"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-Rate Sensor Synchronization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sensor Simulation and Noise Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor Description and Extrinsics in Robot Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Machine Learning for Sensor Data",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Learned Perception From Raw Sensor Streams"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Convolutional Networks for Image Sensor Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deep Learning on Point Cloud Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Learned Versus Classical Sensor Fusion Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Anomaly and Fault Detection With Machine Learning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation-to-Real Transfer for Sensor Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Sensor System Design and Selection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Selection Criteria: Range, Resolution, and Bandwidth"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Environmental Robustness and IP Rating Considerations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EMI and EMC Considerations in Sensor Placement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Redundancy and Fault-Tolerant Sensor Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost, Power, and Integration Tradeoffs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor Mounting and Mechanical Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Fault Detection, Diagnostics, and Reliability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Fault Modes: Bias, Drift, Noise, and Dropout"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fault Detection and Isolation Methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensor Health Monitoring and Self-Diagnostics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Voting and Redundancy Schemes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Graceful Degradation Strategies for Sensor Failure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Standards, Safety, and Certification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional Safety Standards: IEC 61508 and ISO 13849"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Safety-Rated Sensors for Industrial Robotics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Light Curtains and Area Scanners"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensor Certification and Metrological Traceability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Emerging and Advanced Sensing Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Neuromorphic and Spiking Sensor Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quantum Sensing Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bio-Inspired and Biomimetic Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wireless and Energy-Harvesting Sensor Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi-Modal Fusion Architectures for Autonomous Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Applied Sensing and Perception Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IMU-Based Orientation Estimation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Wheel Encoder Odometry Pipeline"
+        },
+        {
+          "item_index": 3,
+          "item_title": "LiDAR-Based Obstacle Detection and Avoidance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vision-Based Object Detection and Tracking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi-Sensor Fusion for Mobile Robot Localization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "End-to-End Perception Stack Integration"
+        }
+      ]
+    }
+  ]
+}

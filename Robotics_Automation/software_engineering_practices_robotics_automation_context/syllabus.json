@@ -1,0 +1,967 @@
+{
+  "topic": "Software Engineering Practices (Robotics & Automation Context)",
+  "topic_slug": "software_engineering_practices_robotics_automation_context",
+  "generated_at": "2026-09-27T18:15:59.432114",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Software Engineering for Robotics and Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Engineering Fundamentals and the Development Lifecycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robotics as a Cyber-Physical Systems Discipline"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Sense-Plan-Act Paradigm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardware-Software Co-Design Principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Engineering Trade-offs in Automation Projects"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Historical Evolution of Robotic Software Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interdisciplinary Collaboration with Mechanical and Electrical Engineering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Programming Languages and Paradigms for Robotic Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "C and C++ for Embedded and Real-Time Robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Python for Robotics Prototyping and Tooling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rust for Safety-Critical Robotic Software"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Object-Oriented Design in Robotic Applications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Functional and Reactive Programming Concepts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Domain-Specific Languages for Robot Behavior"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Memory Management and Deterministic Performance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Choosing Languages by System Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Version Control and Collaborative Development Workflows",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Git Fundamentals for Multidisciplinary Teams"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Branching Strategies for Hardware-Coupled Codebases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Monorepo Versus Polyrepo Structures in Robotics Projects"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Code Review Practices for Safety-Relevant Code"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Versioning Firmware, Software, and Configuration Together"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trunk-Based Development for Continuously Deployed Robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Managing Large Binary and Calibration Assets in Version Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Requirements Engineering for Robotic and Automated Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Eliciting Requirements from Physical and Operational Constraints"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functional Versus Non-Functional Requirements in Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety and Hazard-Derived Requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Requirements Traceability Across Hardware and Software"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Use Case and Operational Scenario Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Writing Verifiable Acceptance Criteria for Robotic Behaviors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Managing Changing Requirements in Iterative Development"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Software Architecture for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Layered and Modular Architectures for Robotic Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Publish-Subscribe and Message-Passing Architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Behavior-Based and Subsumption Architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Client-Server and Service-Oriented Patterns in Automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Component-Based Software Engineering for Robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Architecture Trade-off Analysis for Cyber-Physical Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Edge, Onboard, and Cloud Architecture Partitioning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Documenting Architecture with Views and Diagrams"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Design Principles and Patterns in Robotic Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SOLID Principles Applied to Robotic Codebases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Design Patterns for Hardware Abstraction Layers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "State Machines and Behavior Trees"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Observer and Event-Driven Design for Sensor Data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Strategy and Factory Patterns for Interchangeable Algorithms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Identifying Anti-Patterns and Technical Debt"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interface Design for Actuator and Sensor Drivers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Middleware and Robot Operating Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS2 Architecture, Nodes, and Topics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DDS and Quality of Service Configuration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Services, Actions, and Parameters in ROS2"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Package and Workspace Organization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Launch Systems and System Composition"
+        },
+        {
+          "item_index": 6,
+          "item_title": "micro-ROS for Microcontroller Integration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lightweight and Proprietary Middleware Alternatives"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Interfacing Across Middleware Generations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Real-Time Systems and Embedded Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Real-Time Operating System Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Task Scheduling and Priority Assignment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Determinism, Jitter, and Latency Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Real-Time Linux Kernels and PREEMPT_RT"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interrupt Handling and Hardware Timers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Memory-Constrained Embedded Software Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cross-Compilation and Embedded Toolchains"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Firmware Update and Bootloader Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Concurrency, Parallelism, and Scheduling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multithreading and Thread Safety in Robotic Software"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Synchronization Primitives and Race Condition Avoidance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Asynchronous and Event-Driven Programming Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-Process Architectures and Inter-Process Communication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hardware Acceleration for Parallel Workloads"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deadlock and Priority Inversion Prevention"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Distributed Computation Across Onboard Processors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Communication Protocols and Networking for Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Serial Protocols for Device Interfacing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CAN Bus and CANopen in Industrial Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EtherCAT and Industrial Ethernet"
+        },
+        {
+          "item_index": 4,
+          "item_title": "MQTT and Publish-Subscribe Messaging for IoT Automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "OPC UA for Industrial Interoperability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Architecture for Multi-Robot Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Latency, Bandwidth, and Reliability Trade-offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Wireless Communication Constraints in Mobile Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Industrial Control Systems and PLC Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 61131-3 Programming Languages and Ladder Logic"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Structured Text and Function Block Programming"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PLC Program Architecture and Modularization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "SCADA System Software Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "HMI Development Practices for Industrial Operators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety PLCs and Safety-Rated Logic"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integrating PLC and SCADA Layers with Robotic Cells"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Version Control and Change Management for PLC Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Sensor Integration and Perception Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Driver Development and Hardware Abstraction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Time Synchronization Across Sensor Streams"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Camera, LiDAR, and IMU Data Pipelines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Calibration Software and Extrinsic and Intrinsic Parameters"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software Design for Filtering and State Estimation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Perception Pipeline Testing and Validation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Handling Sensor Failure and Degraded Data Quality"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Motion Planning, Control, and Actuation Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Interfaces for Motion Controllers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Trajectory Generation and Execution Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Path and Motion Planning Software Libraries"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Closed-Loop Control Software Structuring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software Design for Actuator Safety Interlocks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Kinematics and Dynamics Libraries in Practice"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Real-Time Constraints in Control Loop Implementation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Simulation, Digital Twins, and Virtual Commissioning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physics Simulation Engines for Robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Simulator Workflows Across Gazebo, Webots, and Isaac Sim"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Twin Architecture and Synchronization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Simulation-to-Real Transfer Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scenario-Based and Synthetic Data Generation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hardware-in-the-Loop and Software-in-the-Loop Environments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Virtual Commissioning for Automation Lines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Testing Strategies for Robotic and Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Unit Testing for Robotic Software Modules"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integration Testing Across Hardware Boundaries"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simulation-Based Regression Testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardware-in-the-Loop Test Rigs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fault Injection and Edge Case Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Test Coverage Strategies for Safety-Relevant Code"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Field Testing and Acceptance Testing Protocols"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Coordinated Regression Testing for Firmware and Software"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Continuous Integration and Deployment for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CI Pipelines for Mixed Hardware-Software Repositories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Automated Build and Cross-Compilation Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Containerization for Robotic Software Deployment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Over-the-Air Update Strategies for Deployed Robots"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rollback and Safe-State Recovery in Deployment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation Gates and Staged Deployment Pipelines"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Release Management for Fleet-Deployed Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Software Quality Assurance, Static Analysis, and Code Review",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Static Analysis Tools for C++ and Embedded Code"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coding Standards and MISRA-Style Guidelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Code Review Practices for Safety-Relevant Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Linting, Formatting, and Automated Style Enforcement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Complexity and Maintainability Metrics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dependency Auditing and Supply Chain Quality"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Documentation Quality and API Contracts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Debugging, Diagnostics, and Observability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Debugging Embedded and Cross-Compiled Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Logging Architecture for Distributed Robotic Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Runtime Introspection and Visualization Tools"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Black-Box Recorders and Rosbag-Style Data Capture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Root Cause Analysis for Intermittent Hardware-Software Faults"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Performance Profiling Under Real-Time Constraints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Remote Diagnostics for Deployed Automation Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Functional Safety and Reliability Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional Safety Concepts and the Safety Lifecycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 61508 and Domain-Specific Derivative Standards"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISO 10218 and Collaborative Robot Safety Requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Failure Mode and Effects Analysis in Software Context"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Redundancy and Fault-Tolerant Software Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety Instrumented Systems and Emergency Stop Logic"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Verification and Validation for Safety Cases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Human Factors in Safety-Critical Automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Cybersecurity for Robotics and Industrial Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Threat Modeling for Cyber-Physical Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Secure Communication and Authentication Between Nodes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Firmware Signing and Secure Boot"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Network Segmentation in Industrial Control Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IEC 62443 and Industrial Cybersecurity Frameworks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vulnerability Management for Fleet-Deployed Robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Incident Response for Compromised Automation Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Configuration Management and Technical Documentation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Configuration Management Across Software and Hardware Revisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Parameter Management and Environment-Specific Configuration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Technical Documentation Standards for Robotic Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Architecture Decision Records"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Traceability Between Requirements, Code, and Tests"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Documentation-as-Code Workflows"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "DevOps, MLOps, and Robotic Fleet Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DevOps Culture Applied to Hardware-Coupled Teams"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Infrastructure as Code for Robotics Development Environments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MLOps Pipelines for Perception and Learning Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet Monitoring and Telemetry Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Remote Fleet Management Platforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Versioning and Deployment for Onboard AI"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Feedback Loops from Field Data to Development"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "AI and Machine Learning Integration in Robotic Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Architecture for Learning-Based Perception"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integrating Trained Models into Real-Time Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reinforcement Learning Environments and Sim-to-Real Pipelines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "On-Device Inference and Model Optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Pipeline Engineering for Robot Learning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Foundation Models and AI Agents in Robotic Software"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Testing and Validating AI-Driven Robotic Behavior"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Agile and Project Management for Hardware-Software Teams",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Adapting Scrum and Kanban to Hardware Dependencies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Managing Cross-Disciplinary Sprints and Milestones"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Risk Management in Robotics Project Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Estimation Challenges in Hardware-Coupled Software Work"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stakeholder Communication for Automation Projects"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Technical Leadership and Team Structuring in Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Human-Robot Interaction and Interface Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Design for Teleoperation Interfaces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Shared Autonomy and Supervisory Control Software"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Voice, Gesture, and Multimodal Interaction Software"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Usability Engineering for Operator Interfaces"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safety-Aware Interface Design for Collaborative Robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Accessibility Considerations in Automation Interfaces"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Multi-Robot and Fleet Systems Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distributed Coordination Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Task Allocation and Multi-Agent Orchestration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Communication and Consensus in Robot Swarms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet-Level Simulation and Scaling Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Conflict Resolution and Collision Avoidance Coordination"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Software Patterns for Heterogeneous Robot Fleets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Standards, Compliance, and Regulatory Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Overview of the Robotics and Automation Standards Landscape"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industry-Specific Regulatory Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Software Certification Processes for Safety-Critical Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Export Control and Intellectual Property Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ethical Considerations in Autonomous System Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Audit and Compliance Documentation Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Capstone Projects, Portfolio, and Career Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Designing an End-to-End Robotics Software Capstone Project"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a Portfolio of Robotics Software Work"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Open Source Contribution in the Robotics Ecosystem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Preparing for Robotics Software Engineering Interviews"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Career Pathways in Robotics and Automation Software"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Continuing Education and Staying Current in the Field"
+        }
+      ]
+    }
+  ]
+}

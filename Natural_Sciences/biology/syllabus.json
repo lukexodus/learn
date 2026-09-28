@@ -1,0 +1,6171 @@
+{
+  "topic": "Biology",
+  "topic_slug": "biology",
+  "generated_at": "2026-09-19T08:43:27.036786",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Biology and the Nature of Life",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope and Branches of Biology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Characteristics of Living Organisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Levels of Biological Organization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Unifying Themes in Biology"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Emergent Properties and Systems Thinking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Major Milestones in the History of Biology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biology and Society"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Careers and Interdisciplinary Fields in Biology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Scientific Method and Experimental Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Observations, Questions, and Hypotheses"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Falsifiability and Scientific Theories"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Variables and Experimental Controls"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sampling, Replication, and Sample Size"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Observational Versus Experimental Studies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bias, Confounding, and Blinding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Model Organisms and Model Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reproducibility and Research Integrity"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reading and Evaluating Primary Literature"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scientific Writing and Data Presentation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Biostatistics and Quantitative Skills",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Descriptive Statistics and Distributions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Probability Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Standard Error and Confidence Intervals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hypothesis Testing and P Values"
+        },
+        {
+          "item_index": 5,
+          "item_title": "T Tests and Analysis of Variance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chi Square Tests"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Correlation and Linear Regression"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Nonparametric Methods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multiple Testing and Effect Size"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Power Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Introduction to Bayesian Reasoning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Visualization for Biology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Chemistry Foundations for Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Atoms, Isotopes, and Electron Configuration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Covalent and Ionic Bonds"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Noncovalent Interactions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Functional Groups"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Isomerism and Stereochemistry"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chemical Equilibrium and Reaction Kinetics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Acids, Bases, and Buffers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Oxidation and Reduction"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Thermodynamics and Free Energy"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Solutions, Concentration, and Osmolarity"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Radioisotopes and Tracers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Water and the Physical Chemistry of Life",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Polarity and Hydrogen Bonding"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cohesion, Adhesion, and Surface Tension"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Water as a Solvent"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Hydrophobic Effect"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Heat Capacity and Evaporative Cooling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ionization of Water and pH"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biological Buffer Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Diffusion and Osmosis Principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Carbohydrates",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Monosaccharide Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stereoisomers and Ring Forms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Disaccharides and Glycosidic Bonds"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Storage Polysaccharides"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Structural Polysaccharides"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Glycoproteins and Proteoglycans"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Glycolipids and Cell Recognition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dietary Carbohydrates and Fiber"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Lipids",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fatty Acids, Saturated and Unsaturated"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Triglycerides and Energy Storage"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Phospholipids and Amphipathic Behavior"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sphingolipids and Glycolipids"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sterols and Cholesterol"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Waxes and Isoprenoids"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lipid Signaling Molecules"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lipoproteins and Lipid Transport"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Micelles, Liposomes, and Bilayers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Essential Fatty Acids and Dietary Fats"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Amino Acids and Proteins",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Amino Acid Structure and Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Peptide Bond and Primary Structure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Secondary Structure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tertiary Structure and Domains"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quaternary Structure and Assembly"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Protein Folding and Energy Landscapes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Intrinsically Disordered Proteins"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fibrous and Globular Proteins"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Protein Families and Motifs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Oxygen Binding by Myoglobin and Hemoglobin"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Protein Purification and Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Denaturation and Misfolding"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Nucleic Acids and Nucleotides",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nucleotide Structure and Nomenclature"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Purines and Pyrimidines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Phosphodiester Bonds and Polynucleotides"
+        },
+        {
+          "item_index": 4,
+          "item_title": "DNA Double Helix and Base Pairing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "DNA Conformations A, B, and Z"
+        },
+        {
+          "item_index": 6,
+          "item_title": "RNA Structure and Types"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hybridization and Denaturation of Nucleic Acids"
+        },
+        {
+          "item_index": 8,
+          "item_title": "G Quadruplexes and Triplex DNA"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Functional Nucleotides ATP, GTP, and Cyclic Nucleotides"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ribozymes and Catalytic RNA"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Enzymes and Biological Catalysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Activation Energy and Catalysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enzyme Classification and Nomenclature"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Active Sites and Binding Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Catalytic Mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cofactors, Coenzymes, and Vitamins"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Michaelis Menten Kinetics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lineweaver Burk Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reversible Inhibition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Irreversible Inhibition and Suicide Substrates"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Allosteric Regulation and Cooperativity"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Covalent Modification of Enzymes"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Feedback Inhibition"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Temperature and pH Effects"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Isozymes and Zymogens"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Enzyme Engineering and Directed Evolution"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Industrial and Clinical Uses of Enzymes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Cell Theory and Diversity of Cells",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Development of Cell Theory"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prokaryotic Cell Organization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Eukaryotic Cell Organization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cell Size and Surface Area to Volume Ratio"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Animal and Plant Cell Comparison"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Specialized Cell Types"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Unicellular and Multicellular Life"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Endosymbiotic Theory and the Origin of Eukaryotes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Microscopy and Techniques in Cell Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bright Field and Phase Contrast Microscopy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fluorescence Microscopy and Fluorescent Proteins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Confocal and Light Sheet Microscopy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Super Resolution Microscopy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transmission and Scanning Electron Microscopy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cryo Electron Microscopy"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sample Preparation and Staining"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Immunofluorescence and Immunocytochemistry"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Live Cell Imaging, FRAP, and FRET"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cell Fractionation and Ultracentrifugation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Flow Cytometry and Cell Sorting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cell Culture Techniques"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Organoids and Three Dimensional Culture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Biological Membranes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fluid Mosaic Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Membrane Lipid Composition and Asymmetry"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Membrane Fluidity and Lipid Rafts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integral and Peripheral Membrane Proteins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Membrane Protein Structure and Topology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lateral Diffusion and Membrane Dynamics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Glycocalyx and Cell Surface Carbohydrates"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Membrane Biogenesis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Model Membranes and Artificial Bilayers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Membrane Transport",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Passive Diffusion and Permeability"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Facilitated Diffusion and Carrier Proteins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ion Channels and Gating"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Aquaporins and Water Transport"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Primary Active Transport and Pumps"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Secondary Active Transport"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Electrochemical Gradients and Membrane Potential"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Osmosis and Cell Volume Regulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Endocytosis Pathways"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Exocytosis and Secretion"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transport Disorders and Channelopathies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Organelles and Cellular Compartments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nucleus and Nuclear Envelope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nuclear Pore Complex and Nuclear Transport"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nucleolus and Ribosome Biogenesis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ribosomes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mitochondrial Structure and Function"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chloroplasts and Other Plastids"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Peroxisomes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lysosomes and Vacuoles"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cell Wall Structure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Organelle Contact Sites"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Membraneless Organelles and Phase Separation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Organelle Biogenesis and Inheritance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Endomembrane System and Intracellular Trafficking",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rough and Smooth Endoplasmic Reticulum"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Signal Sequences and Protein Targeting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cotranslational Translocation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Golgi Apparatus Structure and Function"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Protein Glycosylation and Quality Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Unfolded Protein Response"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vesicle Formation and Coat Proteins"
+        },
+        {
+          "item_index": 8,
+          "item_title": "SNAREs and Vesicle Fusion"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Regulated and Constitutive Secretion"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lysosomal Targeting and Sorting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Endosomes and Recycling Pathways"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Protein Import into Mitochondria and Chloroplasts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Peroxisomal Protein Import"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Cytoskeleton and Cell Motility",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Actin Filament Dynamics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Actin Binding Proteins and Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Microtubule Structure and Dynamic Instability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Microtubule Associated Proteins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Intermediate Filaments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Motor Proteins Kinesin, Dynein, and Myosin"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cilia and Flagella"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cell Migration and Amoeboid Movement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cell Polarity and Shape"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bacterial Cytoskeleton"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mechanobiology and Mechanotransduction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Extracellular Matrix and Cell Adhesion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Collagens and Elastic Fibers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Proteoglycans and Hyaluronan"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fibronectin and Laminin"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integrins and Focal Adhesions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cadherins and Cell Cell Adhesion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tight Junctions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Adherens Junctions and Desmosomes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gap Junctions and Plasmodesmata"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Basement Membrane"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Plant Cell Wall and Apoplast"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Tissue Mechanics and Matrix Remodeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Cell Signaling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of Cell Communication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Endocrine, Paracrine, and Autocrine Signaling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Receptor Types and Ligand Binding"
+        },
+        {
+          "item_index": 4,
+          "item_title": "G Protein Coupled Receptors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Second Messengers cAMP, Calcium, and IP3"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Receptor Tyrosine Kinases"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ras and MAP Kinase Cascades"
+        },
+        {
+          "item_index": 8,
+          "item_title": "PI3K, Akt, and mTOR Signaling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nuclear Hormone Receptors"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ligand Gated Ion Channels"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cytokine Receptors and JAK STAT Signaling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Notch, Wnt, and Hedgehog Pathways"
+        },
+        {
+          "item_index": 13,
+          "item_title": "TGF Beta and BMP Signaling"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Amplification, Feedback, and Crosstalk"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Signal Termination and Desensitization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Nitric Oxide and Gas Signaling"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Quorum Sensing and Chemotaxis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Cell Cycle and Mitosis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Phases of the Cell Cycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cyclins and Cyclin Dependent Kinases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cell Cycle Checkpoints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Replication Licensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mitotic Spindle Assembly"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stages of Mitosis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Chromosome Cohesion and Segregation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Spindle Assembly Checkpoint"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cytokinesis in Animal and Plant Cells"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Quiescence and Cell Cycle Exit"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Growth Factors and Proliferation Control"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Bacterial Cell Division"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Cell Death, Autophagy, and Senescence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Intrinsic Apoptosis Pathway"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Extrinsic Apoptosis Pathway"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Caspases and BCL Family Proteins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Necrosis and Necroptosis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pyroptosis and Ferroptosis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Autophagy Types and Regulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mitophagy and Organelle Quality Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cellular Senescence and Its Secretory Phenotype"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cellular Stress Responses"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Clearance of Dead Cells"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Bioenergetics and Metabolic Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Laws of Thermodynamics in Living Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Free Energy and Coupled Reactions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ATP as Energy Currency"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Redox Reactions and Electron Carriers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Organization of Metabolic Pathways"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Regulation of Metabolic Flux"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Metabolic Compartmentation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Experimental Approaches to Metabolism"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Cellular Respiration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Catabolism Overview and Fuel Molecules"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Glycolysis Reactions and Regulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fermentation Pathways"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pyruvate Dehydrogenase Complex"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Citric Acid Cycle"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Electron Transport Chain Complexes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Chemiosmosis and Proton Motive Force"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ATP Synthase Structure and Mechanism"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Respiratory Control and Uncoupling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ATP Yield and Efficiency"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Anaerobic Respiration"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reactive Oxygen Species and Antioxidant Defense"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Mitochondrial Genetics and Disease"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Photosynthesis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Overview and Evolution of Photosynthesis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Chloroplast and Thylakoid Organization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Photosynthetic Pigments and Absorption Spectra"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Light Harvesting Complexes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Photosystem I and Photosystem II"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Linear and Cyclic Electron Flow"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Photophosphorylation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Calvin Benson Cycle"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Rubisco Function and Regulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Photorespiration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "C4 Photosynthesis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CAM Photosynthesis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Carbon Concentrating Mechanisms"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Photoprotection and Regulation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Bacterial Photosynthesis and Chemosynthesis"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Factors Limiting Photosynthesis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Metabolism of Carbohydrates and Lipids",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gluconeogenesis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Glycogen Synthesis and Breakdown"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pentose Phosphate Pathway"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Starch and Sucrose Metabolism in Plants"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fatty Acid Oxidation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ketone Body Metabolism"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fatty Acid Synthesis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Triglyceride and Phospholipid Synthesis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cholesterol Biosynthesis and Regulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lipid Mobilization and Storage"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Glyoxylate Cycle"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Metabolism of Amino Acids and Nucleotides",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Protein Digestion and Amino Acid Pools"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Transamination and Deamination"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Urea Cycle"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Amino Acid Biosynthesis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Amino Acid Catabolism"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Biological Nitrogen Fixation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Purine Synthesis and Degradation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pyrimidine Synthesis and Degradation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nucleotide Salvage Pathways"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Heme and Porphyrin Metabolism"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Inborn Errors of Metabolism"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Integration and Regulation of Metabolism",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Metabolic Roles of Major Organs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fed and Fasting States"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Insulin and Glucagon Action"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AMPK and Energy Sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Metabolic Adaptation to Exercise"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Obesity and Metabolic Syndrome"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Diabetes Mellitus Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vitamins and Mineral Nutrition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Metabolic Flux Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Circadian Regulation of Metabolism"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Mendelian Genetics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mendel Experiments with Pea Plants"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Law of Segregation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Law of Independent Assortment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Monohybrid and Dihybrid Crosses"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Test Crosses and Backcrosses"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Probability Rules in Genetics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pedigree Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dominance and Recessiveness"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Genotype and Phenotype"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Statistical Analysis of Crosses"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Human Mendelian Traits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Extensions of Mendelian Inheritance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Incomplete Dominance and Codominance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multiple Alleles and Blood Groups"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lethal Alleles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Epistasis and Gene Interaction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pleiotropy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Penetrance and Expressivity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Environmental Effects on Phenotype"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Polygenic Inheritance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Genomic Imprinting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Maternal Effect Genes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cytoplasmic and Organelle Inheritance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Anticipation and Trinucleotide Repeats"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Complementation Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Meiosis and Chromosomal Inheritance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Meiosis I and Meiosis II"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Synapsis and Crossing Over"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Independent Assortment and Genetic Variation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Spermatogenesis and Oogenesis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Chromosome Theory of Inheritance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sex Determination Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sex Linked Inheritance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "X Chromosome Inactivation and Dosage Compensation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Haploid and Diploid Life Cycles"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nondisjunction and Meiotic Errors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Linkage, Recombination, and Genetic Mapping",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linked Genes and Recombination Frequency"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Three Point Testcross"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Genetic Map Construction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Interference and Coincidence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tetrad Analysis in Fungi"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mitotic Recombination"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Physical Mapping"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Linkage Disequilibrium"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Genome Wide Association Studies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Quantitative Trait Locus Mapping"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Human Linkage Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Chromosomal Variation and Cytogenetics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Karyotypes and Chromosome Banding"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Deletions and Duplications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inversions and Translocations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Aneuploidy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Polyploidy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fluorescence in Situ Hybridization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Copy Number Variation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Human Chromosomal Disorders"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Chromosomal Rearrangements in Cancer"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Chromosome Evolution"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Genetic Material and the Central Dogma",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transformation Experiments"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hershey Chase Experiment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Chargaff Rules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discovery of the Double Helix"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Meselson Stahl Experiment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "DNA Supercoiling and Topology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Topoisomerases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Central Dogma of Molecular Biology"
+        },
+        {
+          "item_index": 9,
+          "item_title": "RNA as Genetic Material"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Evolution of the Gene Concept"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Genome and Chromatin Organization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Prokaryotic Genome Organization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Eukaryotic Chromosome Structure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nucleosomes and Histones"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Higher Order Chromatin Folding"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Euchromatin and Heterochromatin"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Centromeres and Kinetochores"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Telomeres and Telomerase"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Repetitive DNA Sequences"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transposable Elements"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Organelle Genomes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Genome Size and the C Value Paradox"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Chromosome Territories and Nuclear Architecture"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Three Dimensional Genome Mapping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "DNA Replication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins of Replication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bacterial Replication Initiation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Eukaryotic Replication Initiation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "DNA Polymerases"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Helicase, Primase, and Single Strand Binding Proteins"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Leading and Lagging Strand Synthesis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Okazaki Fragment Processing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Proofreading and Fidelity"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Replication Termination"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Chromatin Replication"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Telomere Replication and the End Problem"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Rolling Circle and Viral Replication"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Replication Stress and Fork Protection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "DNA Damage, Repair, and Mutation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Types of Mutations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spontaneous Mutation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mutagens and Carcinogens"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Point Mutations and Frameshifts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Base Excision Repair"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Nucleotide Excision Repair"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mismatch Repair"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Double Strand Break Repair"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Translesion Synthesis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "DNA Damage Response Signaling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mutation Detection Assays"
+        },
+        {
+          "item_index": 12,
+          "item_title": "DNA Repair Deficiency Syndromes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Somatic Versus Germline Mutation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Recombination and Mobile Genetic Elements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Homologous Recombination Mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Holliday Junction Resolution"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Site Specific Recombination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "DNA Transposons"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Retrotransposons, LINEs, and SINEs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Retroviruses and Reverse Transcription"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bacterial Insertion Sequences and Transposons"
+        },
+        {
+          "item_index": 8,
+          "item_title": "V D J Recombination"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gene Conversion"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Mating Type Switching"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Transcription",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "RNA Polymerases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bacterial Promoters and Sigma Factors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bacterial Initiation, Elongation, and Termination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Eukaryotic Promoters and Core Elements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "General Transcription Factors and Preinitiation Complex"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mediator Complex"
+        },
+        {
+          "item_index": 7,
+          "item_title": "RNA Polymerase I and III Transcription"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Elongation and Pausing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transcription Termination"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Transcription Coupled Repair"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transcription Factories and Condensates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "RNA Processing and Turnover",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Five Prime Capping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spliceosome and Splicing Mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Self Splicing Introns"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Alternative Splicing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Polyadenylation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "RNA Editing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "mRNA Export"
+        },
+        {
+          "item_index": 8,
+          "item_title": "mRNA Stability and Decay"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nonsense Mediated Decay"
+        },
+        {
+          "item_index": 10,
+          "item_title": "tRNA and rRNA Processing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "RNA Modifications and Epitranscriptomics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "RNA Localization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Genetic Code and Translation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Properties of the Genetic Code"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Transfer RNA and Aminoacyl tRNA Synthetases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ribosome Structure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Prokaryotic Translation Initiation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Eukaryotic Translation Initiation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Elongation and Peptide Bond Formation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Termination and Ribosome Recycling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Wobble and Codon Usage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Translational Control Mechanisms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Frameshifting and Recoding"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ribosome Quality Control"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Antibiotics Targeting Translation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Expanded Genetic Code"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Protein Folding, Modification, and Degradation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Molecular Chaperones and Chaperonins"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Heat Shock Response"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Posttranslational Modifications"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Phosphorylation and Dephosphorylation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ubiquitination and SUMOylation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Proteasome Function"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Proteolytic Processing and Maturation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lipid Modification of Proteins"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Protein Aggregation and Amyloid Diseases"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Protein Turnover and Half Life"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Protein Quality Control Networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Gene Regulation in Prokaryotes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Levels of Gene Regulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Operon Concept"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lac Operon"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trp Operon and Attenuation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Arabinose Operon and Positive Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Catabolite Repression"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Riboswitches"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Two Component Regulatory Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bacterial Small Regulatory RNAs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bacteriophage Lambda Regulatory Switch"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Global Regulation and Stress Responses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CRISPR Cas Bacterial Immunity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Gene Regulation in Eukaryotes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transcription Factors and DNA Binding Domains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enhancers, Silencers, and Insulators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Combinatorial Control of Transcription"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chromatin Remodeling Complexes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Histone Modifications and the Histone Code"
+        },
+        {
+          "item_index": 6,
+          "item_title": "DNA Methylation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Coactivators and Corepressors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Signal Regulated Transcription"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Posttranscriptional Regulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Translational Regulation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gene Regulatory Networks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Housekeeping and Tissue Specific Genes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Noncoding RNAs and RNA Interference",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MicroRNA Biogenesis and Function"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Small Interfering RNAs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PIWI Interacting RNAs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Long Noncoding RNAs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Circular RNAs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dicer, Drosha, and Argonaute Proteins"
+        },
+        {
+          "item_index": 7,
+          "item_title": "RNA Mediated Gene Silencing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Enhancer RNAs and Regulatory Transcripts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "RNA Interference as a Research Tool"
+        },
+        {
+          "item_index": 10,
+          "item_title": "RNA Therapeutics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Epigenetics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Concepts of Epigenetic Inheritance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DNA Methylation and Demethylation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Histone Variants and Modifying Enzymes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Polycomb and Trithorax Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mechanisms of Genomic Imprinting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Epigenetic Reprogramming in Development"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transgenerational Epigenetic Inheritance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Environmental Influences on the Epigenome"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Epigenetic Basis of Disease"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Epigenome Mapping Methods"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Epigenetic Clocks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Epigenetic Drugs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Recombinant DNA and Molecular Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Restriction Enzymes and DNA Ligases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Plasmids and Cloning Vectors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gel Electrophoresis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Polymerase Chain Reaction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quantitative PCR"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Southern, Northern, and Western Blotting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gene Cloning Strategies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "DNA Libraries"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Expression Vectors and Recombinant Proteins"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reporter Genes and Protein Tagging"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Site Directed Mutagenesis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Yeast Two Hybrid and Interaction Assays"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Chromatin Immunoprecipitation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Transgenic Organisms and Knockouts"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Antibodies and Immunoassays"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Genome Editing and Gene Therapy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Zinc Finger Nucleases and TALENs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CRISPR Cas9 Engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Base Editing and Prime Editing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Off Target Effects and Delivery Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CRISPR Screens"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gene Drives"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Viral Vectors for Gene Delivery"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Somatic Gene Therapy"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Germline Editing and Ethics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Genomics and Sequencing Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sanger Sequencing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Next Generation Sequencing Platforms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Long Read Sequencing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genome Assembly and Annotation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human Genome Project and Its Legacy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparative Genomics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Metagenomics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Functional Genomics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Single Cell Sequencing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Spatial Transcriptomics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Population Genomics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Pangenomes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ancient DNA"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Transcriptomics, Proteomics, and Metabolomics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microarrays"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RNA Sequencing Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Differential Expression Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mass Spectrometry Proteomics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Protein Interaction Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Proteomics of Posttranslational Modifications"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Metabolomics Platforms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lipidomics and Glycomics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multiomics Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Bioinformatics and Computational Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Biological Databases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sequence Alignment Algorithms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "BLAST and Homology Searching"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multiple Sequence Alignment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gene Prediction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Variant Calling and Annotation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Protein Structure Prediction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Molecular Docking and Dynamics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Machine Learning in Biology"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Programming for Biologists"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Network Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reproducible Workflows and Data Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Human Genetics and Genetic Disease",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Single Gene Disorders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Autosomal Dominant Diseases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Autosomal Recessive Diseases"
+        },
+        {
+          "item_index": 4,
+          "item_title": "X Linked Disorders"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mitochondrial Diseases"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multifactorial Disease and Heritability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Twin and Family Studies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Genetic Testing and Screening"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Genetic Counseling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pharmacogenomics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Rare Disease Genetics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Precision Medicine"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Genetic Privacy and Discrimination"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Cancer Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hallmarks of Cancer"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Oncogenes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tumor Suppressor Genes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genome Instability and Mutator Phenotype"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multistep Carcinogenesis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tumor Microenvironment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Angiogenesis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Invasion and Metastasis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cancer Stem Cells"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Tumor Heterogeneity and Clonal Evolution"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Viral and Environmental Carcinogens"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cancer Genomics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Chemotherapy, Targeted Therapy, and Immunotherapy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cancer Screening and Prevention"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "Quantitative and Complex Trait Genetics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Continuous Variation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Heritability Estimation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Response to Selection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genotype by Environment Interaction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Polygenic Scores"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Selective Breeding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Marker Assisted Selection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Genomic Selection"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inbreeding and Heterosis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Animal Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gametes and Fertilization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cleavage and Blastula Formation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gastrulation and Germ Layers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Neurulation and Neural Crest"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Body Axis Formation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Maternal Determinants and Zygotic Genome Activation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Organizers and Induction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Morphogen Gradients"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hox Genes and Segmentation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Organogenesis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Limb Development"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Extraembryonic Membranes and Placenta"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Metamorphosis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Gonad Development and Sex Determination"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Germ Cells and Germline Specification"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Teratogens and Birth Defects"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Model Organisms in Developmental Biology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Cell Differentiation, Stem Cells, and Regeneration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cell Fate and Determination"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Embryonic Stem Cells"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Adult Stem Cells and Niches"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Induced Pluripotent Stem Cells"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transcriptional Reprogramming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lineage Tracing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regeneration in Model Organisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Wound Healing and Tissue Repair"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Regenerative Medicine and Tissue Engineering"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ethics of Stem Cell Research"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Biology of Aging",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hallmarks of Aging"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Genomic Instability and Telomere Attrition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mitochondrial Dysfunction and Aging"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nutrient Sensing and Longevity Pathways"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Senescence and Chronic Inflammation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stem Cell Exhaustion"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Model Organisms in Aging Research"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Age Related Diseases"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Interventions to Extend Healthspan"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Origin of Life and Early Earth",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Conditions on Early Earth"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prebiotic Chemistry and Miller Urey Experiments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "RNA World Hypothesis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Protocells and Membrane Formation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Metabolism First Hypotheses"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hydrothermal Vent Theories"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Last Universal Common Ancestor"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Earliest Fossil Evidence of Life"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Great Oxidation Event"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Evolution of Multicellularity"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Astrobiology and the Search for Life"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Paleontology and the History of Life",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Geological Time Scale"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fossilization and Taphonomy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Radiometric and Relative Dating"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trace Fossils and Microfossils"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cambrian Explosion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Major Evolutionary Transitions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Colonization of Land"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Paleoclimate and Life"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Mesozoic and Cenozoic Faunas"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Biases in the Fossil Record"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "Darwinian Evolution and Evidence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Pre Darwinian Ideas and Lamarck"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Darwin and Wallace"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Principles of Natural Selection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fossil Evidence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Homology and Analogy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Embryological and Vestigial Evidence"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biogeographic Evidence"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Molecular Evidence"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Direct Observation of Evolution"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Modern Synthesis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Extended Evolutionary Synthesis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Common Misconceptions About Evolution"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Population Genetics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gene Pools and Allele Frequencies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardy Weinberg Equilibrium"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mutation as an Evolutionary Force"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genetic Drift"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Founder Effect and Bottlenecks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gene Flow and Migration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nonrandom Mating and Inbreeding"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Selection Models and Fitness"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Effective Population Size"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Coalescent Theory"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Neutral Theory of Molecular Evolution"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Balancing Selection and Polymorphism"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Population Structure and Fixation Index"
+        }
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "chapter_title": "Natural Selection and Adaptation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Directional, Stabilizing, and Disruptive Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sexual Selection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kin Selection and Inclusive Fitness"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Levels of Selection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Life History Evolution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Constraints and Trade Offs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Coevolution and Evolutionary Arms Races"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Convergent Evolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Evolution of Cooperation and Altruism"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Evolution of Sex and Recombination"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ecological Genetics and Local Adaptation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Experimental Evolution"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Evolution of Resistance"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Evolutionary Medicine"
+        }
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "chapter_title": "Speciation and Macroevolution",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Species Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reproductive Isolation Mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Allopatric and Sympatric Speciation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parapatric Speciation and Hybrid Zones"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hybridization and Introgression"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Polyploid Speciation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Adaptive Radiation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mass Extinctions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Background Extinction and Extinction Risk"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Punctuated Equilibrium and Gradualism"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Key Innovations"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Diversification Rates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 63,
+      "chapter_title": "Phylogenetics and Systematics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reading Phylogenetic Trees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Homology and Character Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cladistics and Monophyly"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parsimony Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distance Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Maximum Likelihood and Bayesian Inference"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Molecular Clocks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bootstrap and Tree Support"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gene Trees and Species Trees"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Phylogeography"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Comparative Methods"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Overview of the Tree of Life"
+        }
+      ]
+    },
+    {
+      "chapter_index": 64,
+      "chapter_title": "Molecular and Genome Evolution",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sequence Evolution and Substitution Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gene Duplication and Divergence"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gene Families, Orthologs, and Paralogs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Whole Genome Duplication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Horizontal Gene Transfer in Evolution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pseudogenes and Gene Loss"
+        },
+        {
+          "item_index": 7,
+          "item_title": "De Novo Gene Origin"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regulatory Evolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tests for Molecular Adaptation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Evolution of Protein Function"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Selfish Genetic Elements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 65,
+      "chapter_title": "Evolutionary Developmental Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Homeotic Genes and Body Plan Evolution"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Developmental Toolkit Genes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Heterochrony"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Regulatory Change and Morphological Evolution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Evolution of Limbs and Appendages"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evolution of Novelty"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Phenotypic Plasticity and Genetic Assimilation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modularity and Evolvability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 66,
+      "chapter_title": "Human Evolution",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Primate Origins and Diversity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hominin Fossil Record"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bipedalism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Brain Evolution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Genus Homo and Migrations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Neanderthals and Denisovans"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Origins of Modern Humans"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Human Genetic Variation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cultural Evolution"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Gene Culture Coevolution"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Human Adaptation to Environments"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Population Concepts and Race in Biology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 67,
+      "chapter_title": "Taxonomy and Classification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linnaean Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Binomial Nomenclature"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Codes of Nomenclature"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Three Domain System"
+        },
+        {
+          "item_index": 5,
+          "item_title": "History of Kingdom Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Identification Keys"
+        },
+        {
+          "item_index": 7,
+          "item_title": "DNA Barcoding"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Type Specimens and Natural History Collections"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Biodiversity Informatics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 68,
+      "chapter_title": "Viruses and Subviral Agents",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Virus Structure and Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Viral Genomes DNA and RNA"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bacteriophages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lytic and Lysogenic Cycles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Animal Virus Replication Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Retroviruses and HIV"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Plant Viruses"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Viral Entry and Assembly"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Viral Evolution and Emergence"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Giant Viruses"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Viroids and Satellite Agents"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Prions and Spongiform Encephalopathies"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Antiviral Strategies"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Endogenous Viral Elements"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Viruses as Biotechnology Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 69,
+      "chapter_title": "Bacteria",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bacterial Cell Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gram Positive and Gram Negative Cell Walls"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bacterial Shapes and Arrangements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Flagella, Pili, and Motility"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capsules and Biofilms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Endospores"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Major Bacterial Phyla"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Proteobacteria"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Firmicutes and Actinobacteria"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cyanobacteria"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Spirochetes, Chlamydiae, and Bacteroidetes"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Bacterial Metabolic Diversity"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Chemolithotrophy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Bacterial Development and Multicellularity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 70,
+      "chapter_title": "Archaea",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Archaeal Cell Structure and Membranes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Archaeal Molecular Machinery"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Extremophiles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Methanogens"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Halophiles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Thermophiles and Acidophiles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Archaeal Phyla and Asgard Archaea"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Archaea in Ecosystems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Archaeal Ancestry of Eukaryotes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 71,
+      "chapter_title": "Protists",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Eukaryotic Supergroups"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Excavates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stramenopiles, Alveolates, and Rhizarians"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Archaeplastida"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Amoebozoans"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Opisthokonts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Algal Diversity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Protozoan Parasites"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Protist Life Cycles"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Protist Ecology and Symbiosis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 72,
+      "chapter_title": "Fungi",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fungal Structure and Growth"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fungal Nutrition and Ecology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reproduction and Life Cycles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chytrids and Early Diverging Fungi"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Zygomycetes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ascomycetes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Basidiomycetes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Yeasts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lichens"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Mycorrhizae"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fungal Pathogens"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Fungal Genetics and Biotechnology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 73,
+      "chapter_title": "Plant Diversity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origin of Land Plants"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Green Algae and Charophytes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Alternation of Generations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bryophytes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Seedless Vascular Plants"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evolution of Seeds"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gymnosperms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Origin of Angiosperms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Monocots and Eudicots"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Major Angiosperm Families"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Paleobotany"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Plant Systematics and Herbaria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 74,
+      "chapter_title": "Animal Origins and Body Plans",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Characteristics of Animals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Origin of Animals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Symmetry and Body Cavities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Protostomes and Deuterostomes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sponges"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Placozoans and Ctenophores"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cnidarians"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bilaterian Evolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cephalization and Segmentation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 75,
+      "chapter_title": "Protostome Invertebrates",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flatworms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rotifers and Lophophorates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mollusks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Annelids"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Nematodes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chelicerates and Myriapods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Crustaceans"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Insects"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Insect Metamorphosis and Social Insects"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Tardigrades and Other Ecdysozoans"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Parasitic Invertebrates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 76,
+      "chapter_title": "Deuterostomes and Vertebrate Diversity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Echinoderms and Hemichordates"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Invertebrate Chordates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Origin of Vertebrates"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Jawless Fishes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cartilaginous Fishes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ray Finned Fishes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lobe Finned Fishes and Tetrapod Origins"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Amphibians"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reptiles"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Birds and Dinosaur Evolution"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mammals, Monotremes, Marsupials, and Placentals"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Vertebrate Comparative Anatomy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 77,
+      "chapter_title": "Plant Structure and Anatomy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Plant Cell Types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Meristems and Growth"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dermal, Ground, and Vascular Tissue Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Root Anatomy and Modifications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stem Anatomy and Modifications"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Leaf Anatomy and Adaptations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Primary Growth"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Secondary Growth and Wood Formation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Flower Structure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fruit and Seed Structure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 78,
+      "chapter_title": "Plant Water and Nutrient Relations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Water Potential"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Water Uptake by Roots"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Xylem Transport and Cohesion Tension Theory"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transpiration and Stomatal Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Phloem Transport and Pressure Flow"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mineral Nutrient Requirements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nutrient Uptake and Transporters"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Soil Properties and Plant Nutrition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nitrogen Assimilation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Symbiotic Nitrogen Fixation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Carnivorous and Parasitic Plants"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Nutrient Deficiency Symptoms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 79,
+      "chapter_title": "Plant Hormones and Signaling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Auxin"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cytokinins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gibberellins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Abscisic Acid"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ethylene"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Brassinosteroids"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Jasmonates and Salicylic Acid"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Strigolactones and Other Regulators"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hormone Interactions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Plant Receptors and Signal Transduction"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Plant Growth Regulators in Agriculture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 80,
+      "chapter_title": "Plant Growth, Development, and Environmental Responses",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Seed Dormancy and Germination"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Photomorphogenesis and Phytochromes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cryptochromes and Phototropins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Phototropism and Gravitropism"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Photoperiodism and Flowering"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vernalization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Plant Circadian Clocks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Touch Responses and Thigmomorphogenesis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Senescence and Abscission"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fruit Ripening"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Drought, Salinity, and Temperature Stress"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Flooding and Heavy Metal Stress"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Secondary Metabolites"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Defense Against Herbivores and Pathogens"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Plant Immune Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 81,
+      "chapter_title": "Plant Reproduction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flower Development and the ABC Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gametophyte Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pollination Mechanisms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Double Fertilization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Self Incompatibility"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Seed Development"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fruit Types and Seed Dispersal"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Asexual Reproduction and Apomixis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Vegetative Propagation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pollinator Coevolution"
+        }
+      ]
+    },
+    {
+      "chapter_index": 82,
+      "chapter_title": "Plant Biotechnology and Crop Science",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Plant Tissue Culture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Agrobacterium Mediated Transformation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Genetically Modified Crops"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Plant Breeding Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Green Revolution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Crop Domestication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Plant Genome Editing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Biofortification"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainable Agriculture"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Plant Pathology and Integrated Pest Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ethnobotany and Medicinal Plants"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Bioenergy Crops"
+        }
+      ]
+    },
+    {
+      "chapter_index": 83,
+      "chapter_title": "Animal Tissues and Homeostasis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Epithelial Tissue"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Connective Tissue"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Muscle Tissue"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nervous Tissue"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Organs and Organ Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integumentary System"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Homeostasis Principles"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Negative and Positive Feedback"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Body Size Scaling and Allometry"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regulators and Conformers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Histology Techniques"
+        }
+      ]
+    },
+    {
+      "chapter_index": 84,
+      "chapter_title": "Nutrition and Digestion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nutritional Requirements of Animals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Feeding Strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digestive System Structures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mechanical and Chemical Digestion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digestive Enzymes and Secretions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Nutrient Absorption"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hormonal Regulation of Digestion"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Liver and Pancreas Functions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ruminants and Microbial Fermentation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Energy Balance and Appetite Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gut Microbiota and Intestinal Health"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Comparative Digestive Adaptations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 85,
+      "chapter_title": "Circulatory Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Open and Closed Circulatory Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Heart Structure and the Cardiac Cycle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cardiac Electrophysiology and Pacemaker Activity"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electrocardiography"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Blood Vessels and Hemodynamics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Blood Pressure Regulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capillary Exchange and Starling Forces"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Blood Composition and Hematopoiesis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hemostasis and Blood Clotting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Blood Groups and Transfusion"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lymphatic System"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cardiovascular Disease"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Comparative Cardiovascular Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 86,
+      "chapter_title": "Respiratory Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gas Exchange Surfaces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gills, Tracheae, and Lungs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mammalian Respiratory Anatomy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ventilation Mechanics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lung Volumes and Compliance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gas Transport in Blood"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Oxygen Hemoglobin Dissociation Curve"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Carbon Dioxide Transport and Acid Base Balance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Neural Control of Breathing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Avian Respiratory System"
+        },
+        {
+          "item_index": 11,
+          "item_title": "High Altitude and Diving Physiology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Respiratory Disease"
+        }
+      ]
+    },
+    {
+      "chapter_index": 87,
+      "chapter_title": "Osmoregulation and Excretion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Water and Salt Balance Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nitrogenous Waste Types"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Excretory Organs Across Animals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nephron Structure and Function"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Glomerular Filtration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tubular Reabsorption and Secretion"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Countercurrent Multiplication"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hormonal Control of Kidney Function"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Kidney Regulation of Acid Base Balance"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Osmoregulation in Marine and Freshwater Animals"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Kidney Disease and Dialysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 88,
+      "chapter_title": "Neuronal Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Neuron Structure and Glia"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resting Membrane Potential"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Action Potential Generation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Voltage Gated Channels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Propagation and Myelination"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Synapse Structure and Function"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Neurotransmitters and Receptors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Synaptic Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Synaptic Plasticity and Long Term Potentiation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Neuromodulation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Neuropharmacology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Electrophysiology Methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 89,
+      "chapter_title": "Nervous System Organization and Brain Function",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Evolution of Nervous Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Central and Peripheral Nervous Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Autonomic Nervous System"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Spinal Cord and Reflexes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Brain Regions and Their Functions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cerebral Cortex Organization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Limbic System and Emotion"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Learning and Memory"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Language and Cognition"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sleep and Consciousness"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Brain Development and Plasticity"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Neurodegenerative Diseases"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Neuroimaging and Brain Mapping"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Neural Circuits and Computation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 90,
+      "chapter_title": "Sensory Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of Sensory Transduction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mechanoreception and Touch"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pain and Nociception"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hearing and the Cochlea"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Balance and the Vestibular System"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Phototransduction and Vision"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Eye Structure and Visual Processing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Taste"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Olfaction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Thermoreception"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Electroreception and Magnetoreception"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Echolocation and Specialized Senses"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Invertebrate Sensory Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 91,
+      "chapter_title": "Muscle, Skeleton, and Movement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Skeletal Muscle Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sliding Filament Mechanism"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Excitation Contraction Coupling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Muscle Metabolism and Fatigue"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Muscle Fiber Types"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Smooth and Cardiac Muscle"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Motor Units and Force Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hydrostatic Skeletons, Exoskeletons, and Endoskeletons"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bone Structure and Remodeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Joints and Biomechanics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Locomotion in Water, Air, and Land"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Exercise Physiology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 92,
+      "chapter_title": "Endocrine Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hormone Classes and Mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hypothalamus and Pituitary"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Thyroid and Parathyroid"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Adrenal Gland"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pancreatic Hormones"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gonadal Hormones"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Calcium and Phosphate Homeostasis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Growth and Metabolic Hormones"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Stress Response"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Invertebrate Hormones and Pheromones"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Endocrine Disorders"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Endocrine Disrupting Chemicals"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Endocrine Feedback Loops"
+        }
+      ]
+    },
+    {
+      "chapter_index": 93,
+      "chapter_title": "Reproductive Physiology and Human Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reproductive Strategies Across Animals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Male Reproductive System"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Female Reproductive System"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Menstrual and Estrous Cycles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fertilization and Implantation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pregnancy and Placental Function"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Parturition and Lactation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fetal Development"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sexual Differentiation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Puberty and Reproductive Aging"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Contraception and Fertility Technologies"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Infertility and Reproductive Disorders"
+        }
+      ]
+    },
+    {
+      "chapter_index": 94,
+      "chapter_title": "Environmental and Comparative Physiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Thermoregulation Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ectotherms and Endotherms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Torpor and Hibernation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Metabolic Rate and Scaling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Adaptations to Cold and Heat"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Desert and Aquatic Adaptations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Circadian Clock Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Seasonal and Annual Rhythms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Migration Physiology"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Animal Toxins and Venoms"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Bioluminescence"
+        }
+      ]
+    },
+    {
+      "chapter_index": 95,
+      "chapter_title": "Innate Immunity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical and Chemical Barriers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pattern Recognition Receptors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Toll Like Receptors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inflammation and Chemokines"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Complement System"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Phagocytes and Phagocytosis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Natural Killer Cells"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Interferons and Antiviral Defense"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inflammasomes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fever and Acute Phase Response"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Innate Immunity in Invertebrates and Plants"
+        }
+      ]
+    },
+    {
+      "chapter_index": 96,
+      "chapter_title": "Adaptive Immunity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lymphoid Organs and Immune Cells"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Antigens and Epitopes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "B Cell Development and Activation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Antibody Structure and Classes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Antibody Diversity and Class Switching"
+        },
+        {
+          "item_index": 6,
+          "item_title": "T Cell Development and Thymic Selection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "T Cell Receptors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "MHC and Antigen Presentation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Helper and Cytotoxic T Cells"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regulatory T Cells"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cytokine Networks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Immunological Memory"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Mucosal Immunity"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Immune Tolerance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 97,
+      "chapter_title": "Immune Dysfunction, Vaccines, and Immunotherapy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hypersensitivity Reactions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Allergy and Asthma"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Autoimmune Diseases"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Immunodeficiency Disorders"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transplantation Immunology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tumor Immunology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vaccine Types and Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Monoclonal Antibodies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Checkpoint Inhibitors and CAR T Cells"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Immunological Techniques"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Immunosenescence"
+        }
+      ]
+    },
+    {
+      "chapter_index": 98,
+      "chapter_title": "Microbial Physiology and Growth",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microbial Growth Curves"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nutritional Types of Microbes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Culture Media and Isolation Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Environmental Factors Affecting Growth"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bacterial Cell Envelope Biosynthesis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Measuring Microbial Growth"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sterilization and Disinfection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bacterial Stress Responses"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Microbial Metabolism"
+        }
+      ]
+    },
+    {
+      "chapter_index": 99,
+      "chapter_title": "Microbial Genetics and Gene Transfer",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bacterial Chromosome and Plasmids"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bacterial Mutation and Selection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Conjugation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transformation and Competence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transduction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transposons and Integrons"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Restriction Modification Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Phage Genetics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Antibiotic Resistance Genes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pathogenicity Islands"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Synthetic Microbial Genomes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 100,
+      "chapter_title": "Microbial Ecology and Microbiomes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microbial Diversity in Nature"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Microbial Communities and Interactions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Biogeochemical Roles of Microbes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Soil Microbiology"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Aquatic and Marine Microbiology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Human Microbiome"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Symbiosis and Host Microbe Interactions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Culture Independent Methods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Microbial Mats and Extreme Habitats"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bioremediation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Probiotics and Microbiome Therapy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 101,
+      "chapter_title": "Infectious Disease and Epidemiology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Host Pathogen Interactions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Virulence Factors and Toxins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modes of Transmission"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Koch Postulates"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bacterial Diseases"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Viral Diseases"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fungal and Parasitic Diseases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vector Borne Diseases"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Emerging and Zoonotic Diseases"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Epidemiological Measures and Study Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Outbreak Investigation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Antibiotics and Mechanisms of Action"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Antimicrobial Resistance"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Antivirals, Antifungals, and Antiparasitics"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Vaccination Programs and Public Health"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Pandemic Preparedness"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Healthcare Associated Infections"
+        }
+      ]
+    },
+    {
+      "chapter_index": 102,
+      "chapter_title": "Foundations of Ecology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope and Levels of Ecology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Abiotic Factors and Limiting Resources"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Climate and Global Circulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Terrestrial Biomes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Freshwater Ecosystems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Niche and Habitat Concepts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Adaptations to Environments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ecological Field Methods and Sampling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Remote Sensing and Ecological Data"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scale and Hierarchy in Ecology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 103,
+      "chapter_title": "Population Ecology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Population Density and Distribution"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Estimating Population Size"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Life Tables and Survivorship"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Age Structure"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Exponential Growth"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Logistic Growth and Carrying Capacity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Life History Strategies r and K Selection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Density Dependence and Population Regulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Metapopulations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Population Viability Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Population Cycles"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Dispersal and Migration Patterns"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Human Population Dynamics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 104,
+      "chapter_title": "Species Interactions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Competition and Niche Partitioning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Competitive Exclusion Principle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predation and Predator Prey Dynamics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Herbivory"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Parasitism"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mutualism"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Commensalism and Amensalism"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Defensive Adaptations and Mimicry"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Facilitation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pollination and Seed Dispersal Interactions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Chemical Ecology and Allelopathy"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Trophic Cascades"
+        }
+      ]
+    },
+    {
+      "chapter_index": 105,
+      "chapter_title": "Community Ecology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Community Structure and Diversity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Species Richness and Evenness"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Diversity Indices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Food Webs and Trophic Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Keystone and Foundation Species"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ecological Succession"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Disturbance and Stability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Island Biogeography"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Species Area Relationships"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Community Assembly and Neutral Theory"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Latitudinal Diversity Gradient"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Invasive Species and Community Impacts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multivariate Community Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 106,
+      "chapter_title": "Ecosystem Ecology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Energy Flow and Trophic Efficiency"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Primary Production"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Secondary Production"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Decomposition and Detritus"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Carbon Cycle"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Nitrogen Cycle"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Phosphorus and Sulfur Cycles"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Water Cycle"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nutrient Limitation and Eutrophication"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ecosystem Services"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ecological Stoichiometry"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Stable Isotopes in Ecology"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ecosystem Modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 107,
+      "chapter_title": "Landscape Ecology and Biogeography",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Landscape Structure and Connectivity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Habitat Fragmentation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Edge Effects and Corridors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Historical Biogeography"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ecological Biogeography"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Plate Tectonics and Species Distribution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biogeographic Realms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Endemism and Biodiversity Hotspots"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Species Distribution Modeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Macroecology"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Paleoecology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 108,
+      "chapter_title": "Aquatic and Marine Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ocean Zones and Physical Oceanography"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Plankton and Marine Food Webs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Coral Reefs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Kelp Forests, Seagrasses, and Mangroves"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Estuaries and Intertidal Zones"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deep Sea and Hydrothermal Vent Communities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Polar Marine Ecosystems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lakes, Rivers, and Wetlands"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Fisheries Biology and Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Marine Mammals and Seabirds"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Marine Pollution and Ocean Acidification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 109,
+      "chapter_title": "Animal Behavior",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Proximate and Ultimate Causes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Instinct and Fixed Action Patterns"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Learning and Cognition in Animals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genetics of Behavior"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Foraging Behavior"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mating Systems and Parental Care"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Communication Signals"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Social Behavior and Group Living"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Eusociality"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Territoriality and Dominance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Migration and Navigation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Game Theory in Behavior"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Animal Culture and Tool Use"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Hormones and Behavioral Neuroscience"
+        }
+      ]
+    },
+    {
+      "chapter_index": 110,
+      "chapter_title": "Conservation Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Levels and Measurement of Biodiversity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Causes of Biodiversity Loss"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Extinction and Endangered Species"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Conservation Genetics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Protected Areas and Reserve Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Species Recovery Programs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ex Situ Conservation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Conservation Policy and Law"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Community Based Conservation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Wildlife Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Restoration Ecology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Rewilding and Species Revival"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Conservation Prioritization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 111,
+      "chapter_title": "Global Change Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Greenhouse Effect and Climate Change"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Species Range Shifts and Phenology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Land Use Change and Deforestation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pollution and Ecotoxicology"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Extreme Events and Ecosystem Disturbance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tipping Points and Resilience"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Carbon Sequestration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ecological Footprint and Sustainability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Planetary Boundaries"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nature Based Solutions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 112,
+      "chapter_title": "Structural Biology and Biophysics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "X Ray Crystallography"
+        },
+        {
+          "item_index": 2,
+          "item_title": "NMR Spectroscopy of Biomolecules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cryo EM Structure Determination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Small Angle Scattering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Spectroscopic Methods in Biology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Single Molecule Techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biophysics of Molecular Motors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Membrane Biophysics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Protein Dynamics and Allostery"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Thermodynamics of Molecular Binding"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Biomechanics of Cells and Tissues"
+        }
+      ]
+    },
+    {
+      "chapter_index": 113,
+      "chapter_title": "Systems and Synthetic Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Network Motifs and Feedback"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gene Circuit Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stochasticity in Gene Expression"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Metabolic Network Reconstruction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Flux Balance Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Whole Cell Modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Synthetic Gene Circuits"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Minimal Cells and Synthetic Genomes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Metabolic Engineering"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cell Free Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Biosafety and Biosecurity in Synthetic Biology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 114,
+      "chapter_title": "Mathematical Modeling in Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Differential Equation Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Population Growth and Interaction Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Epidemic Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Enzyme and Pharmacokinetic Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reaction Diffusion and Pattern Formation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stochastic and Agent Based Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Matrix Population Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Optimization and Game Theory"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Model Fitting and Validation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 115,
+      "chapter_title": "Biotechnology and Applied Biology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial Microbiology and Fermentation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bioreactors and Bioprocess Engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Biopharmaceuticals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Enzyme Technology"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agricultural Biotechnology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Environmental Biotechnology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Biofuels"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bioplastics and Biomaterials"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Diagnostics and Biosensors"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Forensic Biology and DNA Profiling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Food Biotechnology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Aquaculture Biotechnology"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Nanobiotechnology"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Intellectual Property in Biotechnology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 116,
+      "chapter_title": "Pharmacology, Toxicology, and Pathology Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Drug Targets and Receptor Pharmacology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pharmacokinetics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pharmacodynamics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Drug Discovery and Development"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Principles of Toxicology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Xenobiotic Metabolism and Cytochrome P450"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cell Injury and Adaptation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inflammation and Tissue Repair"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Genetic Toxicology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 117,
+      "chapter_title": "Bioethics, Biosafety, and Society",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Research Ethics and Human Subjects"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Animal Research Ethics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ethics of Genetic Engineering"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloning and Reproductive Technologies Ethics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Biosecurity and Dual Use Research"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Environmental Ethics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Research Misconduct and Conflicts of Interest"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Science Policy and Regulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Access and Benefit Sharing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Equity and Inclusion in Biology"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Philosophy of Biology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Science Communication and Public Understanding"
+        }
+      ]
+    },
+    {
+      "chapter_index": 118,
+      "chapter_title": "Laboratory and Field Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Laboratory Safety and Biosafety Levels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Solution Preparation and Measurement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Spectrophotometry"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chromatography Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electrophoresis Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Centrifugation Techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Aseptic Technique"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dissection and Specimen Preparation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Field Sampling and Survey Methods"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Animal Handling and Husbandry"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Laboratory Notebooks and Record Keeping"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Instrument Calibration and Quality Control"
+        }
+      ]
+    }
+  ]
+}

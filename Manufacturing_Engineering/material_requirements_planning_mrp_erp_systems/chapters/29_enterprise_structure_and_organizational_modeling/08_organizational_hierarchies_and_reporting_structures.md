@@ -1,0 +1,146 @@
+## Organizational Hierarchies and Reporting Structures
+
+
+### Overview
+
+Organizational hierarchies and reporting structures are the configuration layer that overlays management and human-resource reporting relationships onto the enterprise structure objects already established (company codes, plants, sales organizations, purchasing organizations, controlling objects). This topic differs from the earlier organizational elements in that it addresses **who reports to whom** and **how responsibility is aggregated for reporting purposes**, rather than *where* transactions physically occur or *how* value is posted. For MRP, these hierarchies are largely a reporting and workflow-routing concern rather than a planning-calculation input, but they govern how MRP exception messages are escalated, how planner responsibility is assigned, and how planning performance is rolled up for management review.
+
+### Types of Organizational Hierarchies
+
+```mermaid
+flowchart TD
+    A[Organizational Hierarchies] --> B[Structural/HR Hierarchy:<br/>Org Units, Positions, Reporting Lines]
+    A --> C[Functional/Responsibility Hierarchy:<br/>MRP Controller, Purchasing Group]
+    A --> D[Financial Reporting Hierarchy:<br/>Cost Center Groups, Profit Center Groups]
+    A --> E[Logistics Hierarchy:<br/>Plant Groups, Material Groups]
+    B --> F[Approval Workflows]
+    C --> G[Exception Message Routing]
+    D --> H[Management Reporting Rollups]
+    E --> I[Cross-Plant MRP Analysis]
+```
+
+#### Hierarchy Type Definitions
+
+| Hierarchy Type | Purpose | Governs |
+| --- | --- | --- |
+| Structural/HR Organizational Hierarchy | Represents actual reporting lines between employees, positions, and organizational units (departments, teams) | Approval workflows, authorization inheritance, personnel cost planning |
+| Functional/Responsibility Hierarchy | Assigns operational responsibility for specific materials, plants, or processes to individuals or groups | MRP controller assignment, purchasing group assignment, exception message routing |
+| Financial Reporting Hierarchy | Groups cost centers, profit centers, or business areas into rollup structures for management reporting | Consolidated cost/profitability reporting independent of legal entity structure |
+| Logistics/Master Data Hierarchy | Groups plants, materials, or vendors into classification structures for analysis | Cross-plant MRP performance comparison, material group-level demand aggregation |
+
+### The MRP Controller: Functional Responsibility Assignment
+
+The most direct link between organizational hierarchy and MRP itself is the **MRP controller** (also called a planner or buyer-planner in some implementations) — a master data field on every material's MRP view that assigns operational responsibility for that material's planning to a specific individual or team.
+
+```mermaid
+flowchart LR
+    A[Material Master:<br/>MRP View] --> B[MRP Controller Field:<br/>e.g., 'P01' - Raw Materials Planner]
+    B --> C[MRP Run Executes]
+    C --> D{Exception Message<br/>Generated?}
+    D -->|Yes| E[Routed to MRP Controller P01<br/>via Planning Worklist]
+    D -->|No| F[No Action Required]
+    E --> G[Planner Reviews and<br/>Takes Corrective Action]
+```
+
+| Element | Definition |
+| --- | --- |
+| MRP Controller Code | A short identifier (e.g., "P01," "BUYER-A") assigned per material per plant, representing the responsible planner |
+| MRP Controller Group | A collection of individual MRP controllers, allowing reports and worklists to be filtered by team rather than individual |
+| Planning Worklist / Cockpit | A tool that filters MRP exception messages, stock/requirements lists, and action items by MRP controller, enabling each planner to focus only on their assigned material scope |
+
+**Key Points**
+
+- The MRP controller assignment does not affect the netting calculation itself — two materials with different MRP controllers but identical MRP type, lot size, and safety stock parameters are planned using exactly the same logic.
+- MRP controller groupings are the primary mechanism by which a large material master (potentially tens of thousands of SKUs) is subdivided into manageable, individually-owned planning scopes, mirroring an organizational hierarchy (e.g., "Raw Materials Team," "Packaging Team," "Finished Goods Team") without requiring a separate configuration layer.
+- Reassigning a material's MRP controller (e.g., during a reorganization or personnel change) is a master data maintenance activity that takes effect on the next planning run without any disruption to the underlying planning parameters or open orders for that material.
+
+### Structural/HR Hierarchy and Its Indirect MRP Relevance
+
+While the formal HR organizational hierarchy (departments, positions, reporting lines) does not feed MRP's calculation, it intersects with MRP-adjacent processes in several ways:
+
+| Interaction Point | Description |
+| --- | --- |
+| Approval Workflow Routing | A purchase requisition generated by MRP that exceeds a value threshold may route through an approval workflow determined by the requester's or purchasing group's position in the organizational hierarchy |
+| Authorization Inheritance | A user's authorization to view or modify MRP-relevant master data (safety stock, lot size) is often scoped by their assignment within the organizational structure (e.g., only to plants within their department's responsibility) |
+| Personnel Cost Planning | Work center activity rates, which value MRP-driven production confirmations, are informed by personnel cost planning tied to the HR organizational structure, though the linkage to a specific work center is a separate master data assignment |
+
+```mermaid
+flowchart TD
+    A[MRP Generates Purchase Requisition<br/>Value: $50,000] --> B{Exceeds Approval<br/>Threshold?}
+    B -->|Yes| C[Routed per Organizational<br/>Hierarchy: Buyer to Manager]
+    B -->|No| D[Auto-Released for<br/>PO Conversion]
+    C --> E[Manager Approves/Rejects]
+    E --> D
+```
+
+**Key Points**
+
+- Approval hierarchies act as a governance layer applied *after* MRP has already determined the need and quantity — they do not alter what MRP calculates, only whether and how quickly the resulting requisition can proceed to execution.
+- Overly deep or slow approval hierarchies can introduce a practical lead-time penalty not captured in the material master's planned delivery time, a common gap between "system lead time" and "actual realized lead time" that planners must account for empirically.
+
+### Financial Reporting Hierarchies: Cost Center and Profit Center Groups
+
+Cost centers and profit centers (introduced in the chart of accounts/controlling area discussion) are typically organized into hierarchical **groups**, allowing management reporting to roll up individual cost objects into progressively broader categories independent of the legal entity or plant structure.
+
+```mermaid
+flowchart TD
+    A[Cost Center Group:<br/>Total Manufacturing] --> B[Cost Center Group:<br/>Plant 1000]
+    A --> C[Cost Center Group:<br/>Plant 2000]
+    B --> D[Cost Center: Assembly]
+    B --> E[Cost Center: Machining]
+    C --> F[Cost Center: Assembly]
+    C --> G[Cost Center: Packaging]
+```
+
+**Key Points**
+
+- These hierarchies allow the same underlying MRP-driven production cost data (accumulated at the individual cost center/work center level) to be viewed at multiple levels of aggregation — individual work center, plant, region, or global manufacturing — without requiring separate data collection.
+- A well-designed cost center hierarchy that mirrors the operational plant/work center structure makes it straightforward to trace an MRP-driven capacity or cost issue at a specific work center up to the management level at which a decision (e.g., capital investment, headcount) would actually be made.
+- Financial reporting hierarchies are typically maintained independently of the HR structural hierarchy, since financial responsibility and personnel reporting lines do not always align one-to-one (a plant manager may have P&L responsibility for a cost center group spanning several departments with distinct HR reporting lines).
+
+### Logistics Hierarchies: Plant and Material Groups
+
+For cross-plant analysis of MRP performance and demand aggregation, materials and plants are commonly organized into classification hierarchies distinct from both the legal/financial structure and the HR structure.
+
+| Hierarchy | Purpose |
+| --- | --- |
+| Material Group | Groups materials by product category or commodity type for procurement spend analysis and demand aggregation reporting |
+| Plant Group / Region | Groups plants geographically or by business line for cross-plant MRP exception reporting and capacity comparison |
+| Vendor Group | Groups vendors by category or region, often aligned with purchasing group responsibility, for spend consolidation and negotiation leverage |
+
+**Key Points**
+
+- Material group hierarchies allow demand planning and MRP exception review to be performed at an aggregated commodity level (e.g., "all fasteners across all plants are trending toward shortage") even though the actual MRP calculation always executes at the individual material/plant level.
+- These logistics hierarchies frequently exist purely for reporting and analysis (business intelligence layers, planning cockpits) and are not themselves configuration objects that MRP's core engine consumes during the netting calculation.
+
+### Integrated Example
+
+**Example**
+
+A global manufacturer's Plant 1000 has 200 active materials, subdivided across three MRP controllers: "P01" (raw materials), "P02" (packaging), and "P03" (finished goods).
+
+1. MRP controller P01 is part of the "Raw Materials Planning" team, which structurally reports to a Supply Chain Manager who also oversees "Packaging Planning" (P02's team) — this HR reporting line has no bearing on how MRP calculates net requirements for any material assigned to P01 or P02.
+2. During a nightly MRP run, several raw materials assigned to P01 generate exception messages for a rescheduling conflict; the planning cockpit filters these messages specifically to P01's worklist, based purely on the MRP controller field on each material master, not on the HR hierarchy.
+3. One exception concerns a purchase requisition whose estimated value exceeds the plant's auto-release threshold; the requisition routes through an approval workflow to P01's manager for sign-off before being released to the purchasing organization for conversion to a purchase order.
+4. Separately, at month-end, the Supply Chain Manager reviews a consolidated report showing total production cost for "Plant 1000 – Raw Materials Cost Center Group," a financial reporting hierarchy rollup that aggregates several individual work center cost centers — a structure maintained independently of, but informed by, the same underlying MRP-driven production activity that generated P01's exception messages earlier in the process.
+
+### Cross-Structure Integration Summary
+
+| Hierarchy Type | Primary Owner | MRP Interaction |
+| --- | --- | --- |
+| MRP Controller / Controller Group | Material Master (MM/PP) | Direct — determines planner responsibility and exception message routing; no effect on netting calculation |
+| HR Structural Hierarchy | Human Resources | Indirect — governs approval workflows and authorization scope for MRP-adjacent transactions |
+| Cost Center / Profit Center Groups | Controlling | Indirect — aggregates MRP-driven production cost data for management reporting |
+| Material Group / Plant Group | Materials Management / BI Layer | Indirect — enables cross-plant, cross-material aggregated analysis of MRP performance and exceptions |
+
+[Inference] The specific object names (MRP controller, MRP controller group, planning cockpit, cost center group) follow SAP ERP/S4HANA conventions as a widely referenced implementation pattern; other platforms (Oracle Cloud SCM's "planner" field, Microsoft Dynamics 365's "planner" and "buyer group") use analogous but differently named constructs, while the underlying principle that operational planner-responsibility hierarchies are maintained separately from HR reporting lines and financial rollup hierarchies is a general architectural characteristic of ERP systems.
+
+### Next Steps
+
+- **Related Topics**:
+  - MRP Exception Messages and Planning Worklists
+  - Purchase Requisition Release Strategies and Approval Workflows
+  - Cost Center Hierarchies and Management Reporting
+  - Material Group Classification and Spend Analysis
+  - Authorization Concepts and Role-Based Access in ERP
+  - Planner Workload Balancing and MRP Controller Assignment Strategy

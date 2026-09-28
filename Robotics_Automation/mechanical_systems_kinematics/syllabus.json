@@ -1,0 +1,1027 @@
+{
+  "topic": "Mechanical Systems & Kinematics",
+  "topic_slug": "mechanical_systems_kinematics",
+  "generated_at": "2026-09-26T08:34:37.149744",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Mechanical Systems and Machine Theory",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definitions of machines, mechanisms, and structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Historical development of mechanism design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Classification of mechanical systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The rigid body assumption and its limitations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Kinematics versus kinetics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Applications of kinematics across engineering disciplines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Kinematic Pairs, Chains, and Degrees of Freedom",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lower pairs and higher pairs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Classification of kinematic pairs by constraint type"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kinematic chains and closed versus open loops"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gruebler and Kutzbach mobility criteria"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Inversions of kinematic chains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Redundant constraints and idle degrees of freedom"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Coordinate Frames and Kinematic Analysis Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed frames and moving reference frames"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Absolute motion and relative motion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vector representation of link position"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Loop closure equations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Graphical versus analytical analysis methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Complex number and matrix methods in planar kinematics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Position and Displacement Analysis of Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Graphical position layout of linkages"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Analytical position analysis using loop equations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Transmission angle and its significance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Toggle positions and limit positions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coupler curve tracing and analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Displacement diagrams for machine elements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Velocity Analysis of Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The instantaneous center of velocity method"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Kennedy Aronhold theorem"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Relative velocity method and velocity polygons"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Analytical velocity analysis by differentiation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Velocity ratio and mechanical advantage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Angular velocity ratio theorem"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Acceleration Analysis of Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Relative acceleration method"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Normal and tangential acceleration components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Coriolis acceleration in sliding contact"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Acceleration polygons"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Klein construction for slider-crank mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Analytical acceleration analysis by differentiation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Four-Bar Linkage Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Grashof condition and linkage classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Crank-rocker, double-crank, and double-rocker forms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Coupler point curves and their properties"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transmission angle optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dead center positions in four-bar linkages"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Practical applications of four-bar linkages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Slider-Crank and Quick-Return Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kinematics of the offset slider-crank mechanism"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Whitworth quick-return mechanism"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The crank-shaper mechanism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Scotch yoke mechanism"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time ratio in quick-return mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Applications in reciprocating machinery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Straight-Line and Parallel-Motion Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Exact straight-line mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Approximate straight-line mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Watt and Chebyshev linkages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Peaucellier and Hart mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pantograph mechanisms and scaling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Parallel motion mechanisms in industrial use"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Intermittent-Motion and Special-Purpose Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Geneva mechanism and its design parameters"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ratchet and pawl mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Escapement mechanisms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Indexing mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Toggle mechanisms and mechanical advantage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Oldham coupling kinematics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Spatial Mechanisms, Screw Theory, and Special Joints",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classification of spatial mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spherical four-bar mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Screw theory and the instantaneous screw axis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "RSSR and other spatial linkage types"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Universal joints and velocity fluctuation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Constant-velocity joints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Cam-Follower Systems and Follower Motion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classification of cams and followers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Uniform velocity follower motion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simple harmonic follower motion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cycloidal follower motion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Polynomial and higher-order motion curves"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Follower jump and force closure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Cam Profile Synthesis and Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Graphical cam profile layout"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Analytical cam profile synthesis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pressure angle considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Undercutting and minimum base circle radius"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cam manufacturing methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cam dynamics at high operating speed"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Gear Tooth Geometry and Conjugate Action",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The law of gearing and conjugate profiles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Involute tooth profile generation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cycloidal tooth profile generation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gear tooth nomenclature"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Path of contact and arc of contact"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Contact ratio calculations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Gear Types, Manufacturing, and Interference",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Spur, helical, bevel, and worm gears"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Interference and its avoidance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Undercutting in gear manufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gear cutting and finishing processes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gear materials and heat treatment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gear inspection and quality standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Gear Trains and Epicyclic Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Simple and compound gear trains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reverted gear trains"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Epicyclic and planetary gear trains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tabular and formula methods for train ratios"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Differential mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automotive and industrial gear train applications"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Belt and Chain Drive Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flat belt drive kinematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "V-belt and timing belt drives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Belt tension ratio and slip"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chain drives and sprocket design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rope drives"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparison of flexible drive elements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Screw Threads, Power Screws, and Mechanical Advantage",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Screw thread forms and terminology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Power screw efficiency"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Self-locking and overhauling screws"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Differential and compound screws"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ball screws and roller screws"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Applications in lifting and positioning devices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Clutches, Brakes, and Couplings",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Friction clutch design and torque capacity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cone and multi-plate clutches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Band, block, and disc brakes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Braking torque and heat dissipation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rigid and flexible couplings"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Overload and safety couplings"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Bearings and Tribology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sliding contact bearing design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rolling contact bearings and load ratings"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lubrication regimes and friction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wear mechanisms in mechanical systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bearing selection criteria"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bearing failure analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Static and Dynamic Force Analysis of Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Free body diagrams of linkage members"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Superposition method in force analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "D'Alembert's principle and inertia forces"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Method of virtual work"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shaking force and shaking moment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pin and bearing reaction forces"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Balancing of Rotating Masses",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Static balancing of a single rotating mass"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Balancing of several masses in the same plane"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Balancing of masses in different planes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Graphical and analytical balancing methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Field balancing techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Balancing machines and equipment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Balancing of Reciprocating Masses and Engines",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Primary and secondary unbalanced forces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Partial balancing of locomotives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Balancing of in-line multi-cylinder engines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Balancing of V-engines and radial engines"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hammer blow and swaying couple"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Variation of tractive effort"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Flywheels and Turning Moment Fluctuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Turning moment diagrams for engines"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fluctuation of energy and speed"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Coefficient of fluctuation of speed"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Coefficient of fluctuation of energy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Flywheel sizing calculations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Flywheels in punching and shearing machines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Governors and Speed Control Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Watt, Porter, and Proell governors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hartnell and spring-loaded governors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensitivity, stability, and isochronism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Governor effort and power"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hunting in governors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparison of governors with modern speed control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Gyroscopic Effects and Stability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gyroscopic couple and precessional motion"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Effect of gyroscopic couple on ship pitching"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Effect of gyroscopic couple on ship rolling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stability of two-wheeled vehicles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stability of four-wheeled vehicles on a curved path"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gyroscopic effects in aircraft"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Fundamentals of Mechanical Vibration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Free undamped vibration of single degree of freedom systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Natural frequency calculation methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Damped free vibration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Logarithmic decrement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Types of damping"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Energy methods in vibration analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Damped, Forced, and Multi-Degree-of-Freedom Vibration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Forced vibration and resonance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vibration isolation and transmissibility"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two degree of freedom systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vibration absorbers and dynamic dampers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Introduction to modal analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vibration measuring instruments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Torsional Vibration and Rotor Dynamics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Torsional vibration of single rotor systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Two and three rotor torsional systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Whirling of rotating shafts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Critical speed calculations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rotor balancing and dynamic stability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Torsional vibration dampers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Robot Kinematics and Manipulator Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Denavit-Hartenberg parameter convention"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forward kinematics of serial manipulators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inverse kinematics solution methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Jacobian matrices and velocity kinematics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Workspace and singularity analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Parallel manipulator kinematics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Mechanism Synthesis and Optimal Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Type, number, and dimensional synthesis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Freudenstein equation for function generation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Path generation and motion generation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Precision point synthesis and Chebyshev spacing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Optimization techniques in mechanism design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Computer-aided synthesis approaches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Computational Kinematics and Multibody Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Overview of multibody dynamics software"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Numerical methods for kinematic analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Using MATLAB and Python for mechanism analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Finite element analysis in mechanical design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CAD integration with motion simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Validating simulations against physical prototypes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Compliant Mechanisms and Micro and Soft Robotic Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Compliant mechanism fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Flexure hinges and pseudo-rigid-body models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Topology optimization of compliant mechanisms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "MEMS mechanism design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Origami-inspired mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Soft robotics kinematics and actuation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Applied Mechanical Systems and Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automotive steering and suspension kinematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial machinery mechanism design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Aerospace mechanism applications"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mechanism failure analysis and case studies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Emerging trends in mechanism design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Interdisciplinary applications of kinematics"
+        }
+      ]
+    }
+  ]
+}

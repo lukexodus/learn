@@ -1,0 +1,2917 @@
+{
+  "topic": "Total Cost of Ownership (TCO) & Make-or-Buy Analysis",
+  "topic_slug": "total_cost_of_ownership_tco_makeorbuy_analysis",
+  "generated_at": "2026-09-24T11:06:22.088467",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Total Cost of Ownership",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition and Scope of Total Cost of Ownership"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Origins and Evolution of TCO Thinking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Purchase Price vs Total Cost Perspective"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Iceberg Model of Visible and Hidden Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "TCO vs Life Cycle Costing vs Whole Life Costing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "TCO vs Total Cost of Acquisition vs Total Cost of Use"
+        },
+        {
+          "item_index": 7,
+          "item_title": "TCO vs Cost Benefit Analysis vs Return on Investment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Purposes and Typical Use Cases of TCO Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "When TCO Analysis Is Worth the Effort"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Stakeholders and Roles in TCO Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Limitations and Common Misconceptions of TCO"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Core Terminology and Glossary"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Cost Concepts and Cost Behavior",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed, Variable, and Semi Variable Costs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Direct vs Indirect Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sunk Costs and the Sunk Cost Fallacy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Opportunity Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Incremental and Marginal Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Relevant vs Irrelevant Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Avoidable vs Unavoidable Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Committed vs Discretionary Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Step Costs and Capacity Thresholds"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capital Expenditure vs Operating Expenditure"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cost Drivers and Cost Objects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Economies of Scale and Scope"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Learning Curves and Experience Curves"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cost Inflation, Escalation, and Deflation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Cost Accounting Methods for Ownership Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Overhead, Cost Pools, and Allocation Bases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Absorption vs Variable Costing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Activity Based Costing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Driven Activity Based Costing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Standard Costing and Variance Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Job Order and Process Costing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fully Loaded Labor Rate Calculation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cost Center Allocation and Chargeback Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transfer Pricing Fundamentals"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cost Volume Profit Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Theory of Constraints and Throughput Accounting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Target Costing and Kaizen Costing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cost Estimation Using High Low and Regression Methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Financial Mathematics for Cost Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Time Value of Money"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Present Value and Future Value"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Annuities and Perpetuities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discount Rate Selection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Weighted Average Cost of Capital and Hurdle Rates"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Net Present Value"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Internal Rate of Return and Its Pitfalls"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modified Internal Rate of Return"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Payback and Discounted Payback"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Profitability Index"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Equivalent Annual Cost and Annualized Comparisons"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Real vs Nominal Cash Flows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Inflation and Price Escalation Modeling"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Currency and Exchange Rate Effects"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Analysis Horizon and Terminal Value"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Public Sector and Social Discount Rates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Depreciation, Tax, and Accounting Treatment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Depreciation Methods Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Straight Line and Declining Balance Depreciation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Accelerated Depreciation and Tax Schemes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Depreciation Tax Shield"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Salvage Value and Residual Value"
+        },
+        {
+          "item_index": 6,
+          "item_title": "After Tax Cash Flow Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capitalization vs Expensing Rules"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lease Accounting Under IFRS 16 and ASC 842"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Operating vs Finance Leases"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lease vs Buy Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Effects on Balance Sheet, EBITDA, and Financial Ratios"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Asset Impairment and Write Downs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Budgeting Implications of Capital vs Operating Spend"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Government and Nonprofit Accounting Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "TCO Cost Taxonomy and Cost Breakdown Structures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost Breakdown Structure Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pre Acquisition and Acquisition Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Implementation, Integration, and Commissioning Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Training and Change Adoption Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Operating and Consumables Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Energy and Utility Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maintenance, Repair, and Spare Parts Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Support, Service, and Warranty Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Administration and Management Overhead Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Downtime and Business Disruption Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Security, Insurance, and Liability Costs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Compliance, Audit, and Regulatory Costs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Upgrade, Refresh, and Obsolescence Costs"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Disposal, Decommissioning, and End of Life Costs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Hidden, Indirect, and Soft Costs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Opportunity and Strategic Costs"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Environmental and Social Costs"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Choosing Cost Categories and Model Granularity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Life Cycle Costing and Asset Life Cycle Economics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Asset Life Cycle Stages"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cost Commitment and Cost Incurrence Curves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Design Influence on Life Cycle Cost"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Design to Cost and Design for Total Cost"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Life Cycle Costing Standards and Guidelines"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Economic Life vs Physical Life vs Technological Life"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Optimal Replacement Timing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Repair vs Replace Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Refurbish, Remanufacture, and Life Extension Decisions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Residual Value and Secondary Market Considerations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Levelized Cost Methods"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Whole Life Value and Total Value of Ownership"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Reliability, Maintenance, and Support Economics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reliability, Availability, and Maintainability Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Failure Rates and the Bathtub Curve"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mean Time Between Failures and Mean Time to Repair"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Availability and Downtime Cost Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Preventive, Predictive, and Corrective Maintenance Economics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Condition Based and Reliability Centered Maintenance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Total Productive Maintenance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Spare Parts and MRO Inventory Optimization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Warranty Structures and Warranty Cost Modeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Service Contracts and Extended Warranties"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Failure Mode and Effects Analysis for Cost Impact"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Obsolescence Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "TCO Methodology and Modeling Process",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining Decision Context and Objectives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scoping and Boundary Setting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Identifying Alternatives and the Baseline Option"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Selecting the Analysis Horizon"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building the Cost Element List"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Architecture and Structure"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Documenting Assumptions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Normalizing Alternatives for Fair Comparison"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Incorporating Discounting and Escalation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scenario and Baseline Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Model Validation and Peer Review"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Interpreting and Ranking Results"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Presenting Results to Decision Makers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Model Maintenance and Refresh Cycles"
+        },
+        {
+          "item_index": 15,
+          "item_title": "TCO Templates and Standard Frameworks"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Audit Trails and Reproducibility"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Common Modeling Errors and Biases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Data Collection and Cost Estimation Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Requirements Planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Internal Data Sources and Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "External Data Sources and Benchmarks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vendor Quotations and Requests for Information"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Process Mapping and Value Stream Mapping for Cost Discovery"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bottom Up Estimating"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Top Down Estimating"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Analogous Estimating"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Parametric Estimating"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Expert Judgment and Delphi Method"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Interviews, Surveys, and Workshops"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Time Studies and Activity Sampling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Estimating Labor, Overhead, and Facility Costs"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Estimating Failure, Warranty, and Maintenance Costs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Estimating Soft and Intangible Costs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Cost Forecasting and Trend Analysis"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Estimate Classes and Accuracy Ranges"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Data Quality Assessment and Cleansing"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Handling Missing and Conflicting Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Uncertainty, Risk, and Sensitivity Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources and Types of Uncertainty"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sensitivity Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tornado Diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scenario Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Break Even and Indifference Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Expected Value Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Decision Trees"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Probability Distributions for Cost Inputs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Monte Carlo Simulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Risk Adjusted Discount Rates and Certainty Equivalents"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Contingency and Management Reserve Setting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Risk Registers and Risk Costing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Stress Testing and Worst Case Analysis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Minimax Regret and Robust Decision Making"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Real Options Analysis"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Communicating Uncertainty to Decision Makers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Value, Benefits, and Multi Criteria Evaluation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost vs Value vs Price"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Benefit Identification and Quantification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Productivity and Efficiency Gains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Revenue and Growth Impacts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost of Quality and Cost of Poor Quality"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Customer Experience and Retention Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Valuing Intangible Benefits"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Strategic Flexibility and Optionality Value"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cost Benefit Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cost Effectiveness Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Weighted Scoring Models"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Analytic Hierarchy Process"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi Criteria Decision Analysis Methods"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Best Value Evaluation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Balancing Cost and Non Cost Criteria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "TCO in Procurement and Supplier Selection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Total Cost Approach to Purchasing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Total Cost of Acquisition Components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supplier Comparison Using TCO"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Price Analysis and Cost Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Should Cost Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cost Breakdown Analysis of Supplier Quotes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Open Book Costing and Cost Transparency"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Volume Discounts and Price Break Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Payment Terms and Working Capital Effects"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Quality, Inspection, and Rejection Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supplier Performance and Delivery Reliability Costs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Spend Analysis and Category Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Kraljic Portfolio and Category Strategy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Negotiation Using TCO Evidence"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Contract Pricing Structures and Their Cost Impact"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Sourcing Event Design Using TCO"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Procurement Savings Measurement and Cost Avoidance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Landed Cost, Inventory, and Supply Chain Cost Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Landed Cost Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Freight, Insurance, and Logistics Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Duties, Tariffs, and Customs Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Incoterms and Cost Responsibility"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Inventory Carrying Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ordering and Setup Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Economic Order Quantity and Variants"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safety Stock and Service Level Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lead Time and Pipeline Inventory Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Warehousing and Handling Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supply Chain Network Cost Modeling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Total Cost of Supply Chain and Cost to Serve"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Offshoring vs Nearshoring Total Cost Comparison"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Supply Disruption and Resilience Costs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "TCO for IT Infrastructure and Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IT TCO Frameworks and Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardware Ownership Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Software Licensing Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Perpetual vs Subscription Licensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Open Source Software TCO"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Software Maintenance and Support Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Implementation and Customization Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Integration and Interoperability Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "End User Support and Productivity Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network and Connectivity Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Center Power, Cooling, and Space Costs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Disaster Recovery and Business Continuity Costs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "IT Security Ownership Costs"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Licensing Audit and Compliance Exposure"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Technical Debt as a Cost"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Refresh Cycles and Lifecycle Management"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Shadow IT and Unmanaged Spend"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Enterprise Application and ERP TCO"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "TCO for Cloud Computing and FinOps",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cloud Service Models and Cost Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "On Premises vs Cloud TCO Comparison"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hybrid and Multi Cloud Cost Considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Pricing Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reserved Capacity, Savings Plans, and Spot Pricing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Storage Tiers and Data Lifecycle Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Egress and Transfer Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Managed Services vs Self Managed Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cloud Migration and Refactoring Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Vendor Lock In and Portability Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cloud Cost Allocation and Tagging"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Showback and Chargeback"
+        },
+        {
+          "item_index": 13,
+          "item_title": "FinOps Principles and Practices"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Unit Economics and Cost Per Transaction"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Rightsizing and Cost Optimization Levers"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Cloud Cost Forecasting and Budgeting"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Sustainability and Carbon Cost in Cloud"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "TCO for Artificial Intelligence and Data Platforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AI Cost Structure Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Compute, GPU, and Accelerator Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Training vs Inference Cost Profiles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Token Based and Usage Based Pricing Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Acquisition, Labeling, and Preparation Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Storage, Pipelines, and Governance Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Model Development and Experimentation Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "MLOps and LLMOps Operating Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Evaluation, Monitoring, and Drift Management Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Talent and Team Structure Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hosted API vs Self Hosted Model Economics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Model Selection and Cost Performance Tradeoffs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Caching, Batching, and Inference Optimization"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Responsible AI, Compliance, and Safety Costs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "AI Business Cases and Value Realization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "TCO for Manufacturing and Capital Equipment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capital Equipment Selection Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Machine and Equipment Ownership Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tooling, Fixtures, and Setup Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Automation and Robotics Economics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Overall Equipment Effectiveness and Cost Impact"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Throughput and Capacity Cost Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scrap, Rework, and Yield Losses"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Changeover and Downtime Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Energy and Utility Consumption Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Floor Space and Facility Allocation Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Retrofit, Upgrade, and Modernization Economics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Asset Management Systems and Data"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Total Cost Comparison of Production Technologies"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Additive Manufacturing Cost Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "TCO for Fleet, Vehicles, and Mobility",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vehicle Ownership Cost Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fuel and Energy Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Electric vs Internal Combustion Vehicle TCO"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Charging Infrastructure and Grid Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Depreciation and Residual Value Forecasting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Insurance, Registration, and Tax Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maintenance, Tire, and Repair Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Driver Labor and Productivity Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Telematics and Fleet Analytics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cost Per Mile and Cost Per Kilometer Metrics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Replacement Cycle Optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Own vs Lease vs Rent Fleet Decisions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Alternative Fuel and Fleet Electrification Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "TCO for Facilities, Real Estate, and Energy Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Building Life Cycle Cost Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lease vs Own Real Estate Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Occupancy and Space Utilization Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Facilities Management Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Energy Efficiency Investment Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Levelized Cost of Energy"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Renewable Energy and Storage Economics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Utility Tariffs and Demand Charges"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Power Purchase Agreements"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Retrofit Payback Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Green Building and Certification Costs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "TCO in Healthcare, Public Sector, and Infrastructure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Medical Equipment Ownership Costs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Healthcare Consumables and Supplies Cost Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Health Technology Assessment Concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Public Procurement and Life Cycle Cost Evaluation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Public Budgeting Constraints and Appropriation Cycles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Infrastructure Asset Cost of Ownership"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Defense and Aerospace Sustainment Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Telecommunications Infrastructure TCO"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Education and Institutional Technology TCO"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Consumer and Household Ownership Costs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "TCO Driven Cost Reduction and Value Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Value Analysis and Value Engineering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Specification Rationalization and Standardization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Demand Management and Policy Compliance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Volume Consolidation and Purchasing Leverage"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Design for Manufacturability and Assembly"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Design for Maintainability and Serviceability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lean and Six Sigma for Cost Reduction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier Collaboration for Cost Reduction"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Process Automation and Efficiency Investments"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Life Cycle Cost Optimization Tradeoffs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Total Cost Reduction Roadmaps"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tracking and Sustaining Savings"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Foundations of Make or Buy Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition and Scope of Make or Buy Decisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Make, Buy, Lease, Partner, and Hybrid Options"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Insourcing, Outsourcing, Offshoring, and Reshoring Terminology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Strategic, Tactical, and Operational Sourcing Decisions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Products, Components, Processes, Services, and Functions as Decision Units"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Triggers for Make or Buy Reviews"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vertical Integration Spectrum"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Core vs Non Core Activities"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Historical Evolution of Sourcing Practice"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Relationship Between Make or Buy and TCO"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Make or Buy Considerations by Organization Size and Maturity"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Stakeholders and Decision Rights"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Make or Buy Decision Lifecycle Overview"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Common Objectives and Success Metrics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Theoretical Foundations of Sourcing Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transaction Cost Economics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Asset Specificity, Uncertainty, and Transaction Frequency"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Markets, Hybrids, and Hierarchies as Governance Structures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Resource Based View of the Firm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Core Competence Theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dynamic Capabilities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Property Rights and Incomplete Contracts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Agency Theory and Principal Agent Problems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Knowledge Based View of the Firm"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Value Chain and Five Forces Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Modularity and Product Architecture"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Industry Clockspeed and Sourcing Timing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hold Up Problems and Bargaining Power"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Hollowing Out Risk and Capability Erosion"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Strategic Fit and Core Competency Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Identifying Core Competencies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capability Mapping and Gap Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Strategic Importance vs Relative Capability Matrix"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Value Chain Analysis for Sourcing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Differentiating vs Commodity Activities"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Intellectual Property and Proprietary Knowledge Protection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Innovation, Learning, and Knowledge Retention Considerations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Market Analysis and Supplier Landscape"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Competitive Benchmarking of Sourcing Choices"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capacity Utilization and Scale Considerations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Speed to Market and Flexibility Needs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Brand, Quality, and Customer Perception Considerations"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Make or Buy Across Product and Technology Life Cycles"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Alignment with Corporate Strategy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Quantitative Cost Analysis for Make or Buy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Relevant Cost Analysis for Make or Buy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Incremental Cost Comparison"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Avoidable Fixed Costs and Overhead Reallocation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Opportunity Cost of Capacity and Resources"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Make Cost Build Up"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Buy Cost Build Up"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Applying Total Cost of Ownership to Make and Buy Alternatives"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Benchmarking Outsourced Service Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Contribution Margin Approach"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Break Even Volume and Indifference Point Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Volume Sensitivity and Demand Variability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Step Cost Capacity Expansion"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Make or Buy with Constrained Resources"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Multi Product Make or Buy with Linear Programming"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Learning Curve Effects on Make Cost"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Capital Investment Analysis for Make Options"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Multi Year Discounted Make or Buy Comparison"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Internal Transfer Pricing in Make Decisions"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Make or Buy Decision Trees and Expected Value"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Hidden, Transaction, and Transition Costs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Search, Negotiation, Monitoring, and Enforcement Costs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supplier Selection and Qualification Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Contract Management and Governance Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Retained Organization Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coordination and Communication Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Quality Assurance and Oversight Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scope Change and Change Order Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transition and Knowledge Transfer Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Severance and Restructuring Costs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Stranded Assets and Stranded Costs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Switching and Exit Costs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cultural, Language, and Time Zone Costs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hidden Costs of Insourcing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cost Creep Over Contract Life"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Cost of Lost Control and Lost Learning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Risk Assessment in Sourcing Decisions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Continuity Risk"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supplier Financial Stability Risk"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quality and Performance Risk"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single Source vs Multi Source Risk"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Country, Geopolitical, and Trade Risk"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Currency and Commodity Price Risk"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Intellectual Property Leakage and Competitor Creation Risk"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vendor Lock In and Dependency Risk"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Regulatory and Compliance Risk"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Privacy and Information Security Risk"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reputation and ESG Risk"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Technology Obsolescence Risk"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Internal Execution and Capacity Risk"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Risk Scoring and Heat Maps"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Risk Mitigation and Contingency Strategies"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Business Continuity and Exit Planning"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Risk Adjusted Make or Buy Comparison"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Make or Buy Decision Frameworks and Tools",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "End to End Make or Buy Decision Process"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Applying Weighted Scoring to Sourcing Decisions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Prioritizing Sourcing Decisions Across a Portfolio"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Combining Total Cost and Strategic Factors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scenario Planning for Sourcing Strategy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Balanced Scorecard for Sourcing Evaluation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Feasibility Studies and Business Cases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pilot Programs and Proof of Concept"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Stage Gate and Approval Governance"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reversibility and Option Value Assessment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Decision Documentation and Audit Trails"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sourcing Committees and Decision Rights"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Post Decision Review Triggers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Sourcing Models and Alternatives to Pure Make or Buy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Full vs Selective Outsourcing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cosourcing and Multisourcing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Insourcing and Backsourcing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Onshoring, Nearshoring, Offshoring, and Friendshoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Joint Ventures and Strategic Alliances"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Contract Manufacturing and Original Design Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Build Operate Transfer Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Captive Centers and Shared Services"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Process Outsourcing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Knowledge Process Outsourcing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Managed Services vs Staff Augmentation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Crowdsourcing and Gig Platforms"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Licensing, Franchising, and Royalty Models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Third Party and Fourth Party Logistics"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Vested Outsourcing"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Service Integration and Management"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Platform and Ecosystem Sourcing"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Product as a Service and Subscription Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Supplier Selection and the Buy Process",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Requirements Definition and Specification Writing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sourcing Strategy Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Requests for Information, Quotation, and Proposal"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supplier Market Research and Longlisting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supplier Prequalification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier Evaluation Criteria and Scoring"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Due Diligence and Site Audits"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Financial Health Assessment of Suppliers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bid Evaluation Using TCO"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Auctions and Competitive Bidding Strategies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Negotiation Planning and Tactics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Contract Award and Onboarding"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Supplier Development"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Preferred Supplier and Approved Vendor Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Outsourcing Contracts, Pricing, and Service Levels",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Master Services Agreements and Statements of Work"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fixed Price, Time and Materials, and Cost Plus Pricing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Unit Based and Transaction Based Pricing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gain Sharing and Risk Sharing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Outcome Based and Performance Based Contracts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Service Level Agreements and Key Performance Indicators"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Service Credits and Penalties"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Volume Commitments and Minimum Purchase Clauses"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Price Adjustment and Indexation Clauses"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Benchmarking and Most Favored Customer Clauses"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Intellectual Property and Data Ownership Clauses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Termination Rights and Step In Rights"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Exit Assistance and Transition Out Provisions"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Liability, Indemnification, and Insurance Clauses"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Relational Contracting and Incomplete Contracts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Governing and Managing Outsourced Relationships",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Governance Structures and Operating Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Relationship Management Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Performance Monitoring and Reporting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Continuous Improvement and Innovation Sharing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dispute Resolution and Escalation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Benefits Realization Tracking"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cost Tracking Against the Business Case"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Retained Organization Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Supplier Risk Monitoring"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Contract Renewal, Rebid, and Insourcing Reviews"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vendor Consolidation and Rationalization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Change Management for Sourcing Transitions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Stakeholder and Employee Communication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Implementing Make and Insourcing Decisions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capacity Planning for In House Production"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capital and Facility Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Talent Acquisition and Capability Building"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Process Design and Lean Operations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ramp Up Planning and Learning Curve Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Quality Systems and Certification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scaling and Utilization Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Internal Service Level Agreements"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Insourcing Transition Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Managing Dual Sourcing During Transition"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Monitoring In House Cost Performance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Make or Buy in Manufacturing and Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Component and Subassembly Make or Buy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contract Manufacturing Decisions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tooling Ownership and Supplier Tooling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Design Ownership and Specification Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capacity Flex and Peak Demand Coverage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Raw Material and Commodity Sourcing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quality Certification and Regulatory Traceability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Logistics and Warehousing Make or Buy"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Maintenance and Repair Outsourcing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Packaging and Finishing Operations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Engineering and Research and Development Outsourcing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Localization and Local Content Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Make or Buy in Software, IT, and Digital Services",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Build vs Buy vs Configure for Software"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Commercial Off the Shelf vs Custom Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Open Source Adoption Decisions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Software as a Service vs Self Hosted"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Platform Selection and Ecosystem Dependency"
+        },
+        {
+          "item_index": 6,
+          "item_title": "In House vs Outsourced Development"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Offshore and Nearshore Development Teams"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Managed Services and Infrastructure Outsourcing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Center vs Colocation vs Cloud"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cybersecurity Operations Sourcing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "AI Model Build vs Buy vs Fine Tune"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Low Code and No Code Platform Decisions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Long Term Ownership Burden of Custom Software"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Exit Strategy and Data Portability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Make or Buy in Business Services and Support Functions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human Resources and Payroll Outsourcing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Finance and Accounting Outsourcing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Customer Support and Contact Center Sourcing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Legal and Compliance Services Sourcing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Marketing, Creative, and Content Services Sourcing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Facilities and Property Services Sourcing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Security and Guard Services Sourcing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Training and Learning Services Sourcing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Procurement Function Outsourcing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Shared Services Center Design Decisions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Workforce Transition Planning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Service Quality and Customer Experience Safeguards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Make or Buy in Public Sector and Regulated Industries",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Public Sector Outsourcing and Contracting Out"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Public Procurement Rules and Transparency"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Privatization and Concession Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Public Private Partnerships and Value for Money"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shared Services Across Agencies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Accountability and Public Interest Considerations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Healthcare Services Sourcing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Financial Services Outsourcing and Regulatory Expectations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Defense and Critical Infrastructure Sourcing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Sovereignty and Localization Requirements"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Regulated Industry Vendor Oversight"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Financial Impact and Business Case Modeling for Sourcing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Building the Sourcing Business Case"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Baseline Cost Establishment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "One Time vs Recurring Cost Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cash Flow Profile and Funding Requirements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Restructuring Provisions and Transition Budgets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Impact on EBITDA, Margins, and Return on Assets"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Working Capital and Payment Term Effects"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Budget Ownership and Cost Center Impacts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario Testing of the Business Case"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Savings Validation and Benefit Tracking"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Savings Erosion and Realization Risk"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Financial Reporting to Stakeholders"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Legal, Regulatory, and Ethical Considerations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Employment Law and Workforce Transfer Rules"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Labor Relations and Consultation Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Public Tendering and Procurement Law"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Protection and Privacy Regulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Export Controls and Sanctions Compliance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trade Agreements, Tariffs, and Rules of Origin"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Antitrust and Competition Law Considerations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Anti Bribery and Corruption Compliance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tax Implications of Sourcing Structures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Transfer Pricing Regulation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Industry Specific Regulatory Requirements"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Audit, Assurance, and Third Party Risk Standards"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ethical Considerations in Outsourcing and Offshoring"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Conflict of Interest and Procurement Integrity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Sustainability, ESG, and Social Factors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Environmental Cost Accounting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Life Cycle Assessment Integration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Carbon Pricing and Internal Carbon Prices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supply Chain Emissions Accounting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Circular Economy and Product Life Extension"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Green and Sustainable Procurement"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Energy Efficiency and Renewable Sourcing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Waste, Recycling, and Extended Producer Responsibility"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ethical Sourcing and Supply Chain Due Diligence"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Human Rights and Modern Slavery Compliance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supplier Diversity and Local Economic Impact"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Externalities and Shadow Pricing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "ESG Reporting Frameworks and Disclosure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Behavioral and Organizational Aspects of Decision Making",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cognitive Biases in Cost and Sourcing Decisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Anchoring, Optimism Bias, and Escalation of Commitment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Organizational Politics and Incentive Conflicts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stakeholder Analysis and Engagement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building Consensus and Executive Sponsorship"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Change Management and Adoption"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Communicating TCO Results Persuasively"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Storytelling with Cost Data"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Decision Making Under Time Pressure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ethics and Integrity in Cost Modeling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Organizational Learning from Past Decisions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Analytical Tools and Modeling Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Spreadsheet TCO Model Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scenario Managers and Data Tables"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensitivity Automation and Tornado Charts in Spreadsheets"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Monte Carlo Simulation Tools"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Python for Cost Modeling and Simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Optimization Solvers and Linear Programming Tools"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Visualization for Cost Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dashboards and Executive Reporting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Procurement and Spend Analytics Platforms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ERP and Cost Data Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Enterprise Asset Management Systems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cloud Cost Management Tools"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Vendor TCO Calculators and Their Biases"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Model Governance and Version Control"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Machine Learning for Cost Prediction"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Automation of Cost Data Pipelines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Advanced Topics and Emerging Trends",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Real Options in Sourcing Flexibility"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Game Theory in Supplier Negotiations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stochastic Optimization for Sourcing Portfolios"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dynamic Programming for Replacement Policy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi Tier Supply Chain Cost Visibility"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Resilience vs Efficiency Tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Twins for Cost Simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Automation and Generative AI as Alternatives to Outsourcing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Servitization and Outcome Based Business Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pay Per Use and Consumption Based Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Platform Economics and Marketplaces"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reshoring and Supply Chain Regionalization Trends"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Blockchain and Traceability in Sourcing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Future of Work and Distributed Workforces"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Geopolitics and Strategic Autonomy in Sourcing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Standards, Certifications, and Professional Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Life Cycle Costing and Asset Management Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sustainable Procurement Standards"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Procurement and Supply Management Professional Bodies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Certification Pathways for Supply Management and Cost Professionals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost Engineering and Estimating Professional Practice"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Management Accounting Professional Practice"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Public Sector Guidance and Government Publications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Building a Personal TCO and Sourcing Toolkit"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Continuing Education Pathways"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Case Studies and Applied Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing Make or Buy Case Study"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contract Manufacturing Transition Case Study"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cloud Migration TCO Case Study"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet Electrification TCO Case Study"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software Build vs Buy Case Study"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Outsourcing Failure and Backsourcing Case Study"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Successful Insourcing Case Study"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Public Sector Technology Procurement Case Study"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Facilities and Energy Investment Case Study"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supplier Selection Using TCO Case Study"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Post Implementation Review Methods"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lessons Learned and Pattern Recognition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Capstone Projects and Practical Templates",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "End to End TCO Model Capstone"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Make or Buy Decision Package Capstone"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Executive Briefing and Recommendation Memo"
+        },
+        {
+          "item_index": 4,
+          "item_title": "TCO Analysis Checklist"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Make or Buy Decision Checklist"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Assumption Log Template"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cost Breakdown Structure Template"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier Comparison Template"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Risk Register Template"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Self Assessment and Mastery Review"
+        }
+      ]
+    }
+  ]
+}

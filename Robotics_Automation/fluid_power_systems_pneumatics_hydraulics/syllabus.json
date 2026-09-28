@@ -1,0 +1,863 @@
+{
+  "topic": "Fluid Power Systems (Pneumatics & Hydraulics)",
+  "topic_slug": "fluid_power_systems_pneumatics_hydraulics",
+  "generated_at": "2026-09-26T18:44:27.656582",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Fluid Power",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition and scope of fluid power technology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "History and evolution of hydraulics and pneumatics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Comparing hydraulic, pneumatic, mechanical, and electrical power transmission"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Advantages and limitations of fluid power systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industry applications and market overview"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Units, unit systems, and conversions in fluid power"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Fluid Mechanics Fundamentals for Fluid Power",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fluid statics and Pascal's law"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Continuity equation and conservation of mass"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bernoulli's principle and the energy equation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Laminar and turbulent flow, Reynolds number"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pressure, force, and area relationships"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Flow rate, velocity, and pipe sizing basics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Head loss and friction in conductors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Hydraulic Fluids and Fluid Properties",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functions of hydraulic fluid"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fluid types: mineral, synthetic, water glycol, fire resistant"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Viscosity and viscosity index"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Density, compressibility, and bulk modulus"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fluid additives and their roles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fluid degradation, oxidation, and contamination"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fluid sampling, testing, and condition monitoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Compressed Air Properties and Air Preparation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Properties of air as a working medium"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ideal gas laws and air compressibility"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Compressed air quality classes per ISO 8573-1"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Moisture, humidity, and dew point in compressed air"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Filters, regulators, and lubricators (FRL units)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Air dryers: refrigerated, desiccant, and membrane types"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Air receivers and distribution piping design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Hydraulic Pumps",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed versus variable displacement pumps"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gear pumps, external and internal"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vane pumps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Piston pumps, axial and radial"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pump performance curves and volumetric efficiency"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pump sizing and selection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cavitation, aeration, and pump noise"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Air Compressors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Positive displacement versus dynamic compressors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reciprocating compressors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rotary screw compressors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rotary vane compressors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Centrifugal compressors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multistage compression and intercooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Compressor control strategies and sizing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Linear Actuators: Hydraulic and Pneumatic Cylinders",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Single acting versus double acting cylinders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cylinder construction and components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mounting styles and configurations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cushioning and end of stroke control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cylinder force, speed, and area calculations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Rod buckling and column strength"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cylinder synchronization methods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Specialty cylinders: tandem, telescopic, rodless"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Rotary Actuators: Motors and Rotary Devices",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hydraulic motor types: gear, vane, piston"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pneumatic motor types: vane, piston, turbine"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Motor torque, speed, and power calculations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Motor efficiency and slippage"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Limited rotation and rotary actuators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Motor selection criteria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Directional Control Valves",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Valve porting and way classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spool center configurations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Actuation methods: manual, mechanical, solenoid, pilot"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Valve symbols per ISO 1219"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Poppet versus spool valve design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Valve response time and switching characteristics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Pressure Control Valves",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Relief valves, direct acting and pilot operated"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pressure reducing valves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sequence valves"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Counterbalance valves"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unloading valves"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Brake valves"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Flow Control Valves",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed versus adjustable flow controls"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Meter in, meter out, and bleed off circuits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Needle valves"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pressure compensated flow control valves"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Temperature compensated flow controls"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Flow dividers and combiners"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Check Valves and Logic Elements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Simple check valves"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pilot operated check valves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shuttle valves"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quick exhaust valves in pneumatics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Logic valve functions: AND, OR, NOT, memory"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Hydraulic Circuit Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Basic pump relief directional actuator circuits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Regenerative circuits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sequencing circuits"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Synchronizing circuits for multiple cylinders"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Accumulator assisted circuits"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Load sensing circuits"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Speed control circuit design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Pneumatic Circuit Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Basic single cylinder control circuits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Speed control in pneumatic circuits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cascade sequencing methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Step counter sequencing methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cylinder sequencing with limit valves and sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pneumatic logic control circuits"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Time delay circuits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Accumulators and Energy Storage",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Weight loaded accumulators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spring loaded accumulators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gas charged accumulators: bladder, piston, diaphragm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Accumulator sizing calculations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Applications: shock absorption, leak compensation, emergency power"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Accumulator safety and charging procedures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Contamination Control and Filtration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Contamination sources and ingress points"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO 4406 cleanliness codes and particle counting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Surface versus depth filter media"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Filter placement: suction, pressure, return line"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Filter rating and beta ratio"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Air line filtration standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Seals, Hoses, Tubing, and Fittings",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Seal types: O rings, U cups, rod and piston seals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Seal material compatibility"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hose construction and reinforcement layers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hose selection, pressure rating, and bend radius"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tube fittings: flared, compression, O ring boss"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pipe thread standards and safety factors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Reservoirs and Ancillary Equipment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reservoir design and sizing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Baffles, breathers, and sight gauges"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Heat exchangers: air cooled and water cooled"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Temperature control and thermal management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pressure gauges, sensors, and switches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Electrical and Electronic Controls",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Solenoid operation and coil types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Relay logic fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Introduction to PLC based fluid power control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensors: pressure switches, limit switches, flow sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ladder logic basics for cylinder sequencing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Wiring and control panel considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Proportional, Servo, and Electrohydraulic Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Proportional directional and pressure valves"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Proportional flow control valves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Servo valve construction and operation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electrohydraulic actuators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Closed loop position, velocity, and force control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Feedback devices: LVDTs, encoders, resolvers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "System Design, Sizing, and Power Calculations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Load and duty cycle analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Power and torque requirement calculations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Component sizing workflow"
+        },
+        {
+          "item_index": 4,
+          "item_title": "System efficiency and power loss analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Thermal balance calculations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lifecycle cost considerations in design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Schematics, Symbols, and Documentation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO 1219 graphical symbols"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reading and interpreting circuit schematics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Creating circuit diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Component identification and labeling conventions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "P&ID basics applied to fluid power"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Installation, Commissioning, and Startup",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Piping and plumbing best practices"
+        },
+        {
+          "item_index": 2,
+          "item_title": "System flushing and cleanliness verification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bleeding air from hydraulic systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Startup and commissioning checklists"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Performance testing and verification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Maintenance and Troubleshooting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Preventive maintenance scheduling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Common hydraulic system failure modes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Common pneumatic system failure modes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Diagnostic tools: gauges, flow meters, thermal imaging"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Systematic troubleshooting methodology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Root cause analysis case studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Safety, Standards, and Regulations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Pressure system hazards and risk assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lockout tagout procedures for fluid power"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OSHA and workplace safety requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Key ISO and NFPA fluid power standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Personal protective equipment considerations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Emergency shutdown and relief system design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Energy Efficiency and Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources of energy loss in fluid power systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Variable speed drive pumps and compressors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Load sensing and demand based control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Energy recovery and regeneration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Leak detection and reduction programs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lifecycle energy cost analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Emerging Technologies and Industry 4.0 Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital hydraulics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Condition monitoring and predictive maintenance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IoT enabled fluid power components"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integration with robotics and automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electrification trends and hybrid systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation and digital twin tools for fluid power"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Certification and Career Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "NFPA certification tracks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IFPS Certified Fluid Power Specialist and related credentials"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Relevant ISO and ANSI standards bodies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industry career pathways in fluid power"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Continuing education resources"
+        }
+      ]
+    }
+  ]
+}

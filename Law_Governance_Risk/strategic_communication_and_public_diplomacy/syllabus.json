@@ -1,0 +1,247 @@
+{
+  "topic": "Strategic Communication and Public Diplomacy",
+  "topic_slug": "strategic_communication_and_public_diplomacy",
+  "generated_at": "2026-09-25T04:28:17.790235",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Soft Power Theory and Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nye's soft power triad: culture, political values, and foreign policy as sources of attraction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The hard power-soft power-smart power continuum and its policy applications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Critiques of soft power: measurement validity, the attraction-to-outcome gap, and cultural relativism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Public diplomacy, propaganda, and public affairs: definitional boundaries and historical lineage"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Structural power and hegemony: Susan Strange and Gramsci as alternatives to Nye's framework"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cold War origins: USIA, Voice of America, and the \"war of ideas\" paradigm"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Nation Branding and Cultural Diplomacy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Simon Anholt's nation brand hexagon and the Anholt-Ipsos Nation Brands Index"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Measurement limits of national reputation indices: perception-reality gaps and methodological critique"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Van Ham's \"brand state\" thesis and the marketization of national identity"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Comparing cultural institute models: the British Council, Alliance Française, and the Goethe-Institut"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mega-events as branding instruments: World Cup and Olympic hosting case studies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The Korean Wave (Hallyu) as state-adjacent cultural diplomacy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Public Diplomacy Institutions and Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "State broadcasters compared: BBC World Service, Voice of America, RT, and CGTN"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Exchange diplomacy and the Fulbright Program as an institutional model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cultural institutes as soft-power infrastructure: funding, staffing, and host-country access"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Track II diplomacy and the role of non-state actors in public diplomacy practice"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Two-way symmetric versus one-way messaging models in public diplomacy doctrine"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital public diplomacy: embassy social media practice and its evaluation challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "The Information Environment and Platform Mechanics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Recommendation algorithm architecture: collaborative filtering, engagement-based ranking, and feed construction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The attention economy: how engagement-optimized ranking rewards emotional and divisive content"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network effects and information cascades: structural virality and narrative spread"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Platform affordances compared: algorithmic feeds, closed messaging apps, and open broadcast dynamics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Filter bubbles and homophily: personalization and echo-chamber formation in network graphs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Platform transparency infrastructure: from CrowdTangle's shutdown to the Meta Content Library"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Disinformation and Influence Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Disinformation, misinformation, and malinformation: definitional precision and the DIMM taxonomy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coordinated inauthentic behavior: network-graph, temporal, and content-similarity detection signals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bot networks and sock-puppet architecture: automation signatures and behavioral fingerprinting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Russia's Doppelganger campaign: domain-cloning, typosquatting, and the Social Design Agency's operational anatomy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "China's Spamouflage/DRAGONBRIDGE network: cross-platform coordination and astroturfing at scale"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Generative AI and synthetic media: deepfakes, LLM-generated content farms, and the detection arms race"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Resilience and Counter-Disinformation Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Whole-of-society resilience: Finland's comprehensive security model and national media literacy curricula"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fact-checking infrastructure: IFCN principles, third-party verification, and documented effectiveness limits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Prebunking and inoculation theory: the Bad News and Harmony Square game-based interventions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Platform regulation as co-regulation: the EU Digital Services Act and the Code of Practice on Disinformation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Content moderation at scale: enforcement capacity, transparency reporting, and the accountability gap"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Institutional fragility in counter-disinformation infrastructure: the State Department's Global Engagement Center and its 2024 mandate lapse"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Crisis and Strategic Narrative Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Strategic narrative theory: Miskimmon, O'Loughlin, and Roselle's system-national-issue framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Framing effects and prospect theory in public crisis communication"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The \"golden hour\" doctrine: rapid-response public messaging under uncertainty"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Owned, earned, and paid media convergence in crisis narrative response"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Whole-of-government message discipline and interagency narrative coordination"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparative national narrative responses to a shared transnational crisis: COVID-19 public messaging"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Practitioner Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Career tracks: Foreign Service public diplomacy officers, USAGM, and multilateral communications posts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Campaign design and evaluation: the AMEC Integrated Evaluation Framework for public diplomacy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OSINT and social network analysis as practitioner tools for influence-operation research"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Graduate and professional credentialing pathways in strategic communication and public diplomacy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ethics of strategic communication: transparency, attribution, and the persuasion-propaganda boundary"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Applying a technical skillset: data pipelines and disinformation-detection tooling in practice"
+        }
+      ]
+    }
+  ]
+}

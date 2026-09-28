@@ -1,0 +1,279 @@
+{
+  "topic": "ASEAN",
+  "topic_slug": "asean",
+  "generated_at": "2026-09-25T06:15:27.103711",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Founding, Enlargement, and the ASEAN Charter's Legal Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The 1967 Bangkok Declaration and the Cold War security rationale for ASEAN's founding"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enlargement from the five founding members to the ten current member states and the CLMV accession logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The 2007 ASEAN Charter and ASEAN's acquisition of legal personality"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Institutional architecture: the Summit, the ASEAN Coordinating Council, and the three Community Councils"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The ASEAN Secretariat, the Secretary-General, and the limits of executive capacity"
+        },
+        {
+          "item_index": 6,
+          "item_title": "ASEAN's 2025 renewal: Timor-Leste's accession as the eleventh member and the Kuala Lumpur Declaration on ASEAN Community Vision 2045"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Foundational Treaties and the Normative Architecture of Non-Interference",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Treaty of Amity and Cooperation of 1976 and its accession by external powers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Zone of Peace, Freedom and Neutrality Declaration of 1971"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Southeast Asia Nuclear Weapon-Free Zone Treaty of 1995"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dispute settlement under Charter Article 25 and the dormant ASEAN High Council"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Declaratory instruments versus binding law in ASEAN's normative toolkit"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "The \"ASEAN Way\" as Deliberate Institutional Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Consensus (mufakat) and consultation (musyawarah) as codified decision rules"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The non-interference principle under Charter Article 2 and its sovereignty logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The \"ASEAN Minus X\" formula for flexible participation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Deliberate design choice versus cultural essentialism in explaining the ASEAN Way"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Costs of consensus: the non-interference principle's erosion in the Myanmar crisis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Benefits of consensus: elite socialization and conflict-avoidance effects"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "ASEAN Economic Community: Trade Liberalization and Tariff Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The 1992 ASEAN Free Trade Area and the Common Effective Preferential Tariff scheme"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The ASEAN Trade in Goods Agreement and its rules of origin regime"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The ASEAN Single Window and customs harmonization mechanisms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Non-tariff barriers and the persistence of behind-the-border protectionism"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The AEC Blueprint 2025 and its transition into the AEC Strategic Plan 2026-2030"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "ASEAN Economic Community: Deeper Integration and External Economic Linkages",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Services liberalization under the ASEAN Trade in Services Agreement"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Investment facilitation under the ASEAN Comprehensive Investment Agreement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Master Plan on ASEAN Connectivity and its physical, institutional, and people-to-people pillars"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Regional Comprehensive Economic Partnership and its relationship to intra-ASEAN liberalization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Persistent development gaps between the CLMV economies and the founding member states"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "ASEAN Political-Security Community and the Limits of Conflict Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The APSC Blueprint and its preventive diplomacy instruments"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Treaty of Amity and Cooperation's High Council as an unused enforcement mechanism"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Five-Point Consensus on Myanmar and its implementation failure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The 2002 Declaration on the Conduct of Parties in the South China Sea as a confidence-building instrument"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Structural limits of APSC conflict management exposed by intra-ASEAN territorial disputes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "External Relations: Dialogue Partners, ASEAN+3, and Great-Power Hedging",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The dialogue partner system and the Post-Ministerial Conference framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ASEAN+3 and the institutionalization of East Asian regionalism"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The East Asia Summit and the widening of ASEAN-centered security architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ASEAN Centrality as strategic doctrine amid US-China strategic competition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hedging theory and variation in ASEAN member states' alignment behavior"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The Philippines' 2026 ASEAN chairmanship and its regional agenda priorities"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "The ASEAN Regional Forum and the South China Sea Dispute",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The 1994 founding of the ASEAN Regional Forum and its confidence-building mandate"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The nine-dash line claim and competing sovereignty assertions under UNCLOS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The 2016 Permanent Court of Arbitration ruling in Philippines v. China"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The ongoing Code of Conduct negotiations and the 2026 target for conclusion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Track II diplomacy and the ASEAN-ISIS network's role in security dialogue"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "ASEAN versus the EU: Comparative Institutional Design Debates",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Intergovernmentalism versus supranationalism as competing integration logics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pooled sovereignty and the European Court of Justice compared with ASEAN's non-binding dispute settlement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Neofunctionalist spillover theory and its limited applicability to ASEAN"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Realist and constructivist explanations for ASEAN's shallow institutionalization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The effectiveness debate: rational institutional adaptation or design failure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Practitioner Pathways: Careers in ASEAN and Regional Diplomacy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Recruitment and career tracks at the ASEAN Secretariat in Jakarta"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Committee of Permanent Representatives and national missions to ASEAN"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ASEAN desks within national foreign ministries and the Philippine DFA's ASEAN Affairs track"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Track II institutions: ERIA, ASEAN-ISIS, and the academic-policy interface"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Professional qualifications and entry pathways for regional-organization careers"
+        }
+      ]
+    }
+  ]
+}

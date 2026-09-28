@@ -1,0 +1,975 @@
+{
+  "topic": "Actuation & Power Transmission",
+  "topic_slug": "actuation_power_transmission",
+  "generated_at": "2026-09-26T17:32:11.566002",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Actuation and Power Transmission",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope and Definitions of Actuation Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scope and Definitions of Power Transmission"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Energy Domains: Electrical, Hydraulic, Pneumatic, Mechanical"
+        },
+        {
+          "item_index": 4,
+          "item_title": "System Architecture: Source, Actuator, Transmission, Load"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Torque, Force, Speed, and Power Relationships"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Efficiency and Power Flow Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Overview of Actuator and Transmission Selection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mechanics and Motion Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Force, Torque, and Moment Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Linear and Rotational Kinematics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Newton's Laws in Actuation Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Work, Energy, and Power Calculations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mass, Inertia, and Moment of Inertia"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Friction: Static, Kinetic, and Rolling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Free Body Diagrams for Machine Elements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Degrees of Freedom and Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Materials and Tribology for Machine Elements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Metals and Alloys for Motion Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Polymers and Composites in Motion Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Surface Finish and Tolerancing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lubrication Theory and Regimes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Wear Mechanisms and Fatigue"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Corrosion and Environmental Protection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "DC Motor Actuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DC Motor Construction and Operating Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Permanent Magnet DC Motors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Series, Shunt, and Compound Wound Motors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Torque-Speed Characteristics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Armature Reaction and Commutation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "PWM and H-Bridge Control Basics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Motor Ratings, Duty Cycles, and Thermal Limits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "AC Motor Actuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rotating Magnetic Field Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Induction Motor Construction and Operation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Synchronous Motor Construction and Operation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single-Phase vs Three-Phase Motors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Slip and Torque-Speed Curves"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Motor Starting Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Variable Frequency Drives"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Brushless DC and Permanent Magnet Synchronous Motors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "BLDC Motor Construction and Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Trapezoidal and Sinusoidal Commutation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hall Effect and Sensorless Commutation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Permanent Magnet Synchronous Motors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Field-Oriented Control Basics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Electronic Speed Controllers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cogging Torque and Torque Ripple"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Stepper Motor Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Stepper Motor Types: PM, VR, and Hybrid"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Step Angle, Full-Step, and Half-Step Operation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Microstepping Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stepper Driver Circuits"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Open-Loop vs Closed-Loop Stepper Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Resonance, Damping, and Stall Conditions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Servo Motor Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Servo Motor Construction and Types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Feedback Devices for Servo Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Closed-Loop Position Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Closed-Loop Velocity and Torque Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Servo Amplifiers and Drives"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Servo Loop Tuning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Servo System Performance Metrics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Linear Electromechanical Actuators",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lead Screw Actuators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ball Screw Actuators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rack and Pinion Linear Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Linear Motors: Ironcore and Ironless"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Voice Coil Actuators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Belt-Driven Linear Actuators"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Linear Actuator Sizing and Duty Cycle"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Piezoelectric and Smart Material Actuators",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Piezoelectric Effect and Materials"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Piezoelectric Actuator Types and Applications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shape Memory Alloy Actuators"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Magnetostrictive Actuators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electroactive Polymer Actuators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparing Smart Material Actuation Technologies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Hydraulic Actuation Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fluid Power Principles and Pascal's Law"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hydraulic Fluid Properties and Selection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hydraulic System Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pressure, Flow, and Power Relationships"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hydraulic Cylinders: Single and Double Acting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hydraulic Motors: Gear, Vane, and Piston Types"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Hydraulic Components and Circuits",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hydraulic Pumps: Gear, Vane, and Piston"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Directional Control Valves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pressure Control Valves"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Flow Control Valves"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hydraulic Power Units and Reservoirs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Filtration and Contamination Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Basic Hydraulic Circuit Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Pneumatic Actuation Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Compressed Air Properties and Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pneumatic System Architecture"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pneumatic Cylinders: Single and Double Acting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rotary Pneumatic Actuators and Motors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pneumatic vs Hydraulic vs Electric Tradeoffs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Pneumatic Components and Circuits",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Air Compressors and Air Preparation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "FRL Units: Filters, Regulators, Lubricators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pneumatic Directional Control Valves"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Flow and Pressure Regulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Basic Pneumatic Circuit Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vacuum Generation and Vacuum Actuators"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Actuator Selection, Sizing, and Comparison",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Load and Duty Cycle Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Torque and Force Sizing Calculations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Speed, Acceleration, and Dynamic Response"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Thermal and Environmental Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost, Footprint, and Maintainability Tradeoffs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparative Actuator Technology Matrix"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Gears and Gear Trains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gear Terminology and Nomenclature"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spur Gears and Tooth Geometry"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Helical Gears"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bevel and Worm Gears"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gear Ratio and Speed Reduction Calculations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simple, Compound, and Planetary Gear Trains"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gear Manufacturing and Materials"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gear Lubrication and Backlash"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Belt Drive Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flat Belt Drives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "V-Belt Drives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Synchronous Timing Belt Drives"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pulley and Sheave Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Belt Tensioning and Alignment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Belt Drive Selection and Sizing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Chain Drive Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Roller Chain Construction and Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sprocket Design and Selection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Chain Lubrication Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chain Tensioning and Wear Elongation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Chain vs Belt vs Gear Tradeoffs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Couplings",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rigid Couplings"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Flexible Couplings: Elastomeric and Metallic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Universal and Constant Velocity Joints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fluid Couplings"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coupling Selection and Misalignment Tolerance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Clutches and Brakes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Friction Clutch Types and Operation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Electromagnetic Clutches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Overrunning and One-Way Clutches"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Disc and Drum Brake Mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electromagnetic and Dynamic Brakes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Regenerative Braking Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Clutch and Brake Sizing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Bearings and Support Elements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rolling Element Bearings: Ball and Roller Types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Plain and Sleeve Bearings"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bearing Load Ratings and Life Calculations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bearing Lubrication Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bearing Mounting and Preload"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bearing Failure Modes and Diagnostics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Shafts, Keys, and Splines",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Shaft Design and Stress Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Keyways, Keys, and Pins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Splined Connections"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Shaft Alignment and Critical Speed"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shaft-Coupling Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Cams and Mechanism Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cam-Follower System Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cam Profile Synthesis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Follower Motion Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Four-Bar and Planar Linkages"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mechanism Analysis and Synthesis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Applications of Cams and Linkages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Sensors and Feedback Devices",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Incremental and Absolute Encoders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resolvers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tachometers and Speed Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Torque and Force Sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Position Sensors: Potentiometers, LVDTs, Hall Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor Integration for Closed-Loop Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Motor Drives and Control Electronics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Motor Driver Topologies: H-Bridge and Inverters"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Servo Amplifier Architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Power Electronics: Switching and Thermal Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Motion Controllers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industrial Communication Protocols"
+        },
+        {
+          "item_index": 6,
+          "item_title": "EMI and Noise Considerations in Drives"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Control Systems for Actuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Open-Loop vs Closed-Loop Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PID Control Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Feedforward and Cascade Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Motion Profiling: Trapezoidal and S-Curve"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Control Loop Stability and Tuning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Precision Transmission Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Harmonic Strain Wave Drives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cycloidal Drives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Planetary Roller Screws"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Backlash-Free Transmission Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Precision Transmission in Robotics and Aerospace"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Robotic and Mechatronic Actuation Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Direct Drive vs Geared Actuation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Series Elastic Actuators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Torque Density and Power-to-Weight Optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Joint Design for Robotic Manipulators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Actuator-Transmission Co-Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "System Integration, Vibration, and Noise",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Backlash, Compliance, and Stiffness in Drivetrains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resonance and Vibration Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Noise Sources and Mitigation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Thermal Management in Integrated Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Alignment and Installation Best Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Maintenance, Diagnostics, and Reliability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Preventive and Predictive Maintenance Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vibration Analysis and Condition Monitoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Failure Mode and Effects Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lubrication Program Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Root Cause Failure Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Standards, Safety, and Functional Safety",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industry Standards: ISO, ANSI, AGMA, NEMA"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Machine Safety Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Functional Safety Standards: ISO 13849 and IEC 61508"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety-Rated Actuation and E-Stop Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Risk Assessment for Power Transmission Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Emerging and Advanced Actuation Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Soft Robotics Actuators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pneumatic Artificial Muscles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MEMS and Micro-Actuators"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electrohydrostatic Actuators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electromechanical Actuators for Aerospace"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Magnetic Levitation-Based Actuation"
+        }
+      ]
+    }
+  ]
+}

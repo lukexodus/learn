@@ -1,0 +1,505 @@
+{
+  "topic": "Cyber-Physical Systems (CPS) & Industry 4.0",
+  "topic_slug": "cyberphysical_systems_cps_industry_40",
+  "generated_at": "2026-09-27T19:09:01.217271",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining cyber-physical systems and their core characteristics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Historical evolution from embedded systems to CPS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CPS versus IoT versus Industry 4.0 conceptual distinctions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The sensing-computation-actuation loop"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real-time constraints and determinism"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety-critical versus mission-critical CPS"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Application domains overview: manufacturing, energy, healthcare, transportation, agriculture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Industry 4.0 Landscape and Drivers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The four industrial revolutions narrative"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industry 4.0 design principles: interoperability, virtualization, decentralization, real-time capability, service orientation, modularity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industry 5.0 and human-centric manufacturing trends"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Economic and competitive drivers of adoption"
+        },
+        {
+          "item_index": 5,
+          "item_title": "National and regional Industry 4.0 strategies and standards bodies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Smart factory maturity models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Sensors, Actuators, and Embedded Hardware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor types and characteristics: temperature, pressure, vibration, vision, proximity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Actuator types: electric, pneumatic, hydraulic, piezoelectric"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Microcontrollers versus microprocessors versus FPGAs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Embedded system architecture fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Signal conditioning and analog-to-digital conversion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Power management for edge devices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor fusion techniques"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Industrial Networking and Communication Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fieldbus protocols: Modbus, PROFIBUS, CAN bus"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Ethernet: PROFINET, EtherCAT, EtherNet/IP"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Wireless protocols: Wi-Fi, Bluetooth Low Energy, Zigbee, LoRaWAN"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time-Sensitive Networking (TSN) fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "5G and private cellular networks for industry"
+        },
+        {
+          "item_index": 6,
+          "item_title": "OPC-UA as a unifying communication standard"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Network topology design for industrial environments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Control Systems Theory for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Open-loop versus closed-loop control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PID controller design and tuning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "State-space representation and modern control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discrete-event systems and hybrid systems modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model predictive control basics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Networked control systems and latency effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stability analysis under communication delay"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Programmable Logic and Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLC architecture and scan cycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ladder logic and structured text programming"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SCADA system architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Human-machine interface (HMI) design principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distributed control systems (DCS)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety instrumented systems and functional safety basics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IEC 61131-3 programming standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Digital Twins and Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital twin concept and taxonomy: descriptive, informative, predictive, autonomous"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physics-based modeling versus data-driven modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi-physics simulation tools overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Real-time synchronization between physical and virtual assets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital thread concept across product lifecycle"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital twin platforms and integration architectures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Validation and calibration of digital twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Data Architecture for Industrial IoT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Edge computing versus fog computing versus cloud computing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data acquisition and historian systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time-series databases for industrial data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data pipelines: ingestion, cleaning, transformation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "MQTT and publish-subscribe messaging patterns"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data contextualization and semantic modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Edge analytics and inference deployment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Artificial Intelligence and Machine Learning in CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predictive maintenance using machine learning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Anomaly detection for equipment health"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Computer vision for quality inspection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reinforcement learning for process optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time-series forecasting for demand and load"
+        },
+        {
+          "item_index": 6,
+          "item_title": "TinyML and on-device inference constraints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Explainability and trust in industrial AI systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Cybersecurity for Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CPS threat landscape and attack surfaces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IT/OT convergence security challenges"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Purdue Enterprise Reference Architecture and network segmentation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial control system attack case studies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cryptography constraints in resource-limited devices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Security standards: IEC 62443, NIST frameworks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Intrusion detection for industrial networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Secure-by-design principles for CPS"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Interoperability and Standards",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reference Architecture Model Industrie 4.0 (RAMI 4.0)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Internet Reference Architecture (IIRA)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Asset Administration Shell concept"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Semantic interoperability and ontologies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data exchange standards across supply chains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vendor interoperability challenges and integration platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Smart Manufacturing Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flexible and reconfigurable manufacturing systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Additive manufacturing integration with CPS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Collaborative robotics (cobots) in production"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Autonomous mobile robots and material handling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quality 4.0 and automated inspection systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Energy management and smart grid integration in factories"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supply chain visibility and traceability systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Human Factors and Workforce Considerations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human-in-the-loop and human-on-the-loop system design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Augmented reality and virtual reality for maintenance and training"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ergonomics in human-robot collaboration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Change management for automation adoption"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reskilling operators for CPS-enabled environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trust calibration between humans and autonomous systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Systems Integration and Project Implementation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CPS system architecture design methodology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Legacy system retrofitting strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pilot project design and scaling roadmaps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Total cost of ownership and ROI modeling for automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vendor selection and technology evaluation frameworks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Change control and validation in regulated industries"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Case studies of successful and failed CPS deployments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Emerging Directions and Research Frontiers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Autonomous and self-organizing production systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Federated learning across distributed industrial sites"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quantum sensing and computing implications for CPS"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability and circular economy integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resilience engineering for supply chain disruption"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Open research challenges in CPS interoperability and trust"
+        }
+      ]
+    }
+  ]
+}

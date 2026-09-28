@@ -1,0 +1,1529 @@
+{
+  "topic": "Artificial Intelligence & Predictive Maintenance",
+  "topic_slug": "artificial_intelligence_predictive_maintenance",
+  "generated_at": "2026-09-26T07:44:02.732935",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Mathematical Foundations for AI",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear Algebra for Machine Learning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Calculus and Optimization Theory"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multivariate Calculus and Gradient Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Probability Theory Fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Linear and Nonlinear Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Numerical Methods and Computational Stability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Information Theory Basics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Programming and Data Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Python Programming for Data Science"
+        },
+        {
+          "item_index": 2,
+          "item_title": "NumPy and Vectorized Computation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pandas for Data Manipulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Version Control with Git"
+        },
+        {
+          "item_index": 5,
+          "item_title": "SQL and Relational Databases"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Working with Time Series Data Structures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Software Engineering Best Practices for ML Code"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Probability and Statistics for Predictive Analytics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Descriptive Statistics and Distributions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hypothesis Testing and Confidence Intervals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bayesian Inference Fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Survival Analysis and Hazard Functions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stochastic Processes for Degradation Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extreme Value Theory for Failure Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Statistical Process Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Introduction to Machine Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supervised versus Unsupervised Learning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Regression and Classification Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bias Variance Tradeoff"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cross Validation and Model Selection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Regularization Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Feature Scaling and Normalization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Handling Imbalanced Datasets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Introduction to Deep Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Perceptrons and Multilayer Networks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Backpropagation and Gradient Descent"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Activation Functions and Loss Functions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Optimizers and Learning Rate Scheduling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Regularization in Neural Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deep Learning Framework Fundamentals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "GPU Acceleration and Training Infrastructure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Reliability Engineering and Maintenance Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "History and Evolution of Maintenance Philosophy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reactive Preventive and Predictive Maintenance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reliability Centered Maintenance Principles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Total Productive Maintenance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bathtub Curve and Failure Rate Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mean Time Between Failures and Mean Time To Repair"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maintenance KPIs and Benchmarking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Failure Modes and Degradation Physics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Failure Mode and Effects Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fault Tree Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Common Failure Mechanisms in Rotating Equipment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fatigue Wear and Corrosion Mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Thermal and Electrical Failure Modes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Root Cause Failure Analysis Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Degradation Modeling Approaches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Sensors and Instrumentation for Condition Monitoring",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vibration Sensors and Accelerometers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Temperature and Thermal Imaging Sensors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Acoustic Emission Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Oil Analysis and Lubricant Monitoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Current and Electrical Signature Sensors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pressure and Flow Sensors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor Placement and Calibration Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Industrial IoT and Data Acquisition Architectures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial IoT Architecture Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SCADA and PLC Integration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OPC UA and Industrial Communication Protocols"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Edge Gateways and Data Concentrators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Wireless Sensor Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time Series Databases for Industrial Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Historians and Historian Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Signal Processing Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Time Domain Analysis Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Frequency Domain Analysis and the Fourier Transform"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sampling Theory and Aliasing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Filtering Techniques for Noise Reduction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Windowing Functions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Power Spectral Density Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Envelope Analysis for Bearing Faults"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Advanced Signal Processing and Fault Detection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Short Time Fourier Transform"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Wavelet Transform Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hilbert Huang Transform and Empirical Mode Decomposition"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cepstrum Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Order Tracking for Variable Speed Machinery"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Blind Source Separation Techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Time Frequency Feature Extraction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Data Engineering Pipelines for Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Batch versus Streaming Data Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ETL and ELT Pipeline Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stream Processing for Sensor Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Lake and Data Warehouse Design for PdM"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Versioning and Lineage Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Scalable Storage for High Frequency Sensor Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pipeline Orchestration Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Data Quality Cleaning and Preprocessing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Missing Data Imputation Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Outlier Detection and Treatment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensor Drift and Calibration Correction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Synchronization Across Multiple Sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resampling and Interpolation Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Noise Filtering Strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Labeling Strategies for Fault Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Feature Engineering for Condition Monitoring",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Time Domain Statistical Features"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Frequency Domain Feature Extraction"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time Frequency Domain Features"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Health Indicator Construction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dimensionality Reduction Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automated Feature Selection Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Feature Engineering for Multivariate Sensor Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Exploratory Data Analysis for Sensor and Time Series Data",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Visualizing Multivariate Time Series"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Correlation Analysis Across Sensors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Trend and Seasonality Decomposition"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Change Point Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Distribution Analysis for Sensor Streams"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Identifying Data Leakage Risks in PdM Datasets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Benchmark Datasets and Public Resources",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "NASA CMAPSS Turbofan Degradation Dataset"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Case Western Reserve Bearing Dataset"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PHM Society Data Challenge Datasets"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Machine Sound and Acoustic Anomaly Datasets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Milling and Tool Wear Datasets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Open Source Repositories for PdM Research"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Classical Machine Learning for Fault Classification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Decision Trees and Random Forests for Fault Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Support Vector Machines for Condition Monitoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "k Nearest Neighbors for Fault Diagnosis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Naive Bayes Classifiers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gradient Boosting Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Logistic Regression for Binary Fault Detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hyperparameter Tuning for Classical Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Unsupervised Learning and Anomaly Detection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Clustering Techniques for Condition Monitoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "K Means and Hierarchical Clustering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Density Based Anomaly Detection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Isolation Forest for Outlier Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "One Class SVM for Novelty Detection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Control Charts for Statistical Anomaly Detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gaussian Mixture Models for Health State Identification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Remaining Useful Life Estimation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "RUL Problem Formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Similarity Based RUL Estimation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Regression Based RUL Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Degradation Trajectory Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Particle Filtering for RUL Prediction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Uncertainty Quantification in RUL Estimates"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Evaluation Metrics for RUL Prediction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Ensemble Learning and Model Evaluation for Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bagging and Boosting Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stacking and Model Blending"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cross Validation Strategies for Time Series"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Evaluation Metrics for Imbalanced Fault Data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Precision Recall and ROC Analysis for Fault Detection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Robustness Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Avoiding Data Leakage in Model Evaluation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Deep Learning Architectures for Time Series",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sequence Modeling Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Temporal Convolutional Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi Scale Feature Extraction Architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hybrid CNN RNN Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Architecture Selection for Sensor Data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Handling Variable Length Sequences"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Convolutional Networks for Fault Diagnosis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "One Dimensional CNNs for Vibration Signal Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Two Dimensional CNNs on Time Frequency Representations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Transfer Learning with Pretrained CNNs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi Sensor Fusion with CNNs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interpretable CNN Architectures for Fault Diagnosis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Augmentation for Vibration Signals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Recurrent and Sequence Models for Degradation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Recurrent Neural Network Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Long Short Term Memory Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gated Recurrent Units"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bidirectional RNNs for Degradation Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sequence to Sequence Models for RUL Prediction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Handling Long Term Dependencies in Degradation Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Attention Mechanisms and Transformers for Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Attention Mechanism Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Self Attention and Multi Head Attention"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Transformer Architecture for Time Series"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Positional Encoding for Sensor Sequences"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Long Sequence Transformer Variants"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transformer Based RUL Prediction Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Autoencoders and Representation Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Autoencoder Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Denoising Autoencoders for Sensor Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Variational Autoencoders for Anomaly Detection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Convolutional Autoencoders for Signal Reconstruction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Representation Learning for Health Indicators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Contrastive Learning for Condition Monitoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Graph Neural Networks for Industrial Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Graph Representation of Industrial Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Graph Convolutional Network Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Spatio Temporal Graph Networks for Sensor Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Graph Based Fault Propagation Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Applications to Multi Component Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Physics Informed and Hybrid Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physics Informed Neural Network Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Combining Physical Models with Data Driven Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Model Calibration with Sensor Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hybrid Prognostics Approaches"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model Based versus Data Driven Tradeoffs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Case Studies in Physics Informed Predictive Maintenance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Transfer Learning Domain Adaptation and Federated Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transfer Learning Fundamentals for Predictive Maintenance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Domain Adaptation Across Machines and Operating Conditions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Few Shot Learning for Rare Fault Types"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Federated Learning for Distributed Industrial Assets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Privacy Preserving Model Training"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cross Domain Generalization Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Time Series Foundation Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Foundation Models for Time Series Forecasting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distinguishing Failure Event Prediction from Degradation Trajectory Forecasting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Zero Shot and Few Shot Forecasting with Pretrained Transformers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Covariate Informed and Probabilistic Forecasting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Overview of the Chronos TimesFM Moirai and Lag Llama Model Families"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fine Tuning Foundation Models for Asset Specific Tasks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Benchmarking Foundation Models Against Task Specific Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Digital Twins for Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Twin Concepts and Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physics Based Simulation for Digital Twins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real Time Data Synchronization with Digital Twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Twin Driven Prognostics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulation to Reality Gap Challenges"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Twin Platforms and Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Edge Computing and On Device Inference",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Edge AI Architecture for Industrial Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model Compression and Quantization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Model Pruning and Knowledge Distillation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Deploying Models on Microcontrollers and Edge Devices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real Time Inference Constraints"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Edge Cloud Hybrid Architectures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "MLOps and Production Systems for Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MLOps Lifecycle for Industrial AI"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model Versioning and Experiment Tracking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Continuous Integration and Deployment for ML Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Model Monitoring and Drift Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Automated Retraining Pipelines"
+        },
+        {
+          "item_index": 6,
+          "item_title": "A B Testing for Maintenance Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scalability and Infrastructure Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Explainability Trust and Uncertainty Quantification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Interpretable Machine Learning Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SHAP and LIME for Predictive Maintenance Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Attention Visualization for Deep Learning Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Uncertainty Quantification Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Calibration of Predictive Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Building Operator Trust in AI Recommendations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regulatory and Safety Considerations for Explainability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Maintenance Scheduling and Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Maintenance Scheduling Problem Formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Condition Based Maintenance Policies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Optimization Algorithms for Scheduling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi Asset Maintenance Planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reinforcement Learning for Maintenance Decision Making"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Joint Optimization of Production and Maintenance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Economic Analysis and Decision Support",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost Benefit Analysis of Predictive Maintenance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Return on Investment Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Risk Based Maintenance Prioritization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Spare Parts Inventory Optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Total Cost of Ownership Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Decision Support Systems for Maintenance Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Domain Applications Rotating Machinery and Industrial Equipment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predictive Maintenance for Bearings"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Predictive Maintenance for Gearboxes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive Maintenance for Electric Motors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Predictive Maintenance for Pumps and Compressors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Predictive Maintenance for Industrial Fans"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Case Studies in Rotating Equipment Monitoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Domain Applications Manufacturing and Process Industries",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predictive Maintenance in CNC Machining"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tool Wear Prediction in Manufacturing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive Maintenance in Process Control Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quality Maintenance Integration in Manufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Predictive Maintenance in Robotics and Automation Lines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Domain Applications Energy Power and Renewables",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predictive Maintenance for Wind Turbines"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Predictive Maintenance for Solar Power Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive Maintenance for Power Transformers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Predictive Maintenance in Electrical Grid Infrastructure"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Predictive Maintenance for Battery Energy Storage Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Domain Applications Aerospace and Transportation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Aircraft Engine Health Monitoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Predictive Maintenance in Rail Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fleet Management and Vehicle Health Monitoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Predictive Maintenance for Marine Vessels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Prognostics and Health Management in Aerospace Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Domain Applications Civil Infrastructure and Structural Health Monitoring",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structural Health Monitoring Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Predictive Maintenance for Bridges and Buildings"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive Maintenance for Pipelines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensor Networks for Infrastructure Monitoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "AI Driven Inspection and Damage Detection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Software Ecosystem and Programming Tools",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scikit Learn for Predictive Maintenance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "TensorFlow and Keras for Deep Learning Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PyTorch for Research and Production Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Signal Processing Libraries and Toolkits"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time Series Libraries for Forecasting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Visualization Tools for Condition Monitoring Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Cloud and Commercial Predictive Maintenance Platforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cloud Platforms for Industrial AI Workloads"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Managed Time Series and Forecasting Services"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Enterprise Predictive Maintenance Software Platforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CMMS and EAM System Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vendor Evaluation Criteria for PdM Solutions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Build versus Buy Decision Frameworks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Simulation and Synthetic Data Generation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Simulating Sensor Data for Rare Fault Events"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Generative Adversarial Networks for Synthetic Sensor Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Physics Based Simulation Tools for Fault Injection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Augmentation Strategies for Limited Fault Data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Validating Synthetic Data Quality"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Generative AI and Large Language Models in Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Large Language Models for Maintenance Log Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Natural Language Querying of CMMS and Historian Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Retrieval Augmented Generation for Equipment Manuals and SOPs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AI Assisted Work Order and Failure Report Generation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Conversational Diagnostic Assistants for Technicians"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mitigating Hallucination Risk in Safety Critical Maintenance Contexts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Governance and Human Oversight for Generative AI in Maintenance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Multimodal Fusion and Self Supervised Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multimodal Sensor Fusion Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Combining Vibration Thermal and Acoustic Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Self Supervised Pretraining for Condition Monitoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Contrastive Learning Across Modalities"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fusion of Structured and Unstructured Maintenance Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Causal Inference and Root Cause Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Causal Inference Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Causal Discovery in Industrial Time Series"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Root Cause Analysis Using Causal Graphs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Counterfactual Reasoning for Fault Diagnosis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distinguishing Correlation from Causation in Sensor Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Standards Compliance and Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO Standards for Condition Monitoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functional Safety Standards for Industrial AI"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Governance and Privacy in Industrial AI"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability and Energy Efficiency Through Predictive Maintenance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ethical Considerations in Automated Maintenance Decisions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Capstone Projects and Portfolio Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Designing an End to End Predictive Maintenance Project"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a Complete Data Pipeline from Sensors to Predictions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Developing a Fault Classification System from Scratch"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Building a Remaining Useful Life Prediction Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Deploying a Predictive Maintenance Dashboard"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Documenting and Presenting a Capstone Project"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Career Development and Continuing Education",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industry Certifications in Reliability and Predictive Maintenance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Professional Organizations and Communities"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reading and Following Predictive Maintenance Research Literature"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Contributing to Open Source Predictive Maintenance Projects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building an Industrial AI Professional Portfolio"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Continuing Education and Emerging Skill Areas"
+        }
+      ]
+    }
+  ]
+}

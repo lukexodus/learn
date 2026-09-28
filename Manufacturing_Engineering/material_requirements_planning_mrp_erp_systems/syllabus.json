@@ -1,0 +1,3089 @@
+{
+  "topic": "Material Requirements Planning (MRP) & ERP Systems",
+  "topic_slug": "material_requirements_planning_mrp_erp_systems",
+  "generated_at": "2026-09-19T06:47:53.771916",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Manufacturing Planning and Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing Planning and Control System Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Planning Hierarchy: Strategic, Tactical, and Operational Levels"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dependent Demand vs Independent Demand"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Push vs Pull Production Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Order Winners and Order Qualifiers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Operations Strategy and Supply Chain Alignment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reorder Point Systems and Their Limitations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Historical Evolution from Inventory Control to MRP, MRP II, and ERP"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Core Terminology from the ASCM Supply Chain Dictionary"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Spreadsheet Based Planning and Its Limitations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Manufacturing Environments and Production Strategies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Make to Stock"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Make to Order"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Assemble to Order"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Configure to Order"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Engineer to Order"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mixed Mode and Hybrid Strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Discrete, Process, Batch, Repetitive, and Continuous Manufacturing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Job Shop, Flow Shop, and Cellular Layouts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Product Process Matrix"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Customer Order Decoupling Point"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Postponement and Mass Customization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Demand Management and Forecasting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of Demand Management in Planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sources of Demand: Forecasts, Customer Orders, Interplant, and Service Parts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Qualitative Forecasting Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Series Components: Level, Trend, Seasonality, Cycle, and Noise"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Moving Averages and Weighted Moving Averages"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Exponential Smoothing: Simple, Holt, and Holt Winters"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Causal and Regression Forecasting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Intermittent and Lumpy Demand Forecasting: Croston and Variants"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Forecast Accuracy Metrics: MAD, MAPE, WMAPE, Bias, and Tracking Signal"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Forecast Value Added Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Forecast Consumption and Order Netting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Consensus Forecasting and Collaborative Planning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "New Product and Product Lifecycle Forecasting"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Machine Learning Based Forecasting and Demand Sensing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Sales and Operations Planning and Integrated Business Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "S&OP Purpose and Maturity Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Aggregate Planning Strategies: Chase, Level, and Hybrid"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Family Definition and Aggregation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Monthly S&OP Cycle: Data, Demand, Supply, Pre Meeting, and Executive Meeting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resource and Rough Capacity Requirements at the Aggregate Level"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Financial Reconciliation and Scenario Planning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Executive Decision Making and Governance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Integrated Business Planning and Integrated Reconciliation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "S&OP Metrics and Performance Reviews"
+        },
+        {
+          "item_index": 10,
+          "item_title": "S&OP Software and Data Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Master Production Scheduling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose and Role of the Master Production Schedule"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Master Scheduling Units: Product Families, End Items, and Options"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Projected On Hand Inventory Calculation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Demand Time Fence and Planning Time Fence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Available to Promise Logic: Discrete and Cumulative"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capable to Promise"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order Policies and Lot Sizing in the MPS"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Rough Cut Capacity Planning Validation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Planning Bills and Two Level Master Scheduling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Final Assembly Scheduling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "MPS Stability, Freezing, and Rescheduling Policies"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Schedule Attainment and MPS Performance Measurement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Bills of Materials and Product Structures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "BOM Purpose and Data Elements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single Level, Indented, and Summarized BOMs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Structure Trees and Levels"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Where Used Reports and Pegging"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Engineering BOM, Manufacturing BOM, Sales BOM, and Service BOM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Phantom Assemblies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Planning Bills and Super Bills"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modular Bills and Option Percentages"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Configurable and Variant BOMs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Co Products, By Products, and Reverse BOMs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Alternate Items, Substitutes, and Reference Designators"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Quantity Per Assembly, Scrap Factors, and Yield"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Effectivity Control by Date, Serial Number, and Lot"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Engineering Change Management: ECR, ECO, and ECN"
+        },
+        {
+          "item_index": 15,
+          "item_title": "BOM Accuracy Auditing"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Standard Cost Roll Up from the BOM"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Item Master, Routings, and Work Centers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Item Master Data Structure and Views"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Planning Attributes: Lead Time, Lot Size, Safety Stock, and Planning Policy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Units of Measure and Conversions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Work Center and Resource Definition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Routings and Operations: Setup, Run, Queue, Move, and Wait Times"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Standard Times and Time Studies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Manufacturing Lead Time Components"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tooling and Fixtures Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Factory Calendars and Shift Patterns"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Recipes and Formulas for Process Industries"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Production Versions and Resource Assignment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Quality Rules for Planning Master Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Inventory Management Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Types of Inventory: Raw Material, WIP, Finished Goods, MRO, Pipeline, and Anticipation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functions and Purposes of Inventory"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inventory Costs: Carrying, Ordering, and Shortage"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ABC Classification and XYZ Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Economic Order Quantity and Its Extensions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Economic Production Quantity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reorder Point and Order Point Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Periodic Review vs Continuous Review Policies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Min Max and Two Bin Replenishment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Safety Stock Calculation for Demand and Lead Time Variability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Service Level, Fill Rate, and Stockout Metrics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Inventory Turnover, Days of Supply, and Working Capital Impact"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Excess, Obsolete, and Slow Moving Inventory Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Multi Echelon Inventory Optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Inventory Record Accuracy and Stock Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inventory Record Accuracy Requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cycle Counting Methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Physical Inventory and Reconciliation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stock Status Categories: Unrestricted, Quality Inspection, Blocked, and Reserved"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lot, Batch, and Serial Number Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shelf Life, Expiration, and FEFO, FIFO, and LIFO Rules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Location Management and Bin Structures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Goods Receipt, Putaway, Picking, and Issue Transactions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Kitting, Staging, and Backflushing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Barcode, RFID, and Automatic Identification"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Consignment Stock and Vendor Managed Inventory"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Inventory Adjustments and Shrinkage Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "MRP Fundamentals and Calculation Logic",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose and Objectives of MRP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "MRP Inputs: MPS, BOM, Inventory Records, and Item Master"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MRP Processing Logic Overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Phased Record Format"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gross Requirements, Scheduled Receipts, Projected On Hand, and Net Requirements"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Planned Order Receipts and Planned Order Releases"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lead Time Offsetting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "BOM Explosion and Requirements Netting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Low Level Codes and Processing Sequence"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Allocation, Reservation, and Availability Checking"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Pegging and Where Used Tracing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Manual MRP Calculation Exercises"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "MRP Lot Sizing Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lot for Lot"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fixed Order Quantity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Economic Order Quantity in MRP"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Period Order Quantity"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fixed Period Requirements"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Least Unit Cost"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Least Total Cost and Part Period Balancing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Silver Meal Heuristic"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Wagner Whitin Algorithm"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Order Modifiers: Minimum, Maximum, and Rounding Multiples"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lot Sizing Selection Criteria and Cost Trade Offs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lot Sizing Effects on Lower Level Demand"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "MRP Parameters and Planning Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Planning Horizon and Time Bucket Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Regenerative vs Net Change MRP"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Stock vs Safety Lead Time"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Planning Time Fences and Firm Planned Orders"
+        },
+        {
+          "item_index": 5,
+          "item_title": "System Nervousness and Dampening Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Yield, Scrap, and Shrinkage Allowances"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order Release Horizon and Timing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Planning Strategies and Order Policy Codes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Planning Calendar Configuration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Handling Negative Inventory and Past Due Orders"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Phantom Handling and Reservations in MRP"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Planning Parameter Tuning and Sensitivity Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "MRP Outputs, Exception Management, and Execution",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Primary Reports: Planned Orders and Order Releases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Secondary Reports: Exception, Performance, and Planning Reports"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Action Messages: Release, Reschedule In, Reschedule Out, and Cancel"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Planner Workbench and Exception Based Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Converting Planned Orders to Purchase Requisitions and Production Orders"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Order Release and Firming Decisions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Shortage Lists and Expediting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Order Status Tracking"
+        },
+        {
+          "item_index": 9,
+          "item_title": "MRP Planner Roles and Responsibilities"
+        },
+        {
+          "item_index": 10,
+          "item_title": "MRP Performance Measures: Schedule Adherence and Plan Stability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Advanced MRP Topics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi Plant and Multi Site MRP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Interplant Transfers and Stock Transport Orders"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MRP Areas and Storage Location Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "MRP for Co Products and By Products"
+        },
+        {
+          "item_index": 5,
+          "item_title": "MRP for Service Parts and Spare Parts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "MRP for Subcontracting and Outsourced Operations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "MRP for Configurable Products"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Project Based Planning and Make to Order Pegging"
+        },
+        {
+          "item_index": 9,
+          "item_title": "MRP for Repetitive Manufacturing and Rate Based Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "MRP for Process Industries: Batch, Campaign, and Recipe Based"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Order Based Netting and Customer Specific Stock"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Long Term Planning and Simulation Runs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "In Memory MRP Engines and Real Time Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Capacity Planning and Scheduling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capacity Concepts: Available, Rated, Demonstrated, Utilization, and Efficiency"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resource Requirements Planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rough Cut Capacity Planning Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Capacity Requirements Planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Input Output Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Infinite vs Finite Loading"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Forward and Backward Scheduling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dispatching Priority Rules: FCFS, EDD, SPT, Slack, and Critical Ratio"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bottleneck Identification and Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Setup Reduction and SMED"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Capacity Leveling and Smoothing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Advanced Planning and Scheduling Concepts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Constraint Based Planning and Optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Shop Floor Control and Production Activity Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Production Order Creation, Release, and Closing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Shop Packets and Work Order Documentation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dispatching and Operation Sequencing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Shop Floor Data Collection and Labor Reporting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Work in Process Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Scrap, Rework, and Yield Reporting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order Splitting, Lap Phasing, and Overlapping Operations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Production Confirmation Types and Backflushing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Manufacturing Execution System Functions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Real Time Production Monitoring and Andon"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Overall Equipment Effectiveness"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Production Variance Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Purchasing and Supplier Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purchasing Process Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Purchase Requisitions, Purchase Orders, and Scheduling Agreements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sourcing Strategies and Make vs Buy Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supplier Selection, Evaluation, and Scorecards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supplier Lead Time and Reliability Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Blanket Orders and Long Term Agreements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vendor Managed Inventory and Consignment Arrangements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier Collaboration and Portals"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Landed Cost and Total Cost of Ownership"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supplier Risk Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Strategic Sourcing and Contract Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Import, Export, and Trade Compliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Distribution Requirements Planning and Supply Network Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distribution Network Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distribution Requirements Planning Logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "DRP and MRP Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Replenishment Planning and Stock Balancing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Deployment and Fair Share Allocation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transportation Planning and Load Building"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi Echelon Supply Network Planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inbound and Outbound Logistics Coordination"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reverse Logistics and Returns Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Closed Loop MRP and MRP II",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Closed Loop MRP Feedback Mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "MRP II Modules and Scope"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Plan, Sales Plan, and Production Plan Linkages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Financial Integration in MRP II"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulation and What If Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Oliver Wight ABCD Checklist and Class A Performance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "MRP II Implementation Lessons and Pitfalls"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transition from MRP II to ERP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Lean, Just in Time, Kanban, and Pull Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lean Manufacturing Principles and Waste Categories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Just in Time Philosophy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kanban System Design and Card Calculation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Heijunka and Level Scheduling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Takt Time and Cycle Time"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Value Stream Mapping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mixed Model Sequencing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hybrid Push Pull Systems and MRP Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Repetitive Manufacturing and Backflush Costing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "CONWIP and Paced Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Total Productive Maintenance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Six Sigma and Total Quality Management Linkage"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Theory of Constraints and Drum Buffer Rope",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Five Focusing Steps"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Drum Buffer Rope Scheduling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buffer Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Throughput Accounting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Critical Chain Concepts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparing TOC, MRP, and JIT Philosophies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Demand Driven MRP",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Limitations of Conventional MRP in Volatile Environments"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bullwhip Effect and Variability Propagation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Strategic Inventory Positioning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Buffer Profiles and Buffer Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dynamic Buffer Adjustments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Net Flow Equation and Order Generation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Decoupled Lead Time and Lead Time Compression"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Highly Visible and Collaborative Execution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Demand Driven Sales and Operations Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "DDMRP Implementation and Software Support"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Quality Management and Traceability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quality Planning, Inspection Plans, and Sampling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Incoming, In Process, and Final Inspection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nonconformance and Corrective and Preventive Action"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quality Notifications and Certificates of Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Statistical Process Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lot Genealogy and Forward and Backward Traceability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Recall Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regulatory Standards: ISO 9001, GxP, FDA 21 CFR Part 11, IATF 16949, and AS9100"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Supplier Quality Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Calibration Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Maintenance and Asset Management Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Preventive, Predictive, and Corrective Maintenance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enterprise Asset Management and CMMS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Maintenance Work Orders and Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Spare Parts and MRO Inventory Planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Equipment Downtime and Capacity Impact"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reliability Centered Maintenance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Condition Monitoring and IoT Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Project Based and Engineer to Order Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Project Manufacturing Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Work Breakdown Structure and Network Planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Project Costing and Revenue Recognition"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Project Stock and Make to Order Pegging"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Milestone Billing and Progress Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Engineering Change Impact on Projects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Long Lead Item Planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Resource and Capacity Planning for Projects"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "ERP Fundamentals and Evolution",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition, Scope, and Objectives of ERP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Evolution from MRP and MRP II to ERP, ERP II, and Intelligent ERP"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Benefits and Limitations of ERP"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integrated Database and Single Source of Truth"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Process Oriented vs Functional Organization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Enterprise Systems Landscape: ERP, CRM, SCM, PLM, MES, WMS, and BI"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Best of Breed vs Suite Strategy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ERP Market Segments: Tier 1, Tier 2, Tier 3, and SMB"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Key Vendors and Market Trends"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "ERP Architecture and Technology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mainframe, Client Server, and Multi Tier Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Presentation, Application, and Database Layers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "In Memory Databases and Columnar Storage"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi Tenant vs Single Tenant Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Microservices and Composable ERP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "APIs: REST, SOAP, OData, and GraphQL"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Extension Languages: ABAP, X++, Java, Python, and PL/SQL"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Low Code and No Code Platforms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Relational Database Fundamentals and SQL for ERP"
+        },
+        {
+          "item_index": 10,
+          "item_title": "System Landscapes: Development, Quality, Production, and Sandbox"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Performance, Scalability, and High Availability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Backup, Recovery, and Disaster Recovery"
+        },
+        {
+          "item_index": 13,
+          "item_title": "User Experience: Web, Mobile, and Role Based Workspaces"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "ERP Core Modules and Cross Module Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Finance and Accounting Module"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Manufacturing and Production Module"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supply Chain and Logistics Module"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sales and Distribution Module"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Procurement Module"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Human Capital Management Module"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Customer Relationship Management Module"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Project Management Module"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Quality and Maintenance Modules"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Product Lifecycle Management Module"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cross Module Data Flows and Integration Points"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Enterprise Structure and Organizational Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Legal Entities, Company Codes, and Business Units"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Plants, Storage Locations, and Warehouses"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sales, Purchasing, and Shipping Organizations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chart of Accounts and Controlling Areas"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi Company, Multi Currency, and Multi Language Setup"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Intercompany Processes and Eliminations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fiscal Calendars and Posting Periods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Organizational Hierarchies and Reporting Structures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Localization and Country Specific Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Financial Accounting in ERP",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "General Ledger and Chart of Accounts Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Accounts Payable"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Accounts Receivable and Credit Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fixed Asset Accounting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cash and Bank Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Period End and Year End Close"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Financial Consolidation and Reporting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tax Management: VAT, GST, and Sales Tax"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Revenue Recognition Under ASC 606 and IFRS 15"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lease Accounting Under ASC 842 and IFRS 16"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Foreign Currency Translation and Revaluation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Financial Statements Under IFRS and US GAAP"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Universal Journal and Real Time Accounting Concepts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Cost Accounting and Controlling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost Elements, Cost Centers, and Profit Centers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Product Costing: Standard, Actual, and Average"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Standard Cost Estimates and Roll Up"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Work in Process Valuation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Production Variances: Price, Usage, Efficiency, Lot Size, and Mix"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Overhead Allocation and Activity Based Costing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Material Ledger and Actual Costing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inventory Valuation: FIFO, LIFO, Weighted Average, and Standard"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lower of Cost or Net Realizable Value and Inventory Reserves"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Joint Product and By Product Costing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Internal Orders and Cost Objects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Profitability Analysis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Budgeting, Planning, and Forecasting"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Transfer Pricing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Procure to Pay Process",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Requisition to Purchase Order Workflow"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Goods Receipt and Inventory Posting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Invoice Receipt and Three Way Match"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Payment Processing and Payment Terms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Accruals for Goods Received Not Invoiced"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Purchase Price Variance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Returns to Vendors and Credit Memos"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Procurement Approval Workflows and Delegation of Authority"
+        },
+        {
+          "item_index": 9,
+          "item_title": "eProcurement and Catalog Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Touchless Invoice Processing and Automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Order to Cash Process",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Customer Master Data and Credit Checks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quotations, Sales Orders, and Contracts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pricing, Discounts, and Condition Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Availability Checking and Order Promising"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Delivery, Picking, Packing, and Shipping"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Billing and Invoicing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cash Application and Collections"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Returns, Claims, and Credit Memos"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Rebates, Commissions, and Trade Promotions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Intercompany Sales and Third Party Drop Shipment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Subscription and Recurring Billing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "End to End Business Process Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Plan to Produce"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Source to Pay"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lead to Cash"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Record to Report"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hire to Retire"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Design to Operate"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Acquire to Retire for Asset Lifecycle"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Process Ownership and Cross Functional Handoffs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Process Mining for Discovery and Conformance Checking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Warehouse and Logistics Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Warehouse Structure and Storage Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inbound Processing: ASN, Receiving, Inspection, and Putaway"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Outbound Processing: Wave Planning, Picking, Packing, and Loading"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Picking Strategies: Batch, Zone, Wave, and Cluster"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cross Docking and Flow Through"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Slotting Optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Warehouse Automation: AS/RS, AGVs, and Robotics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Yard and Dock Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transportation Management System Integration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Freight Costing, Carrier Selection, and Shipment Tracking"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Customs, Incoterms, and Trade Documentation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Embedded vs Extended Warehouse Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Human Capital Management and Payroll",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Employee Master Data and Organizational Management"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Recruiting and Onboarding"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time and Attendance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Payroll Processing and Statutory Compliance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Benefits Administration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Performance and Talent Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Learning and Skills Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Workforce Scheduling and Labor Costing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Employee and Manager Self Service"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Workforce Analytics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "CRM, Service, and Commerce Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lead, Opportunity, and Pipeline Management"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Configure Price Quote"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Customer Service and Case Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Field Service Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Warranty and Service Contracts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Customer Portals and E Commerce Integration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Marketing Automation Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Customer Data Platforms and the 360 Degree Customer View"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "PLM and Engineering Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLM and PDM Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CAD to ERP Integration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Engineering Change Workflow Between PLM and ERP"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Product Configuration and Variant Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "New Product Introduction Process"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Document and Specification Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regulatory Product Compliance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "BOM Synchronization Across Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Advanced Planning Systems and Supply Chain Suites",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Planning Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Demand Planning Modules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supply Network Planning Optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Production Planning and Detailed Scheduling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Global Available to Promise"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inventory Optimization Tools"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Control Towers and Supply Chain Visibility"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Chain Digital Twins"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Integrating Advanced Planning with Transactional ERP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Master Data Management and Data Governance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Master Data Domains: Material, Customer, Vendor, Employee, Asset, and Finance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Governance Frameworks and Roles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Quality Dimensions and Metrics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Cleansing and Deduplication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Master Data Creation and Approval Workflows"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Classification Standards: GS1 and UNSPSC"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Central Master Data Hubs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Metadata and Data Lineage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Lifecycle, Archiving, and Retention"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Privacy and Data Protection Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Business Process Management and Reengineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Business Process Mapping Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "BPMN, EPC, and Flowchart Notation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "As Is and To Be Process Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Business Process Reengineering Principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Process Improvement with Lean and Six Sigma"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Best Practice Adoption vs Process Customization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reference Models: SCOR Digital Standard and APQC Process Classification Framework"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Process KPIs and Performance Baselines"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Rules and Workflow Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "ERP Software Landscape and Product Study",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SAP S/4HANA Cloud Public and Private Editions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SAP ECC and Legacy System Considerations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SAP Business One and SAP Business ByDesign"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Oracle Fusion Cloud ERP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Oracle NetSuite"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Oracle EBS and JD Edwards EnterpriseOne"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Microsoft Dynamics 365 Finance and Supply Chain Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Microsoft Dynamics 365 Business Central"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Infor CloudSuite Industrial and Infor LN"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Epicor Kinetic and Epicor Prophet 21"
+        },
+        {
+          "item_index": 11,
+          "item_title": "IFS Cloud"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Odoo and ERPNext as Open Source Options"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sage X3 and Acumatica"
+        },
+        {
+          "item_index": 14,
+          "item_title": "QAD, Plex, DELMIA Works, and Syspro for Manufacturing"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Industry Specific Vertical ERP Solutions"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Comparing MRP Engines Across ERP Platforms"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Open Source vs Proprietary ERP Comparison"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Vendor Roadmaps and Product Lifecycle Policies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "ERP Selection and Business Case Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Business Needs Assessment and Requirements Gathering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functional and Technical Requirements Specification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Request for Information and Request for Proposal Processes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vendor Long List and Short List Criteria"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scripted Demonstrations and Proof of Concept"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Weighted Scoring Models for Vendor Evaluation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Total Cost of Ownership Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Return on Investment and Benefits Quantification"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Licensing Models: Perpetual, Subscription, and Consumption Based"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Contract Negotiation and Service Level Agreements"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Implementation Partner Selection"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reference Checks and Due Diligence"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Executive Sponsorship and Business Case Approval"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "ERP Implementation Methodologies and Project Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ERP Project Lifecycle Phases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Waterfall, Agile, and Hybrid Delivery Approaches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SAP Activate Methodology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Oracle Unified Method and Oracle Cloud Implementation Approach"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Microsoft Dynamics Success by Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Legacy Methodologies: ASAP, Oracle AIM, and Microsoft Sure Step"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Project Charter, Scope, and Work Breakdown Structure"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Governance: Steering Committee, PMO, and Design Authority"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Project Team Structure and Roles"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Budgeting, Cost Control, and Contingency"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Risk, Issue, and Dependency Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Scope Creep and Change Control Boards"
+        },
+        {
+          "item_index": 13,
+          "item_title": "System Integrator and Vendor Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Critical Success Factors and Common Failure Causes"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Status Reporting and Quality Gates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Business Blueprint, Fit Gap Analysis, and Solution Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Requirements Traceability Matrix"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fit Gap Analysis Techniques"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Process Workshops and Design Sessions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Solution Architecture Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gap Resolution: Process Change, Configuration, Extension, and Third Party Add On"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Clean Core Principle and Extensibility Strategy"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Functional and Technical Specifications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "RICEFW Objects: Reports, Interfaces, Conversions, Enhancements, Forms, and Workflows"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Design Sign Off and Baselining"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Global Template Design and Localization Strategy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "System Configuration and Customization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Configuration Fundamentals and Implementation Guide Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enterprise Structure Configuration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Finance Configuration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Logistics Configuration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "MRP Configuration: Planning Strategies, MRP Types, Lot Size Settings, and Time Fences"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Production Configuration: Order Types, Routings, and Confirmation Parameters"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Number Ranges, Document Types, and Status Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Authorization and Role Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Workflow and Approval Configuration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Custom Development and Enhancement Techniques"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Configuration Management and Transport of Changes"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sandbox Environment Practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Data Migration and Conversion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Migration Strategy and Scope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Legacy Data Inventory and Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Mapping and Transformation Rules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Extract, Transform, and Load Processes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Cleansing and Enrichment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Migration Tools and Templates"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Master Data, Transactional Data, and Open Item Migration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Opening Balance and Inventory Load Procedures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Validation and Reconciliation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Mock Loads and Dress Rehearsals"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Legacy Data Archiving"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Migration Governance and Ownership"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Integration and Interfaces",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Integration Patterns: Point to Point, Hub and Spoke, Service Bus, and Event Driven"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integration Platform as a Service"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EDI Standards: ANSI X12 and EDIFACT"
+        },
+        {
+          "item_index": 4,
+          "item_title": "APIs, Webhooks, and Message Queues"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Batch vs Real Time Integration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integration with MES, WMS, TMS, and PLM"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integration with CRM and E Commerce Platforms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bank and Payment Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Master Data Synchronization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Error Handling, Monitoring, and Reconciliation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Integration Security: OAuth, SAML, and Certificates"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Interface Testing and Versioning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Testing and Quality Assurance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test Strategy and Test Planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Unit and Configuration Testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "String Testing and End to End Scenario Testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "System Integration Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "User Acceptance Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Regression Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Performance, Load, and Stress Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Security and Authorization Testing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Test Data Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Defect Management and Triage"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Test Automation Tools"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cutover Readiness and Go No Go Criteria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Organizational Change Management and Training",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Change Management Frameworks: ADKAR, Kotter, and Prosci"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stakeholder Analysis and Engagement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Change Impact Assessment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Communication Planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resistance Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Training Needs Analysis and Curriculum Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Super User and Champion Networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Training Delivery Methods and Sandbox Practice"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Role Mapping and Job Aids"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Adoption Metrics and Sustainment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Leadership Alignment and Culture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Cutover, Go Live, and Hypercare",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Go Live Strategies: Big Bang, Phased, Parallel, and Pilot"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cutover Planning and Runbooks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Freeze Periods and Transaction Backlog Handling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Opening Balances and Inventory Counts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Go No Go Decision Framework"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hypercare Support Model"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Issue Triage and Stabilization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "First Period End Close Support"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Post Go Live Review and Lessons Learned"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Transition to Business as Usual Support"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Post Implementation Support and Continuous Improvement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Application Management Services and Support Tiers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Incident, Problem, and Change Management Using ITIL"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Release and Upgrade Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Release Cycles and Regression Readiness"
+        },
+        {
+          "item_index": 5,
+          "item_title": "System Optimization and Performance Tuning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Benefits Realization Tracking"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Center of Excellence Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "User Adoption Monitoring"
+        },
+        {
+          "item_index": 9,
+          "item_title": "License Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Migration Approaches: Brownfield, Greenfield, and Bluefield"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Technical Debt and Custom Code Retirement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "ERP Security, Controls, and Compliance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role Based Access Control and Authorization Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Segregation of Duties"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Governance, Risk, and Compliance Tools"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sarbanes Oxley and Internal Controls"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IT General Controls and Application Controls"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Audit Trails and Change Logs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Privacy Regulations: GDPR and CCPA"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Information Security Standards: ISO 27001 and SOC 2"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Emergency Access and Privileged User Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Encryption, Network Security, and Identity Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "E Invoicing and Statutory Reporting Compliance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Fraud Detection and Continuous Controls Monitoring"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Business Continuity and Cyber Resilience"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Reporting, Analytics, and Performance Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Operational vs Analytical Reporting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Warehousing and Data Lake Concepts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Intelligence Tools and Embedded Analytics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dashboard Design Principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supply Chain and Manufacturing KPIs: OTIF, Inventory Turns, OEE, and Schedule Adherence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Financial KPIs and Management Reporting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Balanced Scorecard"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Predictive and Prescriptive Analytics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Self Service Analytics and Data Democratization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Executive Reporting and Data Storytelling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Real Time Analytics and Event Streaming"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Cloud ERP and Deployment Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SaaS, PaaS, and IaaS Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "On Premise, Private Cloud, Public Cloud, and Hybrid Deployments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two Tier ERP Strategy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Migration Strategy and Roadmap"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vendor Managed Upgrades and Release Cadence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cloud Security and the Shared Responsibility Model"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Subscription Economics and Cloud Cost Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Data Residency and Sovereignty"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Extensions on Vendor Business Technology Platforms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cloud ERP Customization Constraints"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Managed Services and Hosting Providers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Emerging Technologies and the Future of ERP",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Artificial Intelligence and Machine Learning in ERP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Generative AI Copilots and Agentic Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robotic Process Automation and Intelligent Automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Internet of Things and Smart Manufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industry 4.0 and Smart Factory Integration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Twins"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Blockchain for Supply Chain Traceability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Predictive Maintenance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Autonomous Planning and Advanced Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Additive Manufacturing and Planning Implications"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Composable and Low Code Applications"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Conversational and Voice Interfaces"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainability and ESG Reporting in ERP"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Responsible AI and Governance in ERP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Industry Specific ERP and MRP Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automotive Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Aerospace and Defense"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pharmaceuticals and Life Sciences"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Medical Devices and Healthcare"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Food and Beverage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chemicals and Process Industries"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Consumer Packaged Goods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electronics and High Tech"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Machinery and Equipment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fashion, Apparel, and Footwear with Size and Color Matrices"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metals, Mining, and Natural Resources"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Retail and Wholesale Distribution"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Construction and Engineering"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Energy, Oil, and Gas"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Professional Services and Public Sector ERP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Supply Chain Strategy, Risk, and Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Strategy and Network Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply Chain Risk Assessment and Mitigation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Resilience Strategies and Dual Sourcing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainable Sourcing and Carbon Footprint Tracking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Circular Economy and Remanufacturing Planning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Global Trade and Tariff Impacts on Planning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nearshoring, Reshoring, and Network Redesign"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Chain Finance and Working Capital Optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "ERP Case Studies and Lessons Learned",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Notable ERP Failures and Root Cause Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Notable ERP Successes and Success Factors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MRP Transformation Case Studies in Manufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Small and Midsize Enterprise ERP Adoption"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Public Sector ERP Implementations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Post Merger Integration and ERP Consolidation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lessons in Governance, Data, and Change Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Professional Skills, Certifications, and Career Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Roles: MRP Planner, Master Scheduler, ERP Analyst, Functional Consultant, and Solution Architect"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ASCM Certifications: CPIM, CSCP, and CLTD"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SAP, Oracle, and Microsoft Certification Pathways"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Project Management Certifications: PMP and PRINCE2"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Business Analysis Skills and CBAP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Consulting and Stakeholder Management Skills"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lean Six Sigma Certifications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Building a Practice Portfolio"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Staying Current Through Communities, Conferences, and Release Notes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "chapter_title": "Hands On Labs and Capstone Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Spreadsheet MRP Calculation Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a BOM and Routing in an ERP Sandbox"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Running an End to End MRP Cycle in an ERP Sandbox"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lot Sizing Comparison Lab"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safety Stock and Reorder Point Simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "S&OP Scenario Planning Exercise"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ERP Vendor Selection Simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fit Gap and Blueprint Workshop Simulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Migration and Validation Exercise"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Script Development and Execution Exercise"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Full Procure to Pay and Order to Cash Walkthrough"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Production Planning Simulation Games: ERPsim and the Beer Game"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Capstone: Design and Present an ERP and MRP Implementation Plan for a Manufacturer"
+        }
+      ]
+    }
+  ]
+}

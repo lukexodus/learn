@@ -1,0 +1,831 @@
+{
+  "topic": "Robot Operating System (ROS/ROS2)",
+  "topic_slug": "robot_operating_system_rosros2",
+  "generated_at": "2026-09-27T07:01:02.767388",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Robotics and ROS Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "What Is a Robot Operating System"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robotics Fundamentals Overview"
+        },
+        {
+          "item_index": 3,
+          "item_title": "History From ROS1 to ROS2"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ROS2 Design Goals and Architecture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ROS2 Distributions and Release Cycle"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robotics Application Domains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Development Environment Setup",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linux Essentials for Robotics Development"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Installing and Verifying ROS2"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Developer Tooling and IDE Configuration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Shell Scripting for Robotics Workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Git and Version Control Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Programming Prerequisites",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modern C++ for Robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Python for Robotics Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CMake Build System Basics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Concurrency and Multithreading Fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Design Patterns in Robotics Software"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "ROS2 Core Concepts",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nodes and the Computation Graph"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Topics and Publish Subscribe Messaging"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Services and Request Response Communication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Actions and Long Running Tasks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Parameters and Dynamic Reconfiguration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Node Composition and Component Containers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Executors and Callback Groups"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lifecycle Nodes and Managed States"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Interfaces and Message Definitions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standard Message Packages Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Defining Custom Messages"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Defining Custom Services"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Defining Custom Actions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interface Versioning and Compatibility"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Command Line and Introspection Tools",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ros2 CLI Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inspecting Nodes, Topics, and Services"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ros2 doctor and Environment Diagnostics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "rqt Tools and Plugins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "RViz2 Visualization Basics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Workspaces, Packages, and Build System",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "colcon Workspace Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Creating a ROS2 Package"
+        },
+        {
+          "item_index": 3,
+          "item_title": "package.xml and Dependency Declarations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ament Build System Internals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Managing Dependencies With rosdep"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workspace Overlays and Underlays"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "ROS2 Client Libraries",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Publishers and Subscribers in rclpy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Publishers and Subscribers in rclcpp"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Implementing Service Servers and Clients"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Implementing Action Servers and Clients"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Timers, Callbacks, and Spin Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Intra Process Communication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Launch System and System Bring Up",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Python Launch File Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Launch Arguments and Conditionals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Composing and Including Launch Files"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Event Handlers in Launch Descriptions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "XML and YAML Launch Formats"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Middleware, QoS, and DDS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DDS Concepts and RMW Implementations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quality of Service Policies Explained"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Choosing QoS Profiles for Real Scenarios"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discovery and Domain ID Configuration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cross Vendor Interoperability Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Robot Modeling and Kinematics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "URDF Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Xacro Macros and Parameterized Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robot State and Joint State Publishing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Forward and Inverse Kinematics Concepts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modeling Sensors and Physical Properties"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Coordinate Transforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "TF2 Concepts and Transform Trees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Static Versus Dynamic Transforms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Broadcasting and Listening to Transforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Debugging Transform Tree Issues"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time Synchronization Across Transforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Simulation Environments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modern Gazebo Sim Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SDF World and Model Format"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simulating Cameras, Lidar, and IMU"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ros_gz Bridge for ROS2 Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Legacy Gazebo Classic Context"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Alternative Simulators Webots and Isaac Sim"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Simulation to Real World Transfer"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Sensors and Perception",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Driver Integration Patterns"
+        },
+        {
+          "item_index": 2,
+          "item_title": "image_transport and Camera Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "LIDAR and Point Cloud Fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IMU Integration and Sensor Fusion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Depth Cameras and RGBD Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Computer Vision and Point Clouds",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "OpenCV Integration With ROS2"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Image Processing Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Point Cloud Library Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Camera Calibration Techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Object Detection Fundamentals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fiducial Markers and AprilTag Detection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Navigation With Nav2",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nav2 Architecture Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Costmaps and Costmap Layers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Global and Local Planners"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Behavior Trees for Navigation Logic"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Recovery Behaviors and Error Handling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Waypoint Following and Sequential Goals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Localization and SLAM",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AMCL Probabilistic Localization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SLAM Fundamentals and Occupancy Grids"
+        },
+        {
+          "item_index": 3,
+          "item_title": "slam_toolbox Usage"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Graph Based SLAM Approaches"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Map Serving and Map Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Manipulation and Motion Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MoveIt 2 Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Motion Planning Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Collision Detection and Planning Scenes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Grasping and Pick and Place Workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cartesian and Joint Space Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Robot Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ros2_control Framework Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardware Interfaces and Components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Controller Manager and Controller Types"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Joint Trajectory Controllers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real Time Control Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Multi Robot Systems and Networking",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Namespacing Strategies for Robot Fleets"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coordination Patterns for Robot Fleets"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed Discovery Across Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet Management Concepts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bridging Heterogeneous Robot Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Security in ROS2",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SROS2 Security Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Access Control and Permissions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Encrypting DDS Communication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Threat Modeling for Networked Robots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Testing and Quality Assurance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Unit Testing With ament and pytest"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integration and System Level Testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mocking Hardware Interfaces for Tests"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Continuous Testing Strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Static Analysis and Code Coverage"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Debugging and Diagnostics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS2 Logging System"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Diagnostic Aggregator and Messages"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Debugging With gdb and Core Dumps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Common Failure Patterns and Troubleshooting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ros2 bag Recording and Playback"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Performance and Real Time Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Profiling ROS2 Nodes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ros2_tracing and Performance Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real Time Operating System Considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Zero Copy Transport and Memory Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Latency and Throughput Optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Embedded Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "micro-ROS Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Running ROS2 on Microcontrollers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Communication Bridges for Embedded Devices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Resource Constrained Development Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Deployment and Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Docker Containerization for ROS2"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cross Compilation for Embedded Targets"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deploying on Edge Hardware"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CI/CD Pipelines for Robotics Software"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fleet Monitoring and Remote Operations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "ROS1 Legacy and Migration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS1 Architecture and roscore"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ROS1 catkin Build System"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ROS1 Communication Patterns"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ros1_bridge for Interoperability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Migration Strategies From ROS1 to ROS2"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Advanced and Extensibility Topics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Writing Custom RMW Implementations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Extending Nav2 With Custom Plugins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Extending MoveIt 2 With Custom Planners"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Behavior Trees Beyond Navigation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Integrating Machine Learning With ROS2"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Twins and Synthetic Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Legged and Humanoid Robotics Concepts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Aerial Robotics and Flight Controller Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Capstone Integration Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Designing an Autonomous Mobile Robot"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integrating Perception, Navigation, and Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "End to End Manipulation Pipeline Project"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Robot Fleet Simulation Project"
+        },
+        {
+          "item_index": 5,
+          "item_title": "System Architecture Documentation Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Ecosystem and Continued Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discovering Packages via ROS Index"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contributing to Open Source ROS Packages"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reading and Writing REPs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industry Case Studies and Applications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Community Resources and Learning Paths"
+        }
+      ]
+    }
+  ]
+}

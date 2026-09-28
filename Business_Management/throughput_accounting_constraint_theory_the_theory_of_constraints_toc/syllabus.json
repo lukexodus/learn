@@ -1,0 +1,1011 @@
+{
+  "topic": "Throughput Accounting & Constraint Theory (The Theory of Constraints - TOC)",
+  "topic_slug": "throughput_accounting_constraint_theory_the_theory_of_constraints_toc",
+  "generated_at": "2026-09-25T18:56:08.913896",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations, History, and Philosophy of the Theory of Constraints",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Eliyahu Goldratt and the origins of TOC"
+        },
+        {
+          "item_index": 2,
+          "item_title": "From Optimized Production Technology to the Theory of Constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Goal and the birth of the TOC narrative teaching method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Goldratt's core body of work and publication timeline"
+        },
+        {
+          "item_index": 5,
+          "item_title": "TOC compared to Lean, Six Sigma, and Total Quality Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The core axiom that every system has at least one constraint"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Inherent simplicity and inherent harmony as guiding assumptions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Systems Thinking and the Goal of an Organization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining the Goal of a for profit organization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Necessary conditions versus the Goal"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Global optima versus local optima"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The weakest link analogy and chain logic"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Systems versus processes as units of analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stakeholder alignment across owners, employees, and customers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Statistical Fluctuations, Dependent Events, and Variability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Dependent events in a production or process chain"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Statistical fluctuation and its cumulative effect"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Herbie analogy and the hiking troop model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The dice game as a teaching simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Why balancing capacity to demand fails in practice"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Variability buffering versus capacity buffering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "The Five Focusing Steps and the Process of Ongoing Improvement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Step one, identify the system constraint"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Step two, exploit the constraint"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Step three, subordinate everything else to the decision"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Step four, elevate the constraint"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Step five, return to step one and avoid inertia"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Common implementation errors at each focusing step"
+        },
+        {
+          "item_index": 7,
+          "item_title": "POOGI as a continuous improvement cycle"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Throughput Accounting Core Metrics and Definitions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining Throughput as the rate of generating money through sales"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Defining Investment and Inventory"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Defining Operating Expense"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Totally Variable Cost and its role in Throughput calculation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Net Profit derived from Throughput, Investment, and Operating Expense"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Return on Investment expressed in throughput terms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Productivity and Investment Turns ratios"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Throughput Dollar Days and Inventory Dollar Days"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Throughput Accounting versus Traditional Cost Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The history and original purpose of cost accounting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Full absorption costing and overhead allocation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The cost per unit fallacy in constrained systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cost world thinking versus throughput world thinking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Classic product mix decision errors under cost accounting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transitioning financial reporting toward throughput measures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Throughput Accounting versus Activity Based Costing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Core principles of Activity Based Costing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Where Activity Based Costing improves on absorption costing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "TOC critiques of cost driver allocation logic"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Comparing Activity Based Costing and Throughput Accounting on product mix"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Choosing between Activity Based Costing and Throughput Accounting in practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Decision Making with Throughput Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Make versus buy decisions under Throughput Accounting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Accepting or rejecting special orders"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pricing decisions using Throughput logic"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Product mix optimization under a single constraint"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capital investment appraisal using Throughput, Investment, and Operating Expense"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Common cognitive traps in cost based decision making"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Identifying and Classifying Constraints",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical or internal capacity constraints"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Market or external demand constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Policy constraints and invisible rules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Paradigm and managerial constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bottleneck versus Capacity Constrained Resource distinctions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capacity versus demand analysis techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Load versus capacity charts and utilization data"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Symptoms and signals that reveal hidden constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Exploiting the Constraint",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Throughput per unit of constraint ranking method"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Eliminating idle time and micro stoppages at the constraint"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quality control placement ahead of the constraint"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Offloading non essential work from the constraint"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Setup time reduction at the constraint resource"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Limitations of simple ranking with multiple constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Subordination to the Constraint",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Aligning non constraint resources to the constraint pace"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Why local efficiency maximization harms the system"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deliberately planned idle capacity at non constraints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Policy and KPI changes required for subordination"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Protective buffers placed ahead of the constraint"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Elevating the Constraint and Breaking Inertia",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Elevation options including overtime, shifts, and outsourcing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capital investment as an elevation strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cost benefit analysis of elevation using Throughput Accounting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Constraint migration from internal to market constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Avoiding policy inertia after the constraint moves"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Drum Buffer Rope Production Scheduling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Drum as the pacing mechanism of the system"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Buffer as protection against variability"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Rope as a material release control mechanism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Constraint buffers, shipping buffers, and assembly buffers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Buffer management using red, yellow, and green zones"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Implementing Drum Buffer Rope on a production floor"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Simplified Drum Buffer Rope and Buffer Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins and rationale for Simplified Drum Buffer Rope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Treating market demand as the primary constraint"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Order release timing and due date setting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Buffer penetration monitoring and expediting rules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dynamic buffer sizing over time"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Production Environment Typology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "V plant flow characteristics and challenges"
+        },
+        {
+          "item_index": 2,
+          "item_title": "A plant flow characteristics and challenges"
+        },
+        {
+          "item_index": 3,
+          "item_title": "T plant flow characteristics and challenges"
+        },
+        {
+          "item_index": 4,
+          "item_title": "I plant flow characteristics and challenges"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Selecting scheduling approaches by plant type"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "TOC in Distribution and Supply Chain Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Pull based replenishment versus forecast based push"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stock buffers and dynamic buffer management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reducing system wide inventory while improving availability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vendor managed inventory in a TOC framework"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Replenishment frequency and order quantity logic"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Critical Chain Project Management Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Critical Path Method versus Critical Chain"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resource contention and multitasking problems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Student syndrome and Parkinson's Law in estimating"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Removing task level safety and aggregating into buffers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Project buffers, feeding buffers, and resource buffers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Full kitting before task start"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Multi Project Management and Pipeline Scheduling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The strategic resource as a cross project drum"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Staggering project starts to protect the drum resource"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buffer management across a project portfolio"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fever charts for monitoring project health"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Prioritization rules across concurrent projects"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "TOC Thinking Processes: Diagnosing Core Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Undesirable effects and symptom collection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a Current Reality Tree"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Identifying core problems from surface symptoms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Layers of resistance to change"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Common diagnostic pitfalls in root cause analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "TOC Thinking Processes: Designing and Implementing Solutions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Evaporating Cloud conflict resolution diagram"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Surfacing hidden assumptions in a conflict"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Generating injections to resolve core conflicts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Building a Future Reality Tree"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Negative branch reservations and their resolution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The Prerequisite Tree and obstacle identification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The Transition Tree for detailed action planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Categories of Legitimate Reservation and Logical Rigor",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Clarity as a logic checking category"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Entity existence and cause existence checks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cause insufficiency and additional cause checks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cause effect reversal detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Predicted effect existence verification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tautology detection in logical trees"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Strategy and Tactics Trees for Organizational Change",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose and structure of the Strategy and Tactics Tree"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Necessary assumptions and parallel assumptions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sufficiency assumptions linking tactics to strategy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Layering from strategic vision to tactical execution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building a Viable Vision for an organization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "TOC in Marketing and Sales",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Mafia Offer and unrefusable value propositions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Decisive Competitive Edge and market segmentation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Value based selling using Throughput logic"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Identifying and addressing market constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Aligning sales incentives with Throughput goals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "TOC in Finance, Measurement, and Incentive Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Aligning local measurements with global Throughput"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a Throughput based profit and loss report"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Designing incentive systems that avoid measurement traps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Capital budgeting decisions using Throughput, Investment, and Operating Expense"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Common financial reporting pitfalls under TOC"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "TOC in Human Resources and Managing Change",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Identifying skill and people constraints"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Six Questions for evaluating technology investments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Building organizational buy in across resistance layers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Performance management aligned with system goals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Breaking down functional silos to support subordination"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "TOC in Retail and Replenishment Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reducing simultaneous stockouts and overstock"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Point of sale data driven replenishment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buffer sizing across a retail network"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Seasonal and promotional demand handling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "TOC in Healthcare Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Patient flow analysis using constraint identification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Emergency department bottleneck management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Applying Drum Buffer Rope logic to clinical pathways"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reducing length of stay through subordination principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "TOC in Software Development and Technology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Applying Critical Chain to software project timelines"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Constraint identification in development pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Combining TOC with iterative development practices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Technology investment evaluation using the Six Questions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Integrating TOC with Lean and Six Sigma",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Philosophical differences between TOC and Lean"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Waste elimination versus constraint focused improvement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The combined TOC Lean Six Sigma methodology in practice"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sequencing Lean and Six Sigma tools around the constraint"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Integrating TOC with Agile, Scrum, and Kanban",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Comparing Kanban pull systems with Drum Buffer Rope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Applying constraint thinking to Scrum sprint planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Work in process limits as a subordination mechanism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hybrid frameworks combining Agile and TOC scheduling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Demand Driven MRP and the Ever Flourishing Enterprise",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins of Demand Driven MRP from TOC buffer concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Decoupling points and strategic buffer placement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Ever Flourishing Company model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Demand Driven Adaptive Enterprise concept"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Common Pitfalls, Resistance, and Implementation Failures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reverting to cost world metrics after implementation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Misapplied local efficiency key performance indicators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Failure to sustain the process of ongoing improvement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Underestimating organizational resistance to change"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Common scheduling and buffer sizing mistakes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Case Studies from Goldratt's Core Literature",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Goal and the Alex Rogo plant turnaround"
+        },
+        {
+          "item_index": 2,
+          "item_title": "It's Not Luck and market constraint resolution"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Critical Chain and the project management case narrative"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Isn't It Obvious and retail replenishment logic"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Necessary But Not Sufficient and technology adoption"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The Choice and Goldratt's later philosophical reflections"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Real World Case Studies Across Industries",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing turnarounds using the Five Focusing Steps"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Aerospace and defense project delivery improvements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Retail chain implementations of replenishment solutions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Healthcare system constraint management programs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software and technology sector TOC applications"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Key Thinkers, Literature, and Certification Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Eliyahu Goldratt's complete body of published work"
+        },
+        {
+          "item_index": 2,
+          "item_title": "H. William Dettmer and the Logical Thinking Process"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Eli Schragenheim and Simplified Drum Buffer Rope"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Thomas Corbett and Throughput Accounting literature"
+        },
+        {
+          "item_index": 5,
+          "item_title": "TOCICO certification tracks and professional pathways"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Recommended reading sequence for structured self study"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Capstone Projects, Simulations, and Mastery Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Running the dice game to demonstrate dependent variation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Designing a full Five Focusing Steps implementation plan"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Building a complete Strategy and Tactics Tree for a business"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Constructing a Throughput based financial model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulating Drum Buffer Rope scheduling for a production line"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Peer review and critique of a constructed Thinking Process tree"
+        }
+      ]
+    }
+  ]
+}

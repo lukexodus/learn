@@ -1,0 +1,957 @@
+{
+  "topic": "Control Theory (PID & Beyond) (Robotics & Automation Context)",
+  "topic_slug": "control_theory_pid_beyond_robotics_automation_context",
+  "generated_at": "2026-09-27T03:39:26.392147",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Systems and Signals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "What is a dynamical system"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Open-loop vs closed-loop control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Signals, systems, and block diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Linear vs nonlinear systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time-invariant vs time-varying systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Continuous-time vs discrete-time systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Superposition and linearity properties"
+        },
+        {
+          "item_index": 8,
+          "item_title": "State variables and state-space thinking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mathematical Prerequisites",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Differential equations for dynamic systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Linear algebra for control (vectors, matrices, eigenvalues)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Complex numbers and the complex plane"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Laplace transforms and properties"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Inverse Laplace transforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Z-transforms for discrete systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transfer functions from differential equations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Partial fraction expansion for system response"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Modeling Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Newtonian mechanics for robotic systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mechanical translational systems (mass-spring-damper)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mechanical rotational systems and moments of inertia"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electrical circuit analogies (RLC systems)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electromechanical systems (DC motors)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deriving equations of motion for robotic manipulators"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Linearization of nonlinear models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "System identification from experimental data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Time-Domain System Response",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "First-order system response and time constants"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Second-order system response"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Damping ratio, natural frequency, and pole location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rise time, settling time, overshoot, peak time"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Steady-state error analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Effect of poles and zeros on transient response"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dominant pole approximation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Frequency-Domain Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Frequency response fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bode plots: magnitude and phase"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nyquist plots and criterion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gain margin and phase margin"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resonance and bandwidth"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Nichols charts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Stability Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definitions of stability (BIBO, Lyapunov)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Routh-Hurwitz stability criterion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Root locus method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Root locus rules and sketching techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stability margins from frequency response"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lyapunov stability theory for nonlinear systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lyapunov function construction methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "PID Control Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Proportional control and its limitations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integral control and elimination of steady-state error"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Derivative control and damping improvement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The complete PID control law"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Effect of each PID term on transient response"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integral windup and its consequences"
+        },
+        {
+          "item_index": 7,
+          "item_title": "PID variants (P, PI, PD, PID)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "PID Tuning Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manual tuning heuristics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ziegler-Nichols tuning method"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cohen-Coon tuning method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Relay feedback auto-tuning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Frequency-response-based tuning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Optimization-based tuning (IAE, ISE, ITAE criteria)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Software and simulation-based tuning workflows"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Practical PID Implementation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discrete-time PID implementation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Anti-windup techniques (clamping, back-calculation)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Derivative kick and filtering the derivative term"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Setpoint weighting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bumpless transfer between manual and automatic modes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sampling rate selection and its effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fixed-point vs floating-point implementation on embedded systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "PID implementation on microcontrollers and RTOS"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Cascade and Multi-Loop Control Architectures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cascade control structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inner-loop and outer-loop tuning strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Feedforward control combined with feedback"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ratio control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Split-range control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Selector and override control strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Classical Control Design Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lead compensator design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lag compensator design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lead-lag compensator design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Loop shaping in frequency domain"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pole placement via classical methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Compensator design using root locus"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "State-Space Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "State-space representation and canonical forms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Controllability and observability"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pole placement via state feedback"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ackermann's formula"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Full-order state observers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reduced-order observers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Separation principle"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Integral action in state-space controllers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Optimal Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Performance indices and cost functionals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Linear Quadratic Regulator (LQR)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Weighting matrix selection for LQR"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Linear Quadratic Gaussian (LQG) control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Kalman filtering for state estimation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extended Kalman Filter for nonlinear estimation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Unscented Kalman Filter"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pontryagin's minimum principle"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dynamic programming and Hamilton-Jacobi-Bellman equation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Robust Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources of model uncertainty"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sensitivity and complementary sensitivity functions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Small gain theorem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "H-infinity control fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mu-synthesis and structured singular value"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robust stability vs robust performance tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quantitative Feedback Theory (QFT)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Nonlinear Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Common nonlinearities in robotic actuators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Phase plane analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Describing function method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Feedback linearization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sliding mode control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chattering reduction techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Backstepping control design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gain scheduling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Adaptive control fundamentals"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Model Reference Adaptive Control (MRAC)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Self-tuning regulators"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Model Predictive Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MPC fundamentals and receding horizon concept"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prediction models for MPC"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cost function formulation and constraints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quadratic programming for linear MPC"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Nonlinear MPC formulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real-time optimization solvers for MPC"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Explicit MPC for embedded applications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Stability guarantees in MPC"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Digital Control Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sampling theorem and aliasing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Zero-order hold and discretization methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Discrete transfer functions and difference equations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mapping between s-plane and z-plane"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Discrete-time stability analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital compensator design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Effects of quantization and finite word length"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Robotic Manipulator Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kinematics review for control context"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dynamics of robotic manipulators (Euler-Lagrange formulation)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Computed torque control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Independent joint control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Operational space control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Impedance control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Admittance control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Force and hybrid position-force control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Compliant control for physical human-robot interaction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Mobile Robot and Vehicle Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kinematic models for wheeled mobile robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Trajectory tracking control for mobile robots"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Path following vs trajectory tracking"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nonholonomic constraints and controllability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Differential drive and Ackermann steering control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Control of underactuated systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Balance control for legged and wheeled-inverted-pendulum robots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Aerial and Underwater Vehicle Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quadrotor dynamics and control architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Attitude control (PID, backstepping, geometric control)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Position control cascades for UAVs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fixed-wing aircraft control basics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Underwater vehicle dynamics and control challenges"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Disturbance rejection for aerial systems (wind gusts)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Sensor Integration and State Estimation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor noise characterization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sensor fusion fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Complementary filters"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Kalman filter implementation for robotics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Particle filters for nonlinear/non-Gaussian estimation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Observer-based control with sensor fusion"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Delay compensation in feedback loops"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Actuators and Control Hardware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DC motor control fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Brushless motor control (FOC, commutation)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Servo motor control loops"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hydraulic and pneumatic actuator control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Motor driver electronics and PWM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Encoder and resolver feedback processing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Current, velocity, and position control loop hierarchy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Multi-Agent and Networked Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Consensus algorithms for multi-robot systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Formation control strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed control architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Networked control systems and time delay effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Event-triggered and self-triggered control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Swarm robotics control principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Learning-Based and Intelligent Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fuzzy logic control fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Neural network control approaches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reinforcement learning for control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Iterative learning control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data-driven control methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sim-to-real transfer for learned controllers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety-aware learning-based control (control barrier functions)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Safety, Constraints, and Verification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Actuator saturation and constraint handling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Control barrier functions for safety"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reachability analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Formal verification of control systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fault detection and isolation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fault-tolerant control design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety certification standards in robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Simulation, Tools, and Real-World Deployment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Control system simulation in MATLAB/Simulink"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Python-based control design (control, scipy libraries)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ROS/ROS2 control frameworks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardware-in-the-loop testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real-time operating systems for control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Controller deployment on embedded platforms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Debugging and diagnosing control loop performance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Data logging and control system analytics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Case Studies and Capstone Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Designing a PID controller for a robotic arm joint"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a self-balancing robot controller"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tuning a drone flight controller from scratch"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Implementing MPC for an autonomous vehicle"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Full-stack control pipeline: sensing to actuation"
+        }
+      ]
+    }
+  ]
+}

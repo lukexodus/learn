@@ -1,0 +1,811 @@
+{
+  "topic": "Industrial & Organizational Ergonomics (The Human Side of Automation)",
+  "topic_slug": "industrial_organizational_ergonomics_the_human_side_of_automation",
+  "generated_at": "2026-09-25T19:23:13.158541",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Human Factors and Ergonomics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins and history of human factors and ergonomics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Definitions of human factors, ergonomics, and human factors engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEA domains of physical, cognitive, and organizational ergonomics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Human-machine, human-computer, and sociotechnical system models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ergonomics as a systems-oriented discipline"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Professional bodies and standards including HFES, IEA, and CIEHF"
+        },
+        {
+          "item_index": 7,
+          "item_title": "BCPE certification and core competency domains"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ethics and professional practice in ergonomics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Foundations of Industrial and Organizational Psychology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "History and scope of industrial and organizational psychology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Job analysis and personnel selection methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Training needs assessment and program development"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Performance appraisal and management systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Theories of work motivation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Organizational culture and organizational behavior"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Leadership theories in the workplace"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Teams and group dynamics at work"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Occupational health psychology and employee well-being"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Physical Ergonomics and Occupational Biomechanics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Anthropometric measurement and design percentiles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Static and dynamic occupational biomechanics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Musculoskeletal disorders and their risk factors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Manual material handling and the NIOSH lifting equation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Posture assessment tools including RULA, REBA, and OWAS"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workstation, tool, and equipment design principles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fatigue, work-rest cycles, and recovery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Environmental Ergonomics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Thermal comfort and climate stress"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Illumination and visual environment design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Noise exposure and hearing conservation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vibration and its physiological effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Indoor air quality in physical work environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Environmental design standards and regulatory compliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Cognitive Ergonomics and Human Information Processing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensation, perception, and attention"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Memory systems and mental models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human decision-making under uncertainty"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mental workload theory and measurement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Situation awareness and Endsley's three-level model"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multiple resource theory of attention"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Naturalistic decision-making"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cognitive task analysis techniques"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Human-Machine Interfaces and Interaction Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "History of human-machine systems design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Display and control design principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Usability heuristics and design guidelines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Human-computer interaction foundations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "User-centered and participatory design methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Interface evaluation and usability testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Macroergonomics and Sociotechnical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins of macroergonomics and the work of Hendrick and Kleiner"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sociotechnical systems theory"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Macroergonomic Analysis and Design methodology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Organizational structure and work system design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Participatory ergonomics methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Quality of work life and organizational climate"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Top-down and bottom-up approaches to systems design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Work Design, Job Analysis, and Job Crafting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Job characteristics model of Hackman and Oldham"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Job enrichment, enlargement, and rotation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Job crafting and proactive work redesign"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Team-based and autonomous work group design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Algorithmic management and platform work"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Work design challenges in the new economy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "History and Taxonomy of Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definitions and classification of automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Key historical milestones from mechanization to computerization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Waves of industrial automation from mechanization to Industry 5.0"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Automation versus augmentation paradigms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Drivers of and barriers to automation adoption"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automation across manufacturing, aviation, healthcare, and transportation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Function Allocation and Levels of Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Fitts List and the MABA-MABA framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Critiques of static function allocation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sheridan and Verplank's levels of automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parasuraman, Sheridan, and Wickens's model of types and stages"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human-centered automation philosophy of Billings"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automation of acquisition, analysis, decision, and action stages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Human Performance Effects of Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Use, misuse, disuse, and abuse of automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Automation-induced complacency and overreliance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The out-of-the-loop performance problem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Skill degradation and manual control decay"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vigilance decrement and sustained monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The ironies of automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automation surprises and mode confusion"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Workload redistribution under automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Trust, Reliance, and Automation Acceptance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Theoretical models of trust in automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Calibrated trust, overtrust, and undertrust"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reliability, transparency, and predictability as trust drivers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Explainable AI and interpretability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Individual differences in automation trust"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trust repair following automation failure"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Trust dynamics over repeated interactions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Human Error, Safety, and Resilience Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human error taxonomies of slips, lapses, and mistakes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Accident causation models including the Swiss Cheese Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human reliability analysis methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety culture and organizational accidents"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resilience engineering principles of Hollnagel and Woods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety-I and Safety-II perspectives"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Functional Resonance Analysis Method"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Crew resource management and error management training"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Human-Robot Interaction and Collaborative Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Foundations of human-robot interaction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Modes of human-cobot interaction from coexistence to collaboration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cobot safety standards including ISO 10218 and ISO/TS 15066"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Physical and cognitive ergonomics of cobot workstations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trust, acceptance, and anthropomorphism of robotic coworkers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shared autonomy and teleoperation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Risk assessment for human-robot shared workspaces"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Artificial Intelligence and Human-AI Teaming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Foundations of AI-augmented work systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Human-AI team taxonomies and interaction models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shared mental models and common ground in mixed teams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Explainable AI for end-user understanding"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human oversight of algorithmic decision-making"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bias, fairness, and accountability in automated decisions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ethical governance of workplace AI"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Adaptive Automation and Human-Centered Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Adaptive versus adaptable automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Triggers and methods for dynamic function allocation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human-in-the-loop, on-the-loop, and out-of-the-loop control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supervisory control theory"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human-centered design methodology for automated systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital human modeling and ergonomic simulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Iterative prototyping and human-in-the-loop evaluation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Organizational Change and Automation Adoption",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Change management models for technology adoption"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Employee acceptance of and resistance to automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Communication and stakeholder engagement strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Leadership roles in technology transitions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Organizational restructuring around automated systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Case studies in organizational automation transformation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Automation, Employment, and the Future of Work",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Task-based framework of automation and employment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Computerization and job displacement risk"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Automation, wages, and labor market polarization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Deskilling, upskilling, and reskilling of the workforce"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gig work and algorithmic management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Policy responses to workforce automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Global and developing-economy perspectives on automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Training and Skill Development for Automated Environments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Training needs analysis for automated workflows"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Simulation-based and extended reality training"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Adaptive and intelligent tutoring systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Skill retention and refresher training design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Onboarding for human-automation collaboration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evaluating training transfer and effectiveness"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Industry 4.0, Industry 5.0, and Emerging Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cyber-physical systems and the Internet of Things"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Big data and predictive analytics in operations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industry 5.0 human-centricity, resilience, and sustainability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital twins for process and ergonomic design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Exoskeletons and wearable assistive technology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extended reality applications in industrial ergonomics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Smart factory architectures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Remote Work, Telework, and Distributed Systems Ergonomics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ergonomics of remote and hybrid workstations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Telepresence and remote operation of automated systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Virtual team dynamics and organizational ergonomics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cognitive load in digital communication tools"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Technostress and work-life boundary management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automated monitoring and management of distributed workers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Standards, Regulation, and Policy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Occupational safety and health regulations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ergonomics and usability standards including ISO 6385 and ISO 9241"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robot and automation safety standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Emerging AI governance and regulatory frameworks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "International labor standards related to automation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Legal liability in automated and autonomous systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Research Methods in Ergonomics and Human Factors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hierarchical and cognitive task analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Observational and field study methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Experimental design in human factors research"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Usability testing and heuristic evaluation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Physiological and psychophysiological measurement"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workload and situation awareness assessment instruments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Participatory action research methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Capstone Project in Human-Centered Automation Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Systems analysis and stakeholder requirements gathering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Function allocation decision-making in system design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Prototyping and iterative human-in-the-loop evaluation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Change management and implementation planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Evaluation frameworks for human-automation system performance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ethical review and organizational sign-off"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Final capstone case study and presentation"
+        }
+      ]
+    }
+  ]
+}

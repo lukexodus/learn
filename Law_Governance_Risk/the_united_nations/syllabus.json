@@ -1,0 +1,367 @@
+{
+  "topic": "The United Nations",
+  "topic_slug": "the_united_nations",
+  "generated_at": "2026-09-25T04:45:36.722670",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Founding, Charter Architecture, and Foundational Legal Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The San Francisco Conference (1945) and the drafting history of the UN Charter"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The Charter as a constitutive multilateral treaty and its departure from the League of Nations Covenant"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Article 103 supremacy clause and conflicts with other treaty obligations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sovereign equality (Article 2(1)) and the domestic jurisdiction clause (Article 2(7))"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The prohibition on the use of force (Article 2(4)) and the exceptions permitted under the Charter"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Charter amendment procedures (Articles 108 and 109) and why formal amendment has stalled"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "The Security Council: Powers, Procedure, and Veto Mechanics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Composition, rotation of non-permanent seats, and regional group allocation among the P5 and elected E10"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Chapter VI pacific settlement powers versus Chapter VII enforcement powers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The veto under Article 27(3): P5 unanimity, procedural votes, and the \"double veto\" problem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Presidential statements, resolutions, and the informal \"penholder\" system"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Uniting for Peace (Resolution 377A) as a workaround to Council deadlock"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sanctions committees and subsidiary bodies as delegated Council authority"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "The General Assembly: Procedure, Competence, and the Limits of Authority",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Plenary structure and the division of labor across the six Main Committees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Voting rules: simple majority, two-thirds \"important questions,\" and consensus practice"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The non-binding character of General Assembly resolutions and its practical exceptions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Article 12 and the boundary between General Assembly and Security Council competence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Special and emergency special sessions and their invocation history"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Electing non-permanent Security Council members, ECOSOC members, and ICJ judges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "The International Court of Justice and the Secretariat",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ICJ composition, judicial elections, and the equitable geographic distribution convention"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contentious jurisdiction: consent-based jurisdiction, optional clause declarations, and compromissory clauses"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Advisory opinions: eligible requesting organs and their authoritative but non-binding status"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Enforcement gaps: Article 94(2) Security Council referral and the veto-driven enforcement problem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The Secretary-General's Article 99 power, good offices, and the limits of the bully pulpit"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Secretary-General selection under Article 97: Security Council recommendation, regional rotation, and the push for a transparent process"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Financing the UN: Assessments, Budget Process, and the Liquidity Crisis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The regular budget cycle: ACABQ review, the Fifth Committee, and General Assembly approval"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The assessment scale: capacity to pay methodology and the ceiling and floor rates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Assessed versus voluntary funding across the regular budget, the peacekeeping scale, and agency contributions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Article 19: loss of General Assembly voting rights for arrears and the reluctance to invoke it"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Troop and police contributor reimbursement arrears and the burden on contributing states"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The current liquidity crisis and the new rule requiring unspent contributions be returned only once received in cash"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "The UN System: Specialized Agencies, Funds, and Programmes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Funds and programmes versus specialized agencies: legal autonomy under Article 63 and independent executive boards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ECOSOC's coordinating role over specialized agencies and its functional and regional commissions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Bretton Woods institutions as nominally part of the UN system but operationally autonomous"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Resident Coordinator system and UN Country Team coordination at field level"
+        },
+        {
+          "item_index": 5,
+          "item_title": "UN80-driven consolidation: shared administrative hubs, payroll centralization, and proposed agency mergers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Interagency coordination through the Chief Executives Board and its practical limits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Peacekeeping and Peace Enforcement: Chapter VI to Chapter VII Mandates",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The \"Chapter VI and a half\" doctrine: peacekeeping as a practice not named in the Charter"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Traditional and observer peacekeeping versus multidimensional and robust mandates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Consent, impartiality, and minimum use of force: the classical principles and their erosion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chapter VII peace enforcement mandates and operations without host state consent"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Troop and police contributing countries: force generation, caveats, and command and control tensions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The Department of Peace Operations and mandate renewal, drawdown, and transition planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Collective Security: Sanctions, Authorized Force, and the Responsibility to Protect",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Article 41 non-forcible measures: sanctions regimes and humanitarian exemption carve-outs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Article 42 authorization of force: the \"coalition of the willing\" model from Korea to the Gulf War"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Targeted sanctions committees: listing, delisting, and the Ombudsperson due process mechanism"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Responsibility to Protect: the 2005 World Summit Outcome and its three pillars"
+        },
+        {
+          "item_index": 5,
+          "item_title": "R2P in practice: the Libya precedent and the subsequent backlash"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chapter VIII regional arrangements and authorization requirements for regional enforcement action"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "International Law-Making and Codification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The International Law Commission: mandate, membership, and codification versus progressive development"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multilateral treaty-making under UN auspices: diplomatic conferences and depositary functions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "UNCITRAL and the harmonization of international trade law"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The relationship between the UN and the ICC: Rome Statute referrals and Security Council deferral under Article 16"
+        },
+        {
+          "item_index": 5,
+          "item_title": "UNCLOS as a comprehensive codification case study"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Soft law instruments: declarations and guiding principles and their normative weight absent binding force"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Human Rights Machinery: Charter-Based and Treaty-Based Bodies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Human Rights Council: composition, the Universal Periodic Review, and Special Procedures mandate holders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Treaty bodies and the periodic reporting and individual complaint system"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OHCHR's dual role: Secretariat support function versus independent voice under the High Commissioner"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Commissions of Inquiry and fact-finding missions: mandates and evidentiary standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The confidential 1503 complaint procedure"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Human rights mainstreaming across peacekeeping, development, and humanitarian mandates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Reform Debates and Theoretical Perspectives on UN Effectiveness",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Security Council expansion proposals (the G4, Uniting for Consensus, the Ezulwini Consensus) and the two-thirds ratification threshold blocking reform"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Veto restraint initiatives (the ACT Code of Conduct, the France-Mexico initiative on atrocity crimes) and their voluntary, non-binding character"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The UN80 Initiative: efficiency, mandate review, and structural realignment as reform from within"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Realist critiques: the UN as epiphenomenal to great-power interest"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Liberal institutionalist accounts: reducing transaction costs and enabling cooperation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Constructivist perspectives: norm diffusion, socialization, and the UN's role in shaping state interests"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Career Pathways and Practitioner Realities",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The UN Young Professionals Programme: eligibility, examination, and entry-level placement"
+        },
+        {
+          "item_index": 2,
+          "item_title": "National competitive recruitment versus general vacancy announcements on Inspira"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Secondment and loan arrangements: national Foreign Service and government experts inside UN bodies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Specialized agency hiring tracks: separate rosters and recruitment cycles from the Secretariat"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Geographic distribution targets and unrepresented and underrepresented member state hiring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Career progression: fixed-term versus continuing appointments and the path to senior appointments at the D and Under-Secretary-General levels"
+        }
+      ]
+    }
+  ]
+}

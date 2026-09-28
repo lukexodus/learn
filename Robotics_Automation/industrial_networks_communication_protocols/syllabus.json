@@ -1,0 +1,1023 @@
+{
+  "topic": "Industrial Networks & Communication Protocols",
+  "topic_slug": "industrial_networks_communication_protocols",
+  "generated_at": "2026-09-27T05:34:48.911934",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Industrial Communication Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose and Requirements of Industrial Communication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Evolution from Point-to-Point Wiring to Networked Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Determinism, Latency, and Jitter in Control Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial versus Commercial Networking Requirements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The Automation Pyramid and Purdue Enterprise Reference Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real-Time Communication Classes and Performance Categories"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industry 4.0 and IT/OT Convergence Drivers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Networking Fundamentals for Industrial Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The OSI Reference Model in Industrial Contexts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The TCP/IP Protocol Suite Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network Topologies: Bus, Star, Ring, Tree, and Mesh"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Master-Slave, Client-Server, and Producer-Consumer Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Switching, Bridging, and Routing Concepts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Addressing Schemes and Network Identification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bandwidth, Throughput, and Capacity Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Physical Layer Technologies and Signaling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Electrical Signaling Fundamentals and Differential Signaling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Copper Cabling Types and Standards for Industrial Use"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fiber Optic Communication in Industrial Environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial Connectors and Cabling Standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electromagnetic Interference and Noise Immunity"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Intrinsic Safety and Hazardous Area Considerations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Power over Ethernet and Power over Data Line"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Serial Communication Standards",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "RS-232 Point-to-Point Communication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RS-422 Differential Signaling Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "RS-485 Multidrop Network Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "4-20 mA Current Loop Communication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "UART Fundamentals and Frame Structure"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Serial Protocol Error Checking and Flow Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Modbus Protocol Family",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modbus Protocol History and Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Modbus RTU Frame Structure and Timing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modbus ASCII Mode"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modbus Function Codes and Data Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modbus TCP/IP Encapsulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Modbus Addressing and Register Mapping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Modbus Security Extensions and Limitations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modbus Gateways and Protocol Conversion"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "PROFIBUS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PROFIBUS Architecture and Protocol Stack"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PROFIBUS DP for Decentralized Periphery"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PROFIBUS PA and Intrinsic Safety for Process Automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Token Passing and Hybrid Access Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "GSD Files and Device Configuration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "PROFIBUS Diagnostics and Network Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Migration Strategies from PROFIBUS to PROFINET"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "CAN Bus and CANopen",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Controller Area Network Physical and Data Link Layers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CAN Frame Formats and Bitwise Arbitration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Error Handling and Fault Confinement in CAN"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CANopen Application Layer and Object Dictionary"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CANopen Communication Objects: PDO, SDO, and NMT"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CAN FD Flexible Data Rate Extensions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "CAN in Industrial versus Automotive Applications"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "DeviceNet, ControlNet, and the ODVA Protocol Family",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DeviceNet Architecture and CAN-Based Foundation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DeviceNet Connection Types and I/O Messaging"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ControlNet Architecture and Deterministic Scheduling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Common Industrial Protocol (CIP) as the ODVA Foundation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Producer-Consumer Model in CIP Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Electronic Data Sheets and Network Configuration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "HART and WirelessHART",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "HART Protocol Architecture and Frequency Shift Keying"
+        },
+        {
+          "item_index": 2,
+          "item_title": "HART Command Structure and Device Types"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multidrop and Burst Mode HART Communication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Device Description Language and Device Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "WirelessHART Network Architecture and Mesh Topology"
+        },
+        {
+          "item_index": 6,
+          "item_title": "WirelessHART Security and TDMA Scheduling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "HART-IP and Ethernet Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Foundation Fieldbus",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Foundation Fieldbus H1 Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Function Blocks and Distributed Control Concepts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Link Active Scheduler and Deterministic Communication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Device Description and Capability Files"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Foundation Fieldbus High Speed Ethernet"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fieldbus Segment Design and Power Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "AS-Interface and Other Legacy Fieldbus Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AS-Interface Architecture and Cable Topology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "AS-Interface Addressing and Master-Slave Cycle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Interbus Ring Architecture and Summation Frame"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Seriplex and Other Sensor-Actuator Bus Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "LonWorks and LonTalk Protocol Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Comparative Selection Criteria for Legacy Fieldbus Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Industrial Ethernet Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ethernet Frame Structure and Switching Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Full-Duplex Switched Ethernet in Industrial Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real-Time Ethernet Classification Schemes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial Ethernet Hardware Ruggedization Requirements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "VLAN Segmentation in Industrial Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Quality of Service and Traffic Prioritization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industrial Ethernet Cabling and Connector Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "PROFINET",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PROFINET Architecture and Conformance Classes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PROFINET RT Real-Time Communication"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PROFINET IRT Isochronous Real-Time Communication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PROFINET Device Model and GSDML Files"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PROFINET Topology and Media Redundancy Protocol"
+        },
+        {
+          "item_index": 6,
+          "item_title": "PROFINET Diagnostics and Alarm Handling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "PROFIsafe and PROFINET Security Features"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "EtherNet/IP",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "EtherNet/IP Architecture and CIP over Ethernet"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Implicit and Explicit Messaging"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Device Level Ring Topology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CIP Sync and Quality of Service"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CIP Safety over EtherNet/IP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "EtherNet/IP Device Configuration and Add-On Instructions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "EtherCAT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "EtherCAT Working Principle and Processing on the Fly"
+        },
+        {
+          "item_index": 2,
+          "item_title": "EtherCAT Frame Structure and Datagram Addressing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EtherCAT Slave Controller Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Distributed Clocks and Synchronization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "EtherCAT Network Topology and Redundancy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety over EtherCAT (FSoE)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "EtherCAT Automation Protocol"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Other Real-Time Industrial Ethernet Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "POWERLINK Architecture and Slot Communication Network Management"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SERCOS III Architecture for Motion Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CC-Link and CC-Link IE Field Network"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modbus TCP Real-Time Extensions and Limitations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Comparative Performance of Real-Time Ethernet Protocols"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Protocol Selection Criteria for Motion and Process Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Time-Sensitive Networking (TSN)",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "TSN Standards Landscape within IEEE 802.1"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Time Synchronization with IEEE 802.1AS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scheduled Traffic with IEEE 802.1Qbv"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Frame Preemption with IEEE 802.1Qbu"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Frame Replication and Elimination for Reliability (802.1CB)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stream Reservation and Credit-Based Shaping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The IEC/IEEE 60802 TSN Profile for Industrial Automation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Converging OT and IT Traffic on Shared Infrastructure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Advanced Physical Layer and Single-Pair Ethernet",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Single Pair Ethernet and IEEE 802.3cg (10BASE-T1L)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ethernet-APL Architecture and Power Classes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Intrinsic Safety in Ethernet-APL (2-WISE)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ethernet-APL Field Switches and Segment Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Migrating from 4-20 mA and Fieldbus to Ethernet-APL"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Protocol Independence and Higher-Layer Support over APL"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "OPC, OPC Unified Architecture, and OPC UA FX",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "OPC Classic: DA, HDA, and A&E Foundations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OPC Unified Architecture Information Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OPC UA Client-Server and Publish-Subscribe Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "OPC UA Security Model and Certificate Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Companion Specifications and Semantic Interoperability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "OPC UA FX Architecture and Scope"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Controller-to-Controller Communication with OPC UA FX"
+        },
+        {
+          "item_index": 8,
+          "item_title": "OPC UA over TSN for Deterministic Field Communication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "MQTT, Sparkplug B, and IIoT Messaging Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MQTT Publish-Subscribe Architecture and Broker Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "MQTT Quality of Service Levels and Topic Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sparkplug B Payload Specification and State Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Unified Namespace Concepts in IIoT Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "AMQP and Other Lightweight Messaging Protocols"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CoAP for Constrained Device Communication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Comparing MQTT, OPC UA, and REST for IIoT Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Industrial Wireless Communication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Wireless Fundamentals: Multipath, Fading, and Interference"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISA100.11a Architecture and Coexistence"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial Wi-Fi Design and Roaming Considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bluetooth and Bluetooth Low Energy in Industrial Applications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Zigbee and Other Low-Power Mesh Protocols"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Wireless Coexistence Management in the Industrial Spectrum"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Site Surveys and RF Planning for Industrial Wireless"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Cellular and Private Wireless Networks for Industry",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "4G LTE for Industrial Connectivity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "5G Architecture and Network Slicing for Industrial Use Cases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Private 5G and Non-Public Network Deployment Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ultra-Reliable Low-Latency Communication for Automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "LPWAN Technologies: LoRaWAN, NB-IoT, and Sigfox"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cellular Network Security and SIM-Based Authentication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hybrid Wired-Wireless Industrial Network Architectures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Automotive and Mobile Machinery Networks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CAN Bus in Automotive and Off-Highway Applications"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SAE J1939 Protocol Stack for Commercial Vehicles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Local Interconnect Network (LIN) for Low-Cost Subsystems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "FlexRay for High-Speed Deterministic Vehicle Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Automotive Ethernet and Backbone Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vehicle Diagnostic Protocols: OBD-II and UDS"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ISOBUS for Agricultural Equipment Interoperability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Building Automation and Facility Networks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "BACnet Architecture and Object-Oriented Data Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "BACnet/IP and BACnet MS/TP Physical Options"
+        },
+        {
+          "item_index": 3,
+          "item_title": "LonWorks and the Neuron Chip Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "KNX Protocol for Building Control and Home Automation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "DALI for Digital Lighting Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Modbus in Building Management System Applications"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integrating Building Automation with IT Networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Power Systems and Utility Communication Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 61850 Architecture for Substation Automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 61850 GOOSE and Sampled Values Messaging"
+        },
+        {
+          "item_index": 3,
+          "item_title": "DNP3 Protocol Architecture and Data Objects"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IEC 60870-5-101 and 104 Telecontrol Protocols"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modbus in SCADA and Utility Metering Applications"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Smart Grid Communication and Advanced Metering Infrastructure"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Synchrophasor Communication with IEEE C37.118"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Network Architecture, Topology, and Infrastructure Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purdue Model Levels and Zone-Based Network Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Network Segmentation Strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Managed versus Unmanaged Industrial Switches"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial Routers, Gateways, and Protocol Converters"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Media Converters and Mixed-Media Network Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Structured Cabling Standards for Industrial Facilities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Network Documentation and As-Built Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Redundancy, High Availability, and Time Synchronization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Spanning Tree Protocol and Rapid Spanning Tree in Industrial Networks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Media Redundancy Protocol for Ring Topologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Device Level Ring and Parallel Redundancy Protocol"
+        },
+        {
+          "item_index": 4,
+          "item_title": "High-Availability Seamless Redundancy (HSR)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Redundant Controller and Network Interface Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Time Protocol Fundamentals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IEEE 1588 Precision Time Protocol Architecture"
+        },
+        {
+          "item_index": 8,
+          "item_title": "IRIG-B and GPS-Based Time Distribution"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Industrial Network Security and IEC 62443",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Threat Landscape for Operational Technology Networks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IT and OT Security Differences and Convergence Challenges"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEC 62443 Series Structure and Scope"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Zones, Conduits, and Security Level Vectors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Foundational Requirements and Component-Level Security"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Segmentation and Demilitarized Zone Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industrial Firewalls, VPNs, and Unidirectional Gateways"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Intrusion Detection and Anomaly Detection for OT Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Secure Remote Access to Industrial Control Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Diagnostics, Commissioning, Troubleshooting, and System Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Network Commissioning and Acceptance Testing Procedures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Protocol Analyzers and Industrial Network Sniffing Tools"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cable Testing and Physical Layer Diagnostics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Common Fault Patterns and Root Cause Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Firmware and Configuration Management Across Devices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integration with SCADA, DCS, and Historian Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integration with Manufacturing Execution Systems and ERP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Emerging Trends, Standards Bodies, and Professional Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standards Development Organizations and Industry Consortia"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Networking Certifications and Career Pathways"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Twins and Network Simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Edge Computing and Fog Architectures in Industrial Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "AI-Driven Network Management and Predictive Maintenance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Convergence Trends: IT/OT, 5G, and Cloud-Native Automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Case Studies and Capstone Network Design Projects"
+        }
+      ]
+    }
+  ]
+}

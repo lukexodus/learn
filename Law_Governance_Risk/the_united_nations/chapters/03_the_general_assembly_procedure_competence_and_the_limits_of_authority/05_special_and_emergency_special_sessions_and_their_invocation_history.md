@@ -1,0 +1,63 @@
+## Special and Emergency Special Sessions and Their Invocation History
+
+
+### Legal Basis: Regular, Special, and Emergency Special Sessions Distinguished
+
+The General Assembly's default operational mode is the regular session, convened annually per Article 20 of the Charter, which provides that the Assembly "shall meet in regular annual sessions and in such special sessions as occasion may require." Article 20's second clause is the textual root of both special and emergency special sessions: special sessions are convened "at the request of the Security Council or of a majority of the Members of the United Nations." This is a low-threshold, majority-based convening mechanism deliberately distinct from the supermajority and procedural hurdles attached to substantive Assembly action under Article 18.
+
+Rule 8 of the Assembly's Rules of Procedure operationalizes Article 20 by distinguishing three session types: regular sessions, special sessions, and emergency special sessions. Special sessions are convened at the request of the Security Council, a majority of member states, or (per Rule 9) a single member state with the concurrence of a majority of members, on any matter within the Assembly's competence. Emergency special sessions are a further subcategory, convened within twenty-four hours specifically under the Uniting for Peace framework.
+
+**Uniting for Peace**, established by General Assembly Resolution 377(V) of 3 November 1950, is the procedural mechanism authorizing an emergency special session where the Security Council fails to exercise its Article 24 "primary responsibility" for maintaining international peace and security because of a lack of unanimity among the permanent members, in a case disclosing a threat to the peace, breach of the peace, or act of aggression. The resolution empowers the Assembly, in such circumstances, to consider the matter immediately with a view to making appropriate recommendations to members for collective measures, including, in the case of a breach of the peace or act of aggression, the use of armed force when necessary. Recall that under Article 12(1), the Assembly is ordinarily barred from recommending on a dispute while the Council is actively exercising its functions on it; Uniting for Peace was designed precisely to activate Assembly recommendatory power in the scenario where the Council is formally seized but functionally paralyzed by a veto, and its persistence in practice is one of the primary sources of the narrowing of Article 12's bar.
+
+**Convening mechanics for emergency special sessions** operate through two channels specified in Resolution 377(V): (1) the Security Council may call for an emergency special session on the vote of any nine members (a procedural vote, meaning it is not subject to the veto under Article 27(2)), or (2) a majority of UN member states may request one directly, historically operationalized through the Assembly's standing procedure of polling members or through the mechanism affirmed in Assembly Resolution 2963 (XXVII) allowing the Secretary-General to canvass member states. The twenty-four-hour convening window is a procedural target under Rule 9(b), not always achieved precisely in practice, but it reflects the mechanism's design purpose as a rapid-response valve distinct from the weeks-long lead time typical of regular session agenda-setting.
+
+### Mechanism: Why the Veto-Bypass Works Procedurally
+
+The legal architecture exploits a specific asymmetry in Charter voting rules. Article 27(2) subjects only Security Council decisions "on all other matters" (substantive matters) to the veto via Article 27(3); procedural votes require only nine affirmative votes of the fifteen members with no veto applicable. The decision to convene an emergency special session under Uniting for Peace is treated as procedural, meaning a permanent member cannot block the *convening* of the session even if it could and did block substantive Council action on the underlying dispute. This is the load-bearing legal fiction that makes Uniting for Peace function: the veto stops the Council from *deciding*, but it cannot stop the Council from *voting on whether to hand the matter to the Assembly*.
+
+Once convened, the emergency special session produces only recommendations, not binding decisions — General Assembly resolutions lack the binding force that Article 25 confers on Security Council decisions. The mechanism therefore does not create an alternative binding authority; it creates an alternative forum for non-binding collective political pressure and recommendation when the binding forum is deadlocked. This distinction is central to evaluating the mechanism's actual power: an emergency special session can authorize member states to take collective measures in a recommendatory sense (as with the original Korea-era conception), but it cannot compel compliance the way a Chapter VII Council resolution can.
+
+```mermaid
+flowchart TD
+    A[Security Council vote on substantive resolution] -->|Permanent member casts veto| B[Council action blocked - Art. 27-3]
+    B --> C{Route to Uniting for Peace}
+    C -->|Security Council procedural vote, 9 of 15, no veto applies| D[Council calls Emergency Special Session]
+    C -->|Majority of UN member states request directly| D
+    D --> E[Assembly convenes within 24 hours - Rule 9b]
+    E --> F[Assembly debates and adopts recommendation by two-thirds - Art. 18-2]
+    F --> G[Non-binding recommendation to member states]
+    G -.->|No Art. 25 binding force| H[Political and normative pressure only]
+```
+
+### Case Illustration I: The Korean War (First Emergency Special Session, 1950)
+
+The Korean War is the originating case that produced Uniting for Peace itself. The Security Council initially acted against North Korea's invasion of South Korea in June 1950 via Resolutions 82 and 83, made possible only because the Soviet Union was at that moment boycotting Council sessions over the Council's refusal to seat the People's Republic of China. When the Soviet delegate returned and resumed use of the veto, the Council became unable to continue directing the collective response, prompting the United States to sponsor Resolution 377(V) in the Assembly in November 1950 precisely to create a standing mechanism for this recurring paralysis scenario, rather than relying on the accident of a boycotted veto seat. The Korean case thus illustrates the mechanism's origin logic rather than its first invocation in the strict procedural sense — the first formally convened emergency special session under the resolution's own terms came shortly after, in the Suez Crisis.
+
+### Case Illustration II: Suez Crisis (First Emergency Special Session, 1956)
+
+The first emergency special session convened under Uniting for Peace's own machinery addressed the Suez Crisis in November 1956, following the United Kingdom and France's veto of Security Council resolutions calling for a ceasefire after their joint military intervention with Israel against Egypt. Because two permanent members were themselves parties to the dispute and vetoed Council action, the Council adopted a procedural resolution referring the matter to the Assembly, which convened its first emergency special session and adopted recommendations calling for a ceasefire and establishing the UN Emergency Force (UNEF I) — a documented case of the Assembly using its recommendatory power to authorize creation of a peacekeeping operation, a function not textually enumerated in the Charter and instead derived from an expansive reading of Articles 11, 14, and 22 (subsidiary organs).
+
+### Case Illustration III: Israeli-Occupied Territories, Tenth Emergency Special Session
+
+The Tenth Emergency Special Session, opened in 1997 concerning "Illegal Israeli actions in Occupied East Jerusalem and the rest of the Occupied Palestinian Territory," is the most-recessed-and-resumed emergency special session in UN practice, reconvening intermittently over more than two decades rather than closing after a single episode. Its longevity illustrates an operational feature not evident from the Charter text or Resolution 377(V) itself: an emergency special session can be adjourned rather than closed, remaining available for resumption without a fresh convening request, which functions as a standing parallel channel for Assembly engagement on a matter also intermittently before the Security Council. It was under this session that the Assembly requested the ICJ's 2004 advisory opinion in the *Wall* case, which in turn produced the Court's authoritative reading of Article 12's scope.
+
+### Case Illustration IV: Uniting for Peace and the 2022 Ukraine Invasion
+
+The Eleventh Emergency Special Session, convened in 2022 following Russia's invasion of Ukraine, is the most consequential recent invocation and demonstrates the mechanism functioning exactly as designed against a permanent member's own veto. Russia vetoed a Security Council draft resolution condemning its invasion; the Council then adopted Resolution 2623 (2022) — a procedural vote, immune to Russia's veto — referring the matter to an emergency special session under Uniting for Peace. The resulting Assembly session adopted resolutions condemning the invasion (ES-11/1) by overwhelming majority, later resolutions on humanitarian consequences and reparations, and, notably, invoked the same Eleventh Emergency Special Session machinery to adopt Resolution ES-11/3 in April 2022 suspending Russia from the Human Rights Council — illustrating how an emergency special session, once opened, can be used as a recurring procedural vehicle for a sequence of related actions rather than a single up-or-down vote.
+
+### Invocation History: Aggregate Pattern
+
+Ten emergency special sessions have been convened since 1956 (numbered First through Eleventh, with some renumbering conventions), addressing Suez (1956), Hungary (1956), the Congo (1960), the Middle East (1967, 1980, 1982), Afghanistan (1980), Namibia (1981), and the Occupied Palestinian Territory (1997, recurrently resumed), and Ukraine (2022). The pattern shows markedly uneven invocation across the Cold War and post–Cold War periods: heavy early use during the period of frequent superpower vetoes on decolonization and Middle East questions, a long gap centered on the immediate post–Cold War unipolar period when Council paralysis was less frequent, and renewed use in the twenty-first century coinciding with renewed great-power vetoes (Russia on Syria and Ukraine, in particular). This pattern supports the liberal-institutionalist reading that the mechanism functions as a counter-cyclical safety valve activated specifically when Council paralysis recurs, though the realist reading notes with equal force that in every documented case the resulting Assembly recommendation lacked binding force and did not, by itself, compel the vetoing power's compliance.
+
+### Practitioner Lens
+
+For a diplomat, the procedural threshold for triggering an emergency special session — nine Council votes or a member-state majority — makes it a viable escalation tool even for a delegation whose state lacks Council membership, provided it can build a majority coalition; the political cost of the maneuver is that it visibly documents Council paralysis, which can carry reputational and negotiating consequences for the vetoing permanent member independent of the resolution's legal effect. For a Secretariat officer supporting session logistics, the twenty-four-hour convening rule under Rule 9(b) creates a genuine operational compression not present in preparing a regular session, requiring pre-cleared draft resolution texts and expedited translation and documentation workflows; the practice of adjourning rather than closing a session (as with the Tenth Emergency Special Session) also means the Secretariat must maintain institutional continuity and documentation across resumptions that can span decades.
+
+**Related Topics**
+
+- Article 12 and the boundary between General Assembly and Security Council competence
+- Article 27 and the distinction between procedural and substantive Security Council votes
+- Article 24 and the "primary responsibility" allocation to the Security Council
+- The *Certain Expenses* advisory opinion (ICJ, 1962) and the legality of Assembly-authorized peacekeeping expenditure
+- UNEF I as a case study in Assembly-derived peacekeeping authority
+- Human Rights Council suspension procedure under General Assembly Resolution 60/251

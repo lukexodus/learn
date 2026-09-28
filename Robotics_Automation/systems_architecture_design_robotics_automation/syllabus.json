@@ -1,0 +1,625 @@
+{
+  "topic": "Systems Architecture & Design (Robotics & Automation)",
+  "topic_slug": "systems_architecture_design_robotics_automation",
+  "generated_at": "2026-09-27T21:58:05.150376",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Systems Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Systems thinking and hierarchy of systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Systems Engineering V-model and lifecycle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Requirements engineering and traceability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Functional vs physical architecture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Architecture frameworks (SysML, INCOSE handbook)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model-Based Systems Engineering (MBSE)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stakeholder needs analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "System boundaries and interfaces"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mechanical Design Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kinematics and mechanism design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dynamics and rigid body motion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Material selection for robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Structural analysis and FEA basics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gearboxes, transmissions, and drivetrains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tolerancing and GD&T"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Manufacturing processes for robotic components"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Actuation Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Electric motors: DC, brushless, stepper"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Servo systems and motor drivers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hydraulic actuation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pneumatic actuation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Actuator sizing and selection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Direct drive vs geared actuation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Soft actuators and compliant mechanisms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Sensing and Perception",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Proprioceptive sensors (encoders, IMUs, force/torque)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Exteroceptive sensors (LIDAR, radar, sonar)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Camera systems and machine vision"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensor fusion techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Calibration methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Noise modeling and filtering (Kalman, particle filters)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Depth sensing and 3D reconstruction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Control Systems Theory",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classical control (PID, frequency response)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "State-space representation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modern control (LQR, MPC)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nonlinear control methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Adaptive and robust control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital control and discretization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stability analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "System identification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Robot Kinematics and Dynamics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Forward and inverse kinematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Denavit-Hartenberg parameters"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Jacobians and singularities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lagrangian and Newton-Euler dynamics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trajectory generation and planning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workspace analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Redundancy resolution"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Motion Planning and Navigation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Path planning algorithms (RRT, A*, PRM)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Obstacle avoidance strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Localization techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "SLAM (Simultaneous Localization and Mapping)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Motion primitives and trajectory optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi-robot coordination"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dynamic replanning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Embedded Systems and Hardware Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microcontroller and SoC selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Real-time operating systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Field-programmable gate arrays (FPGAs) in robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Power electronics and power distribution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PCB design considerations for robotics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Communication buses (CAN, EtherCAT, I2C, SPI)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hardware-in-the-loop testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Software Architecture for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robot Operating System (ROS/ROS2) architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Middleware and distributed computing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real-time software design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "State machines and behavior trees"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software design patterns for robotics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation environments (Gazebo, Isaac Sim)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital twin development"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Electrical and Power Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Power budgeting and energy storage"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Battery technologies and management systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Motor drive electronics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wiring harness design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electromagnetic compatibility (EMC)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Grounding and noise mitigation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Human-Robot Interaction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Teleoperation interfaces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Collaborative robotics (cobots)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety-rated monitored stop and speed limiting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Haptic feedback systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "User interface and HMI design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ergonomics and usability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Industrial Automation Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLC programming and ladder logic"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SCADA systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial network protocols (Profinet, Modbus, EtherNet/IP)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Conveyor and material handling systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Robotic work cell design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "End-of-arm tooling and grippers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fixed automation vs flexible automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Manufacturing Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing Execution Systems (MES) integration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital manufacturing and Industry 4.0"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vision-guided robotics for assembly"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Process control and statistical process control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quality assurance automation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Line balancing and throughput optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Artificial Intelligence and Machine Learning in Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reinforcement learning for control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Imitation learning and learning from demonstration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Computer vision for object detection and pose estimation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Neural network deployment on embedded hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sim-to-real transfer"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Anomaly detection for predictive maintenance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "System Integration and Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Integration test planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Verification and validation methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Environmental and stress testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reliability engineering and FMEA"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Regression testing for robotic systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Commissioning procedures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Functional Safety and Risk Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO 10218 and ISO/TS 15066 standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk assessment methodologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety instrumented systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Redundancy and fault tolerance design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Emergency stop systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Certification processes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Systems Architecture Documentation and Governance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Architecture description documents"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Configuration management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Interface control documents"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Design review processes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Version control for hardware and software"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Technical debt management in long-lived systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Deployment, Operations, and Lifecycle Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fleet management systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Remote monitoring and diagnostics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive maintenance strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Firmware and software update mechanisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "End-of-life planning and decommissioning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Total cost of ownership analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Emerging Trends and Advanced Topics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Swarm robotics architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Soft robotics and bio-inspired design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Edge AI and neuromorphic computing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud robotics architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cybersecurity for robotic systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Autonomous systems certification pathways"
+        }
+      ]
+    }
+  ]
+}

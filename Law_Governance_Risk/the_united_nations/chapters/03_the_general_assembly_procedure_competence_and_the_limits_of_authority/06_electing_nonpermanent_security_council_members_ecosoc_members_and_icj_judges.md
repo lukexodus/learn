@@ -1,0 +1,67 @@
+## Electing Non-Permanent Security Council Members, ECOSOC Members, and ICJ Judges
+
+
+### Legal Basis: Three Distinct Constitutional Mandates
+
+The General Assembly's electoral function across these three bodies rests on three separate Charter and Statute provisions, each with a different voting threshold, term structure, and institutional logic. Treating them as a single generic "UN election" obscures meaningful procedural differences that matter in practice.
+
+**Security Council non-permanent members** are elected under Article 23(1), which provides for ten non-permanent members elected by the General Assembly, with Article 23(2) fixing a two-year term and Article 18(2) classifying Security Council elections as an "important question" requiring a two-thirds majority of members present and voting. Article 23(1) also directs that due regard be specially paid, in the first instance, to the contribution of members to the maintenance of international peace and security and to the other purposes of the Organization, and secondly to equitable geographical distribution — a criterion operationalized not by the Charter text itself but by a subsequent Assembly decision (the 1963 "gentlemen's agreement," later formalized) allocating the ten seats across five informal regional groups: African States, Asia-Pacific States, Eastern European States, Latin American and Caribbean States, and Western European and Other States.
+
+**ECOSOC members** are elected under Article 61(1), which provides for the Economic and Social Council to consist of fifty-four members elected by the General Assembly, with terms of three years per Article 61(2) and one-third of the membership elected each year (eighteen seats annually). ECOSOC elections are not classified as "important questions" under Article 18(2)'s enumerated list, but Assembly practice nonetheless applies a two-thirds majority requirement by extension of established electoral custom for filling organs of the Organization, reinforced by Rule 83 and Rule 92 of the Assembly's Rules of Procedure governing elections by secret ballot. Seats are distributed by a regional allocation formula set out in Assembly Resolution 2847 (XXVI): fourteen for African states, eleven for Asian states, six for Eastern European states, ten for Latin American and Caribbean states, and thirteen for Western European and Other states.
+
+**ICJ judges** are elected under Articles 4 through 12 of the Statute of the International Court of Justice, which is annexed to and forms an integral part of the Charter per Article 92. This is structurally the most distinct of the three mechanisms because it is not an Assembly-only election: Article 8 of the Statute requires that the General Assembly and the Security Council vote independently and simultaneously, and Article 10(2) requires that a candidate obtain an absolute majority of votes in *both* organs to be elected — a genuine bicameral-style concurrence requirement with no analogue in the ECOSOC or non-permanent Council seat process. Critically, per Article 10(2) and confirmed in practice, the Security Council vote for ICJ judges is not subject to a permanent member veto, since it is treated as distinct from the Council's ordinary decision-making function under Article 27 and instead governed by the Statute's own voting rule. Judicial terms run nine years under Article 13(1), with one-third of the fifteen-seat bench (five judges) elected every three years, and candidates are nominated not by governments directly but by national groups of the Permanent Court of Arbitration per Article 4 of the Statute, a nomination architecture designed to insulate the process partially from direct governmental control.
+
+### Mechanism: Regional Slating and the Politics of "Clean Slates"
+
+Across all three elections, the formal Charter/Statute voting rule (secret ballot, two-thirds or absolute majority) operates alongside an informal but highly consequential practice: regional groups typically negotiate a "clean slate," agreeing internally on a single candidate (or exactly as many candidates as available seats) before the seat comes to an Assembly vote, converting what is formally a contested election into a ratification exercise. Where a regional group fails to agree on a clean slate — producing more candidates than available seats — the election becomes genuinely contested and can require multiple rounds of balloting, since Rule 94 of the Rules of Procedure specifies that if no candidate secures the required majority on the first ballot, successive ballots are held, with the lowest-polling candidate typically dropped in restricted ballots after the initial rounds, until the required majority is reached.
+
+For the Security Council's ten non-permanent seats, the regional distribution is: three for Africa, two for Asia-Pacific, two for Latin America and the Caribbean, one for Eastern Europe, and two for Western European and Other States (one of which by long-standing but non-codified practice has often rotated to include an Arab state from either the Asian or African group under a separate understanding). Five seats are renewed each year in a staggered two-year cycle.
+
+For ECOSOC, the eighteen seats renewed annually are similarly regionally pre-allocated, and because ECOSOC's fifty-four total seats are large relative to most regional groups' membership, contested elections are comparatively rarer than for the ten scarce Security Council seats, though not absent — competition is most common within the Western European and Other States group and among Asia-Pacific states with overlapping foreign-policy rivalries.
+
+For ICJ judges, the bicameral concurrence requirement structurally limits the effectiveness of a pure regional clean slate, because a candidate favored by their regional group in the Assembly still must separately clear an absolute majority in the fifteen-member Security Council, where the five permanent members' preferences carry disproportionate practical (though not vote-weighted) influence through informal lobbying, even absent a formal veto on this specific vote.
+
+```mermaid
+flowchart TD
+    A[Vacancy arises: SC non-permanent seat, ECOSOC seat, or ICJ judgeship] --> B{Which body}
+    B -->|Security Council seat| C[Regional group nominates - Art. 23-1 due regard to geographic distribution]
+    B -->|ECOSOC seat| D[Regional group nominates per Resolution 2847-XXVI allocation]
+    B -->|ICJ judgeship| E[National groups of Permanent Court of Arbitration nominate - Statute Art. 4]
+    C --> F[General Assembly secret ballot, two-thirds majority - Art. 18-2]
+    D --> F
+    E --> G[General Assembly ballot AND Security Council ballot held independently and simultaneously - Statute Art. 8]
+    G --> H[Candidate must win absolute majority in BOTH organs - Statute Art. 10-2]
+    F --> I[Seat filled; no successive-ballot majority forces repeat balloting under Rule 94]
+    H --> I
+```
+
+### Case Illustration I: The 2016 Security Council Election Deadlock (Italy–Netherlands)
+
+A documented case of contested Security Council election dynamics occurred in 2016 when Italy and the Netherlands, both from the Western European and Other States group, contested a single seat without agreeing on a clean slate, producing a prolonged multi-round balloting process. Rather than exhausting successive ballots to a decisive winner, the two states negotiated an unprecedented seat-sharing arrangement, splitting the two-year term into two one-year terms — a solution with no explicit Charter basis but implemented through mutual withdrawal and re-nomination consistent with Assembly electoral practice, illustrating how genuinely contested elections can produce ad hoc procedural innovations when the formal balloting mechanism fails to resolve a deadlock efficiently.
+
+### Case Illustration II: The 2017 ICJ Judicial Election (United Kingdom Seat Loss)
+
+The clearest illustration of the ICJ election mechanism's genuine bite is the 2017 election in which the United Kingdom's incumbent judge, Sir Christopher Greenwood, failed to secure re-election against India's candidate, Dalveer Bhandari. The UK candidate held a majority in the Security Council across multiple rounds but could not secure the required absolute majority in the General Assembly, where India's candidate held a persistent lead; because Article 10(2) requires an absolute majority in *both* organs independently, the deadlock triggered the Statute's Article 12 joint conference mechanism (a six-member panel, three from each organ, empowered to propose a single candidate by absolute majority) that the parties did not activate, and the UK ultimately withdrew its candidate rather than force a resolution through the joint conference, resulting in India's candidate being elected. This is a documented, named case demonstrating that the bicameral concurrence rule is not a formality: it deprived a permanent Security Council member of a judicial seat it had held continuously for over seven decades, evidencing genuine electoral competition even in an organ whose composition might be assumed to track raw geopolitical power.
+
+### Case Illustration III: ECOSOC's Comparative Non-Contentiousness
+
+By contrast, ECOSOC elections rarely produce comparably dramatic outcomes, a pattern attributable to the seat-to-membership ratio within most regional groups (fifty-four total seats spread across five groups, versus the acute scarcity of the Security Council's ten seats) and to ECOSOC's lower perceived stakes relative to the Security Council's binding Chapter VII authority. This asymmetry is itself instructive for understanding UN electoral politics: the intensity of regional-group contestation for a seat correlates closely with the organ's practical power, not merely its formal Charter status, since ECOSOC recommendations under Article 62 are non-binding in a manner analogous to General Assembly resolutions, whereas Security Council decisions carry Article 25 binding force.
+
+### Theoretical Debate: Do These Elections Reflect Genuine Accountability or Ritualized Allocation?
+
+**The critical/realist view** holds that the pervasive clean-slate practice converts what the Charter designed as a competitive, merit-assessing election (Article 23(1)'s "due regard" to contribution to peace and security) into a largely ritualized regional allocation exercise, in which the two-thirds majority requirement functions as a rubber stamp rather than a genuine check, because the real bargaining occurs within closed regional caucuses invisible to the wider Assembly floor vote. On this view, the rarity of contested elections (Italy–Netherlands and the UK–India cases being notable precisely because they are exceptions) is evidence that the electoral mechanism's formal openness masks an underlying politics of pre-negotiated entitlement.
+
+**The institutionalist view** responds that the clean-slate practice is not a corruption of the electoral design but a rational adaptation that channels inevitable political competition into a manageable regional forum before it reaches the floor, preventing every seat from becoming a full-scale diplomatic battle, and that the mechanism remains meaningfully accountable precisely because it retains the capacity for genuine contestation when regional consensus fails — as the two documented cases above demonstrate. On this reading, the two-thirds and absolute-majority thresholds are not decorative; they are the reason a clean slate can still fail (as it nearly did for the UK in 2017), which disciplines regional groups toward selecting broadly acceptable candidates even in the shadow of informal allocation.
+
+### Practitioner Lens
+
+For a diplomat from a state seeking a Security Council or ECOSOC seat, the operative campaign begins years in advance within the regional group itself, since securing the group's clean-slate endorsement is a near-necessary condition for election; a state that reaches the Assembly floor without regional consensus faces a materially higher risk of the kind of extended, uncertain balloting seen in the Italy–Netherlands case. For a state nominating an ICJ candidate, the bicameral concurrence requirement means campaign strategy must run on two simultaneous tracks — traditional Assembly vote-gathering and separate lobbying of the five permanent and ten non-permanent Security Council members — since strength in one chamber provides no guarantee of success in the other, as the UK's 2017 defeat demonstrates concretely. For a Secretariat electoral-affairs officer, administering these elections requires maintaining distinct procedural files for each: differing majority thresholds, differing ballot-secrecy and successive-ballot rules under Rule 94, and, uniquely for ICJ elections, coordinating the literally simultaneous but procedurally separate balloting sessions in the Assembly and Council required by Statute Article 8.
+
+**Related Topics**
+
+- Article 18 and the classification of "important questions" requiring a two-thirds majority
+- The 1963 regional group system and its non-Charter-textual origin
+- Statute of the International Court of Justice, Articles 4–15, judicial nomination and tenure
+- Article 27 and the non-applicability of the veto to ICJ judicial elections
+- Equitable geographical distribution as a recurring Charter design principle across UN organs
+- ECOSOC's functional commissions and their relationship to the parent Council's composition

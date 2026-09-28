@@ -1,0 +1,62 @@
+## Sovereign Equality (Article 2(1)) and the Domestic Jurisdiction Clause (Article 2(7))
+
+### Article 2(1): Textual Basis and Legal Content
+
+**Article 2(1)** provides: "The Organization is based on the principle of the sovereign equality of all its Members." This is the Charter's foundational structural premise, placed first among the Article 2 principles binding both the Organization and its members. It is worth being precise about what "sovereign equality" denotes as a legal concept rather than a political aspiration: it does not mean factual equality of power, resources, or influence — a proposition the Charter's own voting architecture immediately contradicts (Article 27(3)'s permanent-member veto being the clearest textual departure from equality-in-fact). Rather, sovereign equality denotes **formal-legal equality**: each member state possesses, as a matter of law, the same juridical status, the same entitlement to territorial integrity and political independence, and the same standing to invoke Charter rights, irrespective of size, wealth, or military capacity.
+
+The UN General Assembly's **1970 Declaration on Principles of International Law Friendly Relations Declaration (Resolution 2625 (XXV))** — widely regarded as an authoritative elaboration of Charter principles, though itself a non-binding resolution — unpacks sovereign equality into six specific elements: juridical equality; enjoyment of the rights inherent in full sovereignty; the duty to respect other states' personality; territorial integrity and political independence; the right to freely choose political, social, economic, and cultural systems; and the duty to fulfil international obligations in good faith. This elaboration is frequently cited in scholarship and diplomatic practice as the operative content of Article 2(1), since the Charter text itself states the principle without defining its components.
+
+**Practitioner note:** sovereign equality functions primarily as an *interpretive baseline* rather than an independently enforceable cause of action — a state does not sue another state "for violating Article 2(1)" in isolation; rather, the principle informs how other Charter provisions (voting rules, admission criteria, dispute-settlement procedures) are read and justified. Its practical bite is most visible in **General Assembly** proceedings, where the one-state-one-vote rule under **Article 18** operationalizes formal equality directly, in sharp contrast to the Security Council's weighted structure.
+
+### Article 2(7): Textual Basis and the Domestic Jurisdiction Reservation
+
+**Article 2(7)** provides: "Nothing contained in the present Charter shall authorize the United Nations to intervene in matters which are essentially within the domestic jurisdiction of any state or shall require the Members to submit such matters to settlement under the present Charter; but this principle shall not prejudice the application of enforcement measures under Chapter VII."
+
+This clause performs a structural function complementary to Article 2(1): if sovereign equality establishes that states possess equal legal standing, Article 2(7) protects the substantive core of that standing — a state's exclusive authority over matters properly internal to it — from UN interference, while carving out an explicit exception for binding Chapter VII enforcement action. Three interpretive components require precision.
+
+**"Essentially within domestic jurisdiction"** is not a fixed or self-defining category. The phrase (drawn from, but not identical to, the "solely within domestic jurisdiction" formula in League Covenant Article 15(8)) has been interpreted expansively over time by UN practice: matters once treated as clearly domestic — treatment of a state's own nationals, internal political structure, human rights conditions — have progressively been characterized as matters of legitimate international concern once they are shown to implicate international peace and security or fall within an international legal obligation the state has independently assumed (e.g., a human rights treaty). The boundary is therefore **not static** and shifts with the development of international law itself; a matter's domestic-jurisdiction status is assessed against the state's *current* international legal obligations, not an abstract or historically fixed sphere of sovereignty.
+
+**"Shall not prejudice the application of enforcement measures under Chapter VII"** is the clause's express carve-out, absent from the League Covenant's equivalent reservation (Covenant Article 15(8) had no comparable override). Once the Security Council makes a **determination under Article 39** that a situation constitutes a threat to the peace, breach of the peace, or act of aggression, Article 2(7)'s domestic-jurisdiction shield does not bar binding Chapter VII measures — even where the underlying situation would otherwise be characterized as internal to the state.
+
+**"Authorize... to intervene"** — the clause restrains the UN's *authority to compel*, not its capacity to discuss, investigate, or recommend. General Assembly discussion and non-binding recommendation on a matter (under **Article 10**) has been treated in practice as not constituting "intervention" within the meaning of Article 2(7), a distinction that has permitted extensive Assembly debate on politically sensitive internal situations (apartheid South Africa, Portuguese colonial administration, and numerous human-rights situations) without those debates themselves being treated as Charter violations.
+
+### The Central Interpretive Tension: A Shrinking Reserved Domain
+
+The practical history of Article 2(7) is a history of **contraction of the domestic-jurisdiction shield**, driven by two independent developments that together narrow what remains "essentially domestic" as international law has matured since 1945.
+
+**First**, the proliferation of human rights treaties (the two 1966 Covenants, the Genocide Convention, the Convention Against Torture, and regional instruments) means a state's treatment of its own population is, for treaty parties, no longer "essentially" domestic in the Article 2(7) sense — the state has itself internationalized the matter by assuming binding treaty obligations concerning it. A state cannot invoke Article 2(7) to shield conduct that independently breaches an international obligation it has voluntarily accepted.
+
+**Second**, and more consequentially for the Council specifically, the Security Council's own practice has progressively characterized situations with a strong internal or humanitarian character as threats to international peace under Article 39, thereby triggering the Chapter VII carve-out and displacing any Article 2(7) objection. Documented cases illustrating this evolution include:
+
+- **Southern Rhodesia (1965–1979):** the Security Council determined the situation following the white-minority regime's unilateral declaration of independence to constitute a threat to international peace (Resolution 217 (1965) and subsequent resolutions imposing mandatory sanctions under Resolution 232 (1966)), notwithstanding the essentially internal character of the constitutional dispute, reasoning substantially from the regional destabilization risk and the illegality of the regime's racial policies.
+- **Apartheid South Africa:** the Security Council imposed a mandatory arms embargo (Resolution 418 (1977)) characterizing the "policies and acts of the South African Government" as a threat to international peace and security — a determination directed principally at an internal governance and human-rights matter (a domestic system of racial segregation), justified by its destabilizing regional and international effects.
+- **Northern Iraq, 1991 (Resolution 688):** the Council condemned the repression of the Kurdish civilian population and characterized the resulting refugee flows across international borders as threatening international peace and security in the region — a resolution frequently cited as an early precedent for treating internal humanitarian crises as within Chapter VII's ambit, though Resolution 688 itself was adopted under Chapter VI language and remains debated as to its precise Chapter VII character. [Inference: whether Resolution 688 constitutes a genuine Chapter VII precedent or merely Chapter VI-adjacent condemnation is disputed in the scholarly literature, since the resolution's operative paragraphs do not invoke Chapter VII explicitly.]
+
+**Practitioner lens:** for a diplomat representing a state facing Council scrutiny of an internal situation, the operative legal battleground is almost never a direct textual argument that "Article 2(7) forbids this" — because the Council's own Article 39 determination, once made, is generally treated as self-validating and not subject to independent judicial review of its correctness. The practical leverage instead lies in **contesting the Article 39 threat-to-peace characterization itself** before or during Council deliberation (through negotiating bloc alliances, procedural delay, or, for a permanent member's ally, securing a veto), since once that determination is made, Article 2(7)'s domestic-jurisdiction shield is legally foreclosed by its own express terms.
+
+### Structural Diagram: Article 2(7)'s Operative Logic
+
+```mermaid
+flowchart TD
+    A["Situation arises with primarily internal character"] --> B{"Does situation involve<br/>a treaty obligation the<br/>state has assumed?"}
+    B -- "Yes" --> C["Not 'essentially domestic' as to that obligation;<br/>treaty mechanism applies independent of Art. 2(7)"]
+    B -- "No" --> D{"Has Security Council made an<br/>Art. 39 determination (threat to<br/>peace / breach / aggression)?"}
+    D -- "No" --> E["Art. 2(7) shield applies;<br/>UN cannot compel action;<br/>only GA discussion/recommendation (Art. 10) available"]
+    D -- "Yes" --> F["Chapter VII carve-out triggered;<br/>Art. 2(7) shield does not bar<br/>binding enforcement measures"]
+```
+
+### Theoretical Debate: Erosion of Sovereignty or Legitimate Legal Evolution?
+
+**Sovereigntist/realist-adjacent view:** the progressive narrowing of Article 2(7) through expansive Article 39 practice represents a significant, largely unaccountable expansion of Security Council authority beyond what the Charter's drafters intended, particularly given that Article 39 determinations are treated as non-justiciable political questions with no meaningful ICJ review mechanism. On this view, "threat to international peace" has become an elastic label applied wherever the permanent members achieve sufficient consensus, functionally reading Article 2(7)'s protection down to near-nullity whenever the Council chooses to act, while leaving it fully intact — protecting even severe internal abuses — whenever a permanent member objects (Syria post-2011 being a frequently cited contrast case to Libya 2011's Resolution 1973).
+
+**Liberal-institutionalist/human-rights view:** this evolution reflects legitimate development of international law consistent with the Charter's own **Article 1(3)** purpose of promoting human rights, and with the principle that a state's obligations under Article 2(7) must be read in light of the international legal order as it currently stands, not as it stood in 1945. On this view, treating gross human rights violations or their transboundary effects as threats to international peace is not an illegitimate expansion of Council power but a correct application of Article 39 to conditions the Charter's framers could not have fully anticipated, and the inconsistency of application (acting on Libya, not Syria) is a political-will problem attributable to the veto, not evidence that the underlying legal doctrine is unsound.
+
+**Related Topics:**
+
+- Article 39 and the Security Council's threat-to-the-peace determination power
+- The Responsibility to Protect (R2P) doctrine and its relationship to Article 2(7)
+- Article 27(3) veto voting and its interaction with Article 39 determinations
+- The Friendly Relations Declaration (UNGA Res. 2625) and codification of Charter principles
+- Comparative case study: Resolution 1973 (Libya, 2011) versus Council paralysis on Syria
+- Article 18 General Assembly voting and formal equality in practice
+- Human rights treaty obligations as a limit on domestic jurisdiction claims
