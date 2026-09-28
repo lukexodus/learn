@@ -28,6 +28,7 @@ Applied fields:
 - `Economics/Applied/agriculture_economics`
 - `Economics/Applied/public_finance_and_fiscal_statecraft`
 - `Economics/Applied/the_world_trade_organization`
+- `Economics/Applied/the_imf_and_world_bank`
 
 ## Finance_Capital_Markets
 
@@ -55,6 +56,8 @@ Applied fields:
 - `Business_Management/systems_thinking`
 - `Business_Management/crisis_reputation_management`
 - `Business_Management/fixed_vs_variable_cost_structure_operating_leverage`
+- `Business_Management/change_management_workforce_reskilling_the_soft_revolution`
+- `Business_Management/throughput_accounting_constraint_theory_the_theory_of_constraints_toc`
 
 ## Energy_Infrastructure_Engineering
 
@@ -79,6 +82,10 @@ Applied fields:
 - `Law_Governance_Risk/diplomatic_practice_and_negotiation`
 - `Law_Governance_Risk/international_law`
 - `Law_Governance_Risk/conflict_systems_and_peace_engineering`
+- `Law_Governance_Risk/asean`
+- `Law_Governance_Risk/philippine_foreign_policy_and_the_foreign_service`
+- `Law_Governance_Risk/the_united_nations`
+- `Law_Governance_Risk/strategic_communication_and_public_diplomacy`
 
 ## Psychology_Human_Behavior
 
@@ -108,6 +115,25 @@ Applied fields:
 - `Manufacturing_Engineering/root_cause_analysis_rca_the_5_whys`
 - `Manufacturing_Engineering/the_cost_of_quality_coq_the_110100_rule`
 - `Manufacturing_Engineering/materials_science_metallurgy`
+- `Manufacturing_Engineering/material_requirements_planning_mrp_erp_systems`
+
+## Robotics_Automation
+
+- `Robotics_Automation/actuation_power_transmission`
+- `Robotics_Automation/artificial_intelligence_predictive_maintenance`
+- `Robotics_Automation/control_theory_pid_beyond_robotics_automation_context`
+- `Robotics_Automation/cyberphysical_systems_cps_industry_40`
+- `Robotics_Automation/endeffectors_tooling_robotics_automation`
+- `Robotics_Automation/fluid_power_systems_pneumatics_hydraulics`
+- `Robotics_Automation/industrial_networks_communication_protocols`
+- `Robotics_Automation/industrial_organizational_ergonomics_the_human_side_of_automation`
+- `Robotics_Automation/industry_40_the_digital_twin`
+- `Robotics_Automation/mechanical_systems_kinematics`
+- `Robotics_Automation/programmable_logic_controllers_plcs`
+- `Robotics_Automation/robot_operating_system_rosros2`
+- `Robotics_Automation/sensors_measurement_robotics_automation_context`
+- `Robotics_Automation/software_engineering_practices_robotics_automation_context`
+- `Robotics_Automation/systems_architecture_design_robotics_automation`
 
 ## Supply_Chain_Logistics
 
@@ -117,11 +143,13 @@ Applied fields:
 - `Supply_Chain_Logistics/supply_chain_geopolitics`
 - `Supply_Chain_Logistics/inventory_management_safety_stock_calculus`
 - `Supply_Chain_Logistics/supplier_relationship_management_srm_dual_sourcing`
+- `Supply_Chain_Logistics/total_cost_of_ownership_tco_makeorbuy_analysis`
 
 ## Natural_Sciences
 
 - `Natural_Sciences/chemistry`
 - `Natural_Sciences/physics`
+- `Natural_Sciences/biology`
 
 ## Cross-Cutting Notes
 
@@ -158,3 +186,16 @@ Topics spanning multiple domains are placed in a single primary home:
 | international_law | Law_Governance_Risk | Economics/Applied |
 | conflict_systems_and_peace_engineering | Law_Governance_Risk | Economics |
 | fixed_vs_variable_cost_structure_operating_leverage | Business_Management | Finance_Capital_Markets |
+| the_imf_and_world_bank | Economics/Applied | Law_Governance_Risk |
+| the_united_nations | Law_Governance_Risk | Economics/Applied |
+| asean | Law_Governance_Risk | Economics/Applied |
+| philippine_foreign_policy_and_the_foreign_service | Law_Governance_Risk | Economics/Applied |
+| strategic_communication_and_public_diplomacy | Law_Governance_Risk | Business_Management |
+| change_management_workforce_reskilling_the_soft_revolution | Business_Management | Psychology_Human_Behavior |
+| throughput_accounting_constraint_theory_the_theory_of_constraints_toc | Business_Management | Manufacturing_Engineering |
+| total_cost_of_ownership_tco_makeorbuy_analysis | Supply_Chain_Logistics | Finance_Capital_Markets |
+| biology | Natural_Sciences | Environmental_Earth_Agricultural_Science |
+| material_requirements_planning_mrp_erp_systems | Manufacturing_Engineering | Business_Management |
+| artificial_intelligence_predictive_maintenance | Robotics_Automation | Manufacturing_Engineering |
+| software_engineering_practices_robotics_automation_context | Robotics_Automation | Manufacturing_Engineering |
+| industrial_organizational_ergonomics_the_human_side_of_automation | Robotics_Automation | Business_Management |
