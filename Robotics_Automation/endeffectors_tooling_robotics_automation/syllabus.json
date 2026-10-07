@@ -1,989 +1,2323 @@
 {
   "topic": "End-Effectors & Tooling (Robotics & Automation)",
   "topic_slug": "endeffectors_tooling_robotics_automation",
-  "generated_at": "2026-09-27T06:24:29.096553",
+  "generated_at": "2026-09-28T19:48:14.915593",
   "chapters": [
     {
       "chapter_index": 1,
-      "chapter_title": "Foundations of Robotic End-Effectors and Tooling",
+      "chapter_title": "Foundations of End-Effectors and Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Definition and scope of end-effectors and end-of-arm tooling"
+          "item_title": "Role of End-Effectors in Robotic Systems"
         },
         {
           "item_index": 2,
-          "item_title": "Historical evolution from fixed automation to programmable tooling"
+          "item_title": "Taxonomy of End-Effectors and Tooling"
         },
         {
           "item_index": 3,
-          "item_title": "The end-effector's role within the robot system architecture"
+          "item_title": "End-Effector Terminology and Industry Standards Overview"
         },
         {
           "item_index": 4,
-          "item_title": "Prehension physics: impactive, ingressive, astrictive, and contigutive principles"
+          "item_title": "Robot-Tool Interface Concept and System Boundaries"
         },
         {
           "item_index": 5,
-          "item_title": "Industries and applications overview"
+          "item_title": "Functional Requirements Derivation from Task Analysis"
         },
         {
           "item_index": 6,
-          "item_title": "Economic impact of tooling selection on cycle time and quality"
+          "item_title": "Key Performance Metrics (Payload, Cycle Time, Repeatability, Reliability)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Historical Evolution from Manual Tools to Intelligent End-Effectors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Industry Applications Landscape (Automotive, Electronics, Food, Pharma, Logistics, Aerospace)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Economics and Total Cost of Ownership of Tooling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Application Selection Workflow from Task to Tool"
         }
       ]
     },
     {
       "chapter_index": 2,
-      "chapter_title": "Robot-to-Tool Interface and Mounting Fundamentals",
+      "chapter_title": "Robot Kinematics and Dynamics Relevant to Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Robot wrist flange geometry and mechanical interfacing"
+          "item_title": "Tool Center Point (TCP) Definition and Coordinate Frames"
         },
         {
           "item_index": 2,
-          "item_title": "Tool center point definition, offset, and calibration"
+          "item_title": "Homogeneous Transformations and Tool Frame Offsets"
         },
         {
           "item_index": 3,
-          "item_title": "Degrees of freedom allocation between arm and end-effector"
+          "item_title": "Forward and Inverse Kinematics with Tool Offsets"
         },
         {
           "item_index": 4,
-          "item_title": "Payload, reach, and moment-of-inertia loading limits"
+          "item_title": "Wrist Configurations and Singularities"
         },
         {
           "item_index": 5,
-          "item_title": "Tool coordinate frames and transformation conventions"
+          "item_title": "Payload, Center of Gravity, and Moment of Inertia Effects"
         },
         {
           "item_index": 6,
-          "item_title": "Static and dynamic force transmission through the wrist joint"
+          "item_title": "Dynamic Loading on Wrist Joints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reach, Workspace, and Tool Orientation Constraints"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Speed, Acceleration, and Jerk Limits with Tool Loads"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Accessibility and Collision Envelope Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Payload Identification and Load Data Configuration"
         }
       ]
     },
     {
       "chapter_index": 3,
-      "chapter_title": "End-Effector Classification and Taxonomy",
+      "chapter_title": "Mechanical Design Principles for End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Prehensile versus non-prehensile end-effectors"
+          "item_title": "Design Workflow and Requirements Specification"
         },
         {
           "item_index": 2,
-          "item_title": "Rigid, compliant, and soft end-effector categories"
+          "item_title": "Structural Design and Stiffness Analysis"
         },
         {
           "item_index": 3,
-          "item_title": "Contact versus contactless gripping mechanisms"
+          "item_title": "Lightweighting Strategies and Topology Optimization"
         },
         {
           "item_index": 4,
-          "item_title": "Dedicated versus general-purpose and adaptive tooling"
+          "item_title": "Material Selection (Aluminum, Steel, Titanium, Composites, Polymers)"
         },
         {
           "item_index": 5,
-          "item_title": "Passive, active, and sensorized smart end-effectors"
+          "item_title": "Strength, Fatigue, and Deflection Calculations"
         },
         {
           "item_index": 6,
-          "item_title": "Reference terminology and classification standards"
+          "item_title": "Tolerance Stacking and Geometric Dimensioning for Tooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Kinematic Mechanisms in Gripper Design (Linkages, Cams, Wedges, Racks)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Force Transmission and Mechanical Advantage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bearings, Guides, and Linear Motion Elements"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sealing, Ingress Protection, and Environmental Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Design for Manufacturing and Assembly of Tooling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Design for Maintenance and Serviceability"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Modular and Reconfigurable Tooling Design"
         }
       ]
     },
     {
       "chapter_index": 4,
-      "chapter_title": "Mechanical (Impactive) Gripper Fundamentals",
+      "chapter_title": "Robot-to-Tool Mounting Interfaces",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Two-jaw, three-jaw, and multi-jaw configurations"
+          "item_title": "ISO 9409-1 Mounting Flange Standards"
         },
         {
           "item_index": 2,
-          "item_title": "Parallel-jaw versus angular and pivoting-jaw mechanisms"
+          "item_title": "Adapter Plate Design and Alignment Features"
         },
         {
           "item_index": 3,
-          "item_title": "Internal (expanding) versus external gripping modes"
+          "item_title": "Locating Pins, Dowels, and Repeatable Mounting"
         },
         {
           "item_index": 4,
-          "item_title": "Linkage, rack-and-pinion, cam, toggle, and screw actuation mechanisms"
+          "item_title": "Bolted Connection Design and Preload Calculations"
         },
         {
           "item_index": 5,
-          "item_title": "Fingertip and jaw insert design for interchangeable contact surfaces"
+          "item_title": "Passthrough Utilities Routing and Wrist Cable Management"
         },
         {
           "item_index": 6,
-          "item_title": "Grip force, stroke, and repeatability specification"
+          "item_title": "Collaborative Robot Mounting Considerations"
         },
         {
           "item_index": 7,
-          "item_title": "Self-centering and self-locking gripper geometries"
+          "item_title": "Offset and Angled Mounts for Reach Optimization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dress Packs, Hoses, and Cable Strain Relief"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Rotary Unions and Swivel Couplings"
         }
       ]
     },
     {
       "chapter_index": 5,
-      "chapter_title": "Gripper Actuation Technologies",
+      "chapter_title": "Tool Changers and Quick-Change Systems",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Pneumatic cylinder-driven gripper design and air supply requirements"
+          "item_title": "Manual versus Automatic Tool Changing Rationale"
         },
         {
           "item_index": 2,
-          "item_title": "Hydraulic actuation for high-force gripping applications"
+          "item_title": "Tool Changer Architecture (Master and Tool Plates)"
         },
         {
           "item_index": 3,
-          "item_title": "Servo-electric grippers and closed-loop force and position control"
+          "item_title": "Locking Mechanisms (Ball-Lock, Piston, Cam, Wedge)"
         },
         {
           "item_index": 4,
-          "item_title": "Piezoelectric and shape memory alloy micro-actuation"
+          "item_title": "Pneumatic, Electric, and Hydraulic Tool Changer Actuation"
         },
         {
           "item_index": 5,
-          "item_title": "Trade-offs among speed, force density, precision, and energy consumption"
+          "item_title": "Payload Ratings, Moment Capacity, and Safety Factors"
         },
         {
           "item_index": 6,
-          "item_title": "Normally open versus normally closed fail-safe gripper behavior"
+          "item_title": "Utility Modules (Pneumatic, Electrical, Signal, Fluid, Vacuum)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fail-Safe Locking and Loss-of-Pressure Behavior"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Repeatability and Alignment Accuracy"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tool Stands, Storage Racks, and Docking Stations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Changeover Sequence Programming and Interlocks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Tool Presence and Lock Verification Sensors"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Changer Selection Criteria and Sizing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Wear, Contamination, and Preventive Maintenance"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Wireless and Contactless Data and Power Transfer Across Changers"
         }
       ]
     },
     {
       "chapter_index": 6,
-      "chapter_title": "Vacuum and Suction-Based End-Effectors",
+      "chapter_title": "Gripper Fundamentals",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Vacuum generation: venturi ejectors versus vacuum pumps"
+          "item_title": "Gripper Classification (Mechanical, Vacuum, Magnetic, Adhesive, Soft)"
         },
         {
           "item_index": 2,
-          "item_title": "Suction cup materials, bellows profiles, and durometer selection"
+          "item_title": "Grasp Types (Force Closure, Form Closure, Friction, Enveloping, Pinching)"
         },
         {
           "item_index": 3,
-          "item_title": "Single-cup versus multi-cup and array configurations"
+          "item_title": "Grasp Force Calculation and Safety Factors"
         },
         {
           "item_index": 4,
-          "item_title": "Vacuum flow, leakage compensation, and porous-material handling"
+          "item_title": "Friction Coefficients and Contact Mechanics"
         },
         {
           "item_index": 5,
-          "item_title": "Vacuum switches, sensors, and grip-verification logic"
+          "item_title": "Acceleration, Inertial, and Gravitational Load Compensation"
         },
         {
           "item_index": 6,
-          "item_title": "Sheet metal, glass, and cardboard handling applications"
+          "item_title": "Grip Stroke, Opening Width, and Part Variation Tolerance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gripper Sizing and Selection Methodology"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Centering, Self-Centering, and Compliance in Grasping"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Part Presentation and Fixturing Interaction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Gripper Cycle Time and Throughput Considerations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gripper Failure Modes and Drop Prevention"
         }
       ]
     },
     {
       "chapter_index": 7,
-      "chapter_title": "Magnetic and Electroadhesive Gripping Systems",
+      "chapter_title": "Pneumatic Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Permanent-magnet gripper design and release mechanisms"
+          "item_title": "Pneumatic Actuator Principles and Air Supply Fundamentals"
         },
         {
           "item_index": 2,
-          "item_title": "Electromagnetic grippers and residual magnetism control"
+          "item_title": "Parallel Grippers"
         },
         {
           "item_index": 3,
-          "item_title": "Electropermanent (switchable) magnet systems"
+          "item_title": "Angular and Radial Grippers"
         },
         {
           "item_index": 4,
-          "item_title": "Electroadhesion principles and dielectric electrode layers"
+          "item_title": "Three-Finger and Centric Grippers"
         },
         {
           "item_index": 5,
-          "item_title": "Ferrous versus non-ferrous material handling constraints"
+          "item_title": "Long-Stroke and Wide-Opening Grippers"
         },
         {
           "item_index": 6,
-          "item_title": "Metal sheet stacking and thin-substrate applications"
+          "item_title": "Pneumatic Circuit Design (Valves, Regulators, Flow Controls, Exhaust)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Air Preparation (Filtration, Regulation, Lubrication, Drying)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Speed Control and Cushioning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Force Retention and Spring-Assisted Safety Designs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Air Consumption and Energy Efficiency"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Position and Open/Close Feedback Sensing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Troubleshooting Leakage and Pressure Loss"
         }
       ]
     },
     {
       "chapter_index": 8,
-      "chapter_title": "Contactless and Novel Physical Gripping Principles",
+      "chapter_title": "Electric Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Bernoulli gripper theory and non-contact lift generation"
+          "item_title": "Electric Actuation Principles (Motor, Screw, Rack, Cam, Belt Drives)"
         },
         {
           "item_index": 2,
-          "item_title": "Cryogenic and freeze-grip end-effectors"
+          "item_title": "Servo-Electric Grippers with Programmable Force and Position"
         },
         {
           "item_index": 3,
-          "item_title": "Dry adhesive and gecko-inspired gripping surfaces"
+          "item_title": "Brushless and Stepper Motor Gripper Drives"
         },
         {
           "item_index": 4,
-          "item_title": "Ultrasonic near-field acoustic levitation gripping"
+          "item_title": "Self-Locking Mechanisms and Power-Loss Retention"
         },
         {
           "item_index": 5,
-          "item_title": "Ingressive pin and needle grippers for textiles and fiber materials"
+          "item_title": "Force Control and Current-Based Force Estimation"
         },
         {
           "item_index": 6,
-          "item_title": "Surface tension and capillary-force micro-gripping"
+          "item_title": "Integrated Controllers and Communication Interfaces"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi-Position and Recipe-Based Gripping"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cleanroom and Low-Particle Electric Grippers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Duty Cycle, Thermal Limits, and Lifetime"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pneumatic versus Electric Gripper Trade-Off Analysis"
         }
       ]
     },
     {
       "chapter_index": 9,
-      "chapter_title": "Soft Robotic and Compliant Grippers",
+      "chapter_title": "Hydraulic and Heavy-Duty Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Elastomer and silicone pneumatic network bending actuators"
+          "item_title": "Hydraulic Actuation Principles for End-Effectors"
         },
         {
           "item_index": 2,
-          "item_title": "Fiber-reinforced and pleated bending actuator design"
+          "item_title": "Heavy-Payload Gripper Design"
         },
         {
           "item_index": 3,
-          "item_title": "Granular and layer jamming universal gripper mechanisms"
+          "item_title": "Forging and Foundry Gripping Applications"
         },
         {
           "item_index": 4,
-          "item_title": "Shape memory polymer and liquid crystal network actuation"
+          "item_title": "High-Temperature Gripper Design and Cooling"
         },
         {
           "item_index": 5,
-          "item_title": "Continuum and octopus-inspired soft manipulator arms"
+          "item_title": "Hydraulic Power Units and Fluid Management"
         },
         {
           "item_index": 6,
-          "item_title": "Material selection and fabrication methods for soft grippers"
-        },
-        {
-          "item_index": 7,
-          "item_title": "Handling fragile, irregular, and deformable objects"
+          "item_title": "Safety and Leak Containment in Heavy Tooling"
         }
       ]
     },
     {
       "chapter_index": 10,
-      "chapter_title": "Multi-Fingered and Dexterous Robotic Hands",
+      "chapter_title": "Gripper Fingers and Jaws",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Anthropomorphic hand kinematic architectures"
+          "item_title": "Finger Design Principles and Geometry"
         },
         {
           "item_index": 2,
-          "item_title": "Underactuated and tendon-driven finger mechanisms"
+          "item_title": "Custom Jaw Design for Part-Specific Grasping"
         },
         {
           "item_index": 3,
-          "item_title": "Coupled versus independently actuated finger joints"
+          "item_title": "Prismatic, V-Shaped, and Form-Fitting Contact Surfaces"
         },
         {
           "item_index": 4,
-          "item_title": "Opposable thumb placement and in-hand manipulation capability"
+          "item_title": "Finger Length, Offset, and Moment Limits"
         },
         {
           "item_index": 5,
-          "item_title": "Rigid-soft hybrid finger construction"
+          "item_title": "Contact Pad Materials (Urethane, Rubber, Steel, Textured Surfaces)"
         },
         {
           "item_index": 6,
-          "item_title": "Open-source and research dexterous hand platforms"
+          "item_title": "Internal versus External Gripping"
         },
         {
           "item_index": 7,
-          "item_title": "Degrees-of-freedom, cost, and reliability trade-offs"
+          "item_title": "Soft Jaw and Replaceable Insert Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Additive Manufactured Fingers and Rapid Prototyping"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Anti-Marking and Delicate Surface Protection"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Finger Wear, Inspection, and Replacement"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Adjustable and Multi-Position Finger Systems"
         }
       ]
     },
     {
       "chapter_index": 11,
-      "chapter_title": "Actuation and Transmission for Dexterous Hands",
+      "chapter_title": "Vacuum Gripping Fundamentals",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Tendon and cable-driven transmission routing"
+          "item_title": "Vacuum Physics and Pressure Differential Principles"
         },
         {
           "item_index": 2,
-          "item_title": "Linkage and lead-screw finger drive mechanisms"
+          "item_title": "Holding Force Calculation and Safety Factors"
         },
         {
           "item_index": 3,
-          "item_title": "Direct-drive versus geared joint actuation"
+          "item_title": "Suction Cup Types (Flat, Bellows, Oval, Deep, Foam)"
         },
         {
           "item_index": 4,
-          "item_title": "Backdrivability and series-elastic transmission elements"
+          "item_title": "Suction Cup Materials (Nitrile, Silicone, Polyurethane, Fluoroelastomer)"
         },
         {
           "item_index": 5,
-          "item_title": "Distributed micro-actuator and embedded motor pack integration"
+          "item_title": "Cup Sizing, Quantity, and Layout Design"
         },
         {
           "item_index": 6,
-          "item_title": "Thermal and power management within compact hand assemblies"
+          "item_title": "Surface Roughness, Porosity, and Sealing Challenges"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Handling Curved, Textured, and Oily Surfaces"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lateral Force, Shear, and Peel Resistance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Vacuum Cup Wear and Replacement Criteria"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Vacuum Response Time and Release Methods"
         }
       ]
     },
     {
       "chapter_index": 12,
-      "chapter_title": "Force, Torque, and Tactile Sensing for End-Effectors",
+      "chapter_title": "Vacuum Generation and Control Systems",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Wrist-mounted six-axis force and torque sensor design"
+          "item_title": "Venturi and Ejector Vacuum Generators"
         },
         {
           "item_index": 2,
-          "item_title": "Fingertip and embedded tactile sensor arrays"
+          "item_title": "Multi-Stage Ejectors and Efficiency"
         },
         {
           "item_index": 3,
-          "item_title": "Piezoresistive, capacitive, and optical tactile sensing technologies"
+          "item_title": "Electric Vacuum Pumps and Blowers"
         },
         {
           "item_index": 4,
-          "item_title": "Vision-based tactile sensors and camera-in-fingertip approaches"
+          "item_title": "Central versus Point-of-Use Vacuum Generation"
         },
         {
           "item_index": 5,
-          "item_title": "Distributed artificial skin sensing surfaces"
+          "item_title": "Vacuum Circuit Design (Filters, Valves, Check Valves, Reservoirs)"
         },
         {
           "item_index": 6,
-          "item_title": "Slip detection and adaptive grip-force regulation"
+          "item_title": "Vacuum Sensing, Switches, and Analog Monitoring"
         },
         {
           "item_index": 7,
-          "item_title": "Multimodal sensor fusion for manipulation feedback"
+          "item_title": "Energy-Saving and Air-Saving Ejector Controls"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Blow-Off and Part Release Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Leak Detection and Vacuum Diagnostics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Zone Control and Multi-Circuit Vacuum Grippers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Noise and Contamination Management"
         }
       ]
     },
     {
       "chapter_index": 13,
-      "chapter_title": "Grasp Planning and Grasp Stability Analysis",
+      "chapter_title": "Specialized Vacuum End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Grasp representation: contact points, wrenches, and grasp maps"
+          "item_title": "Foam Vacuum Grippers for Irregular Surfaces"
         },
         {
           "item_index": 2,
-          "item_title": "Force-closure and form-closure stability conditions"
+          "item_title": "Bernoulli and Non-Contact Grippers"
         },
         {
           "item_index": 3,
-          "item_title": "Analytical grasp-quality metrics"
+          "item_title": "Porous Media and Vacuum Plate Grippers"
         },
         {
           "item_index": 4,
-          "item_title": "Grasp synthesis for known versus unknown object geometry"
+          "item_title": "Bag and Sack Handling Grippers"
         },
         {
           "item_index": 5,
-          "item_title": "Contact and friction-cone modeling"
+          "item_title": "Sheet Metal and Panel Handling Tooling"
         },
         {
           "item_index": 6,
-          "item_title": "Perception-planning-control pipeline architecture for grasping"
+          "item_title": "Glass and Display Panel Handling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Wafer and Semiconductor Vacuum Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vacuum Gripper Arrays and Layer Pickers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Food-Safe Vacuum Gripping"
         }
       ]
     },
     {
       "chapter_index": 14,
-      "chapter_title": "Machine Learning and AI for Grasping and Manipulation",
+      "chapter_title": "Magnetic and Electroadhesive Gripping",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Vision-based grasp detection with convolutional neural networks"
+          "item_title": "Permanent Magnet Gripper Principles"
         },
         {
           "item_index": 2,
-          "item_title": "Benchmark grasp datasets and evaluation protocols"
+          "item_title": "Electromagnetic Gripper Design and Control"
         },
         {
           "item_index": 3,
-          "item_title": "Simulation-to-real transfer and domain randomization"
+          "item_title": "Switchable Permanent Magnet Grippers"
         },
         {
           "item_index": 4,
-          "item_title": "Reinforcement learning for grasp and manipulation policies"
+          "item_title": "Magnetic Holding Force versus Material Thickness and Air Gap"
         },
         {
           "item_index": 5,
-          "item_title": "Learning from demonstration and teleoperated data collection"
+          "item_title": "Residual Magnetism and Part Release"
         },
         {
           "item_index": 6,
-          "item_title": "End-to-end visuomotor control policies"
+          "item_title": "Handling Stacked and Multiple Sheets Prevention"
         },
         {
           "item_index": 7,
-          "item_title": "Generalization to novel objects and cluttered scenes"
+          "item_title": "Electroadhesion Principles and Applications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gecko-Inspired and Dry Adhesive Grippers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Safety Considerations for Magnetic Handling"
         }
       ]
     },
     {
       "chapter_index": 15,
-      "chapter_title": "Robotic Tool Changers and Quick-Disconnect Systems",
+      "chapter_title": "Soft Robotics and Compliant Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Master-tool coupling architecture and terminology"
+          "item_title": "Soft Robotics Principles and Material Behavior"
         },
         {
           "item_index": 2,
-          "item_title": "Mechanical locking mechanisms: ball-lock, cam-lock, and pneumatic-lock designs"
+          "item_title": "Pneumatic Soft Actuators and Finger Designs"
         },
         {
           "item_index": 3,
-          "item_title": "Utility pass-through for electrical, pneumatic, hydraulic, and data lines"
+          "item_title": "Fin Ray and Passive Adaptive Fingers"
         },
         {
           "item_index": 4,
-          "item_title": "Manual versus fully automatic tool-changing systems"
+          "item_title": "Silicone Casting and Molding of Soft Grippers"
         },
         {
           "item_index": 5,
-          "item_title": "Tool racks, stands, and changeover sequencing"
+          "item_title": "Additive Manufacturing of Soft Actuators"
         },
         {
           "item_index": 6,
-          "item_title": "Repeatability, payload rating, and moment capacity specification"
+          "item_title": "Granular Jamming Grippers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tendon-Driven and Underactuated Soft Fingers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Shape Memory Alloy and Electroactive Polymer Actuators"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Food and Delicate Product Handling with Soft Grippers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Modeling and Control Challenges of Soft Actuators"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Durability, Fatigue, and Lifetime of Soft Grippers"
         }
       ]
     },
     {
       "chapter_index": 16,
-      "chapter_title": "End-of-Arm Tooling Design and Integration",
+      "chapter_title": "Underactuated and Adaptive Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Structural frame and mounting-plate design principles"
+          "item_title": "Underactuation Principles and Differential Mechanisms"
         },
         {
           "item_index": 2,
-          "item_title": "Multi-tool and combination tooling configurations"
+          "item_title": "Adaptive Finger Linkage Design"
         },
         {
           "item_index": 3,
-          "item_title": "Mass, inertia, and center-of-mass management"
+          "item_title": "Whiffletree and Load-Balancing Mechanisms"
         },
         {
           "item_index": 4,
-          "item_title": "Cable and hose routing and strain relief"
+          "item_title": "Passive Compliance and Shape Adaptation"
         },
         {
           "item_index": 5,
-          "item_title": "Modular tooling architectures for rapid reconfiguration"
+          "item_title": "Grasp Stability and Object Envelopment"
         },
         {
           "item_index": 6,
-          "item_title": "Custom bracket and adapter-plate design"
+          "item_title": "Design Trade-Offs Between Simplicity and Dexterity"
         },
         {
           "item_index": 7,
-          "item_title": "Design-for-manufacture practices for tooling frames"
+          "item_title": "Commercial Adaptive Gripper Architectures"
         }
       ]
     },
     {
       "chapter_index": 17,
-      "chapter_title": "Welding, Joining, and Fastening End-Effectors",
+      "chapter_title": "Multi-Fingered and Dexterous Hands",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Resistance spot welding gun design: X-gun and C-gun configurations"
+          "item_title": "Anthropomorphic Hand Design Principles"
         },
         {
           "item_index": 2,
-          "item_title": "Arc welding torches and wire-feed integration"
+          "item_title": "Degrees of Freedom and Kinematic Structures of Hands"
         },
         {
           "item_index": 3,
-          "item_title": "Laser welding and cutting head integration"
+          "item_title": "Tendon-Driven versus Direct-Drive Finger Actuation"
         },
         {
           "item_index": 4,
-          "item_title": "Friction stir welding tool assemblies"
+          "item_title": "Tactile Sensing Integration in Fingertips"
         },
         {
           "item_index": 5,
-          "item_title": "Riveting, clinching, and mechanical fastening tools"
+          "item_title": "Grasp Planning and Synthesis for Multi-Fingered Hands"
         },
         {
           "item_index": 6,
-          "item_title": "Automated screwdriving and torque-controlled fastening"
+          "item_title": "In-Hand Manipulation and Regrasping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Force Closure and Grasp Quality Metrics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dexterous Hand Control Architectures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Prosthetic Hand Technologies and Transfer to Robotics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Limitations, Cost, and Reliability of Dexterous Hands"
         }
       ]
     },
     {
       "chapter_index": 18,
-      "chapter_title": "Material Removal and Machining End-Effectors",
+      "chapter_title": "Needle, Piercing, and Specialized Contact Grippers",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Robotic deburring and edge-finishing spindle design"
+          "item_title": "Needle Gripper Principles for Textiles and Composites"
         },
         {
           "item_index": 2,
-          "item_title": "Grinding, sanding, and polishing tool heads"
+          "item_title": "Freezing and Cryogenic Gripping"
         },
         {
           "item_index": 3,
-          "item_title": "Drilling and tapping end-effector integration"
+          "item_title": "Adhesive and Tape-Based Gripping"
         },
         {
           "item_index": 4,
-          "item_title": "Routing and trimming tools for composites and plastics"
+          "item_title": "Expanding Mandrel and Internal Bore Grippers"
         },
         {
           "item_index": 5,
-          "item_title": "Force-controlled machining and compliant tool holders"
+          "item_title": "Clamping Grippers for Rings, Tubes, and Cylindrical Parts"
         },
         {
           "item_index": 6,
-          "item_title": "Tool wear monitoring and automatic offset compensation"
+          "item_title": "Bag, Sack, and Film Grippers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bin-Picking Grippers for Random Parts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tire and Wheel Handling Grippers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bottle, Container, and Packaging Grippers"
         }
       ]
     },
     {
       "chapter_index": 19,
-      "chapter_title": "Surface Finishing, Painting, and Dispensing Tooling",
+      "chapter_title": "Compliance Devices and Protective Elements",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Spray gun and atomization technologies for robotic painting"
+          "item_title": "Remote Center Compliance (RCC) Principles"
         },
         {
           "item_index": 2,
-          "item_title": "Electrostatic painting end-effector design"
+          "item_title": "Active versus Passive Compliance"
         },
         {
           "item_index": 3,
-          "item_title": "Coating thickness control and overspray management"
+          "item_title": "Floating and Compensation Units for Assembly"
         },
         {
           "item_index": 4,
-          "item_title": "Adhesive, sealant, and gasket dispensing systems"
+          "item_title": "Lateral, Angular, and Axial Compliance Design"
         },
         {
           "item_index": 5,
-          "item_title": "Volumetric versus pressure-based dispensing control"
+          "item_title": "Collision Sensors and Breakaway Clutches"
         },
         {
           "item_index": 6,
-          "item_title": "Cleanroom and explosion-proof tooling considerations"
+          "item_title": "Overload Protection and Crash Protection Devices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spring and Elastomer Compliance Elements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Damping and Vibration Isolation for Tooling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Selecting Compliance Devices for Insertion Tasks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reset and Recovery After Collision Events"
         }
       ]
     },
     {
       "chapter_index": 20,
-      "chapter_title": "Inspection, Metrology, and Sensing Tooling",
+      "chapter_title": "Force and Torque Sensing at the Tool",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Machine vision cameras as end-effector-mounted tools"
+          "item_title": "Six-Axis Force/Torque Sensor Principles"
         },
         {
           "item_index": 2,
-          "item_title": "Laser scanning and structured-light measurement heads"
+          "item_title": "Strain Gauge, Capacitive, and Optical Sensing Technologies"
         },
         {
           "item_index": 3,
-          "item_title": "Contact probes and coordinate-measurement end-effectors"
+          "item_title": "Sensor Mounting, Calibration, and Gravity Compensation"
         },
         {
           "item_index": 4,
-          "item_title": "Non-destructive testing tool integration"
+          "item_title": "Signal Conditioning, Filtering, and Noise Management"
         },
         {
           "item_index": 5,
-          "item_title": "In-line quality inspection and defect detection"
+          "item_title": "Force-Controlled Assembly and Insertion"
         },
         {
           "item_index": 6,
-          "item_title": "Hand-eye camera calibration and mounting strategies"
+          "item_title": "Force-Controlled Polishing, Deburring, and Grinding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hand Guiding and Lead-Through Programming with Force Sensors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Contact Detection and Force Thresholds"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Overload Ratings and Sensor Protection"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Integration with Robot Controllers and Fieldbus Interfaces"
         }
       ]
     },
     {
       "chapter_index": 21,
-      "chapter_title": "Material Handling, Palletizing, and Packaging Tooling",
+      "chapter_title": "Tactile, Proximity, and Presence Sensing",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Case and carton gripping tool design"
+          "item_title": "Gripper Position and Stroke Sensors"
         },
         {
           "item_index": 2,
-          "item_title": "Palletizing and depalletizing end-effector configurations"
+          "item_title": "Part Presence and Part-in-Hand Detection"
         },
         {
           "item_index": 3,
-          "item_title": "Bag and flexible-package handling tools"
+          "item_title": "Proximity Sensors (Inductive, Capacitive, Optical, Ultrasonic)"
         },
         {
           "item_index": 4,
-          "item_title": "Layer-picking and multi-item handling grippers"
+          "item_title": "Tactile Sensor Arrays and Electronic Skin"
         },
         {
           "item_index": 5,
-          "item_title": "Food-grade and hygienic tooling design requirements"
+          "item_title": "Slip Detection and Grip Force Adaptation"
         },
         {
           "item_index": 6,
-          "item_title": "High-speed pick-and-place tooling for logistics and fulfillment"
+          "item_title": "Fingertip Force and Pressure Sensing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Optical Tactile Sensors (Vision-Based Touch)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sensor Fusion for Grasp Verification"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sensor Wiring, Connectors, and Signal Integrity at the Tool"
         }
       ]
     },
     {
       "chapter_index": 22,
-      "chapter_title": "Collaborative Robot End-Effector Design and Safety",
+      "chapter_title": "Vision Integration on End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Power and force limiting principles applied to end-effector design"
+          "item_title": "Eye-in-Hand versus Eye-to-Hand Configurations"
         },
         {
           "item_index": 2,
-          "item_title": "ISO 10218 and ISO/TS 15066 requirements for tooling"
+          "item_title": "Camera and Lighting Mounting on Tooling"
         },
         {
           "item_index": 3,
-          "item_title": "Pain-threshold data and quasi-static versus transient contact limits"
+          "item_title": "Hand-Eye Calibration Methods"
         },
         {
           "item_index": 4,
-          "item_title": "Pinch-point elimination, rounded geometry, and energy-absorbing materials"
+          "item_title": "Tool Calibration Using Vision"
         },
         {
           "item_index": 5,
-          "item_title": "Risk assessment methodology for collaborative tooling"
+          "item_title": "Vision-Guided Grasping and Pick Point Detection"
         },
         {
           "item_index": 6,
-          "item_title": "Interaction between tool geometry and speed-and-separation monitoring"
+          "item_title": "Depth Sensing for Grasp Planning (Structured Light, ToF, Stereo)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Visual Servoing for Tool Alignment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inspection and Verification Using Tool-Mounted Cameras"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Protecting Optics from Dust, Splatter, and Vibration"
         }
       ]
     },
     {
       "chapter_index": 23,
-      "chapter_title": "Standards, Interfaces, and Interoperability",
+      "chapter_title": "Grasp Planning and Manipulation Strategies",
       "items": [
         {
           "item_index": 1,
-          "item_title": "ISO 9409-1 and ISO 9409-2 mounting flange standards"
+          "item_title": "Grasp Quality Metrics and Analytical Grasp Synthesis"
         },
         {
           "item_index": 2,
-          "item_title": "Manufacturer-specific quick-change interface ecosystems"
+          "item_title": "Model-Based versus Data-Driven Grasp Planning"
         },
         {
           "item_index": 3,
-          "item_title": "Electrical and communication interface standards for tooling"
+          "item_title": "Learning-Based Grasp Detection Approaches"
         },
         {
           "item_index": 4,
-          "item_title": "Gripper and tooling terminology and reference guidelines"
+          "item_title": "Bin Picking Workflows and Collision-Free Approach Planning"
         },
         {
           "item_index": 5,
-          "item_title": "Certification and conformity marking for industrial tooling"
+          "item_title": "Pick-and-Place Trajectory and Approach Strategy Design"
         },
         {
           "item_index": 6,
-          "item_title": "Cross-vendor compatibility and adapter strategies"
+          "item_title": "Regrasping and Handover Strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Handling Deformable and Fragile Objects"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi-Object and Multi-Part Handling Strategies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Suction versus Finger Grasp Selection Logic"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Grasp Failure Recovery and Retry Logic"
         }
       ]
     },
     {
       "chapter_index": 24,
-      "chapter_title": "Materials Selection and Mechanical Design for Tooling",
+      "chapter_title": "Welding End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Metals, polymers, and composites in gripper and tool construction"
+          "item_title": "Arc Welding Torch Systems (MIG, TIG, Plasma)"
         },
         {
           "item_index": 2,
-          "item_title": "Wear-resistant coatings and surface treatments"
+          "item_title": "Torch Mounting, Neck Geometry, and Reach"
         },
         {
           "item_index": 3,
-          "item_title": "Lightweighting strategies for high-speed tooling"
+          "item_title": "Wire Feeders, Liners, and Cable Management"
         },
         {
           "item_index": 4,
-          "item_title": "Fatigue, stiffness, and structural analysis of tooling components"
+          "item_title": "Torch Cleaning, Tip Dressing, and Reamer Stations"
         },
         {
           "item_index": 5,
-          "item_title": "Environmental resistance: corrosion, temperature, and chemical exposure"
+          "item_title": "Tool Center Point Calibration for Torches"
         },
         {
           "item_index": 6,
-          "item_title": "Finite element analysis for tooling structural verification"
+          "item_title": "Touch Sensing and Seam Tracking"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Collision Protection for Welding Torches"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Spot Welding Guns (C-Type, X-Type, Servo Guns)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Servo Gun Force Control and Electrode Wear Compensation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Electrode Tip Dressers and Changers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Laser Welding Heads and Beam Delivery"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Friction Stir Welding End-Effectors"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ultrasonic Welding Tooling"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Welding Fumes, Spatter, and Heat Management"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Welding Cell Safety and Standards"
         }
       ]
     },
     {
       "chapter_index": 25,
-      "chapter_title": "Custom End-Effector Design, Prototyping, and Additive Manufacturing",
+      "chapter_title": "Cutting, Machining, and Material Removal Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Requirements capture and specification for custom tooling"
+          "item_title": "Robotic Machining Spindles and Motorized Tooling"
         },
         {
           "item_index": 2,
-          "item_title": "3D printing materials and processes for grippers and fixtures"
+          "item_title": "Milling, Drilling, and Routing End-Effectors"
         },
         {
           "item_index": 3,
-          "item_title": "Rapid prototyping and iterative design validation"
+          "item_title": "Robot Stiffness and Chatter in Robotic Machining"
         },
         {
           "item_index": 4,
-          "item_title": "Topology optimization for lightweight tooling structures"
+          "item_title": "Deburring and Chamfering Tools"
         },
         {
           "item_index": 5,
-          "item_title": "Generative design tools for gripper and fixture development"
+          "item_title": "Compliant Deburring Spindles and Radial Compliance"
         },
         {
           "item_index": 6,
-          "item_title": "Design for assembly and field serviceability"
+          "item_title": "Grinding and Polishing End-Effectors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Constant Force Actuators and Active Contact Flanges"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Abrasive Selection and Process Parameters"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tool Wear Monitoring and Compensation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Coolant and Chip Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ultrasonic Cutting Tools"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Waterjet Cutting Heads"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Laser Cutting Heads"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Plasma Cutting Torches"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Blade and Knife End-Effectors for Food, Foam, and Composites"
         }
       ]
     },
     {
       "chapter_index": 26,
-      "chapter_title": "Control Systems and Software Integration for End-Effectors",
+      "chapter_title": "Dispensing, Coating, and Surface Treatment Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Digital and analog I/O signal control for tooling"
+          "item_title": "Adhesive and Sealant Dispensing Systems"
         },
         {
           "item_index": 2,
-          "item_title": "Fieldbus and industrial network integration"
+          "item_title": "Meter-Mix-Dispense Systems for Two-Component Materials"
         },
         {
           "item_index": 3,
-          "item_title": "Gripper and tool driver software and configuration"
+          "item_title": "Bead Shape, Volume Control, and Path Planning"
         },
         {
           "item_index": 4,
-          "item_title": "Closed-loop force and position control architectures"
+          "item_title": "Dispensing Nozzles, Needles, and Applicators"
         },
         {
           "item_index": 5,
-          "item_title": "Robot controller and PLC coordination with end-of-arm tooling"
+          "item_title": "Robotic Spray Painting Atomizers and Bells"
         },
         {
           "item_index": 6,
-          "item_title": "Digital twin and simulation integration for tooling behavior"
+          "item_title": "Electrostatic Coating Principles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thermal Spray and Cold Spray End-Effectors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Powder Coating Applicators"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Plasma and Corona Surface Treatment Heads"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Laser Surface Treatment and Cleaning Heads"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sandblasting and Shot Peening End-Effectors"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Glue Gun and Hot Melt Application Tooling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Explosion-Proof and Hazardous Area Design for Coating Tools"
         }
       ]
     },
     {
       "chapter_index": 27,
-      "chapter_title": "Calibration, Testing, and Performance Validation",
+      "chapter_title": "Assembly and Fastening End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Grip force and repeatability measurement methods"
+          "item_title": "Screwdriving and Nutrunner End-Effectors"
         },
         {
           "item_index": 2,
-          "item_title": "Tool center point calibration procedures"
+          "item_title": "Torque and Angle Monitoring in Fastening"
         },
         {
           "item_index": 3,
-          "item_title": "Endurance and cycle-life testing protocols"
+          "item_title": "Screw Feeding Systems (Blow-Feed, Pick-Feed, Bit-Feed)"
         },
         {
           "item_index": 4,
-          "item_title": "Environmental and stress testing for industrial tooling"
+          "item_title": "Riveting and Clinching Tools"
         },
         {
           "item_index": 5,
-          "item_title": "Acceptance testing and factory validation procedures"
+          "item_title": "Self-Piercing Rivet and Flow-Drill Screw Tooling"
         },
         {
           "item_index": 6,
-          "item_title": "Field performance monitoring and data logging"
+          "item_title": "Press-Fit and Insertion Tooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Snap-Fit and Clip Insertion Tooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Peg-in-Hole Insertion Strategies and Tooling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Wire Harness and Cable Handling Grippers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Connector Mating Tooling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "O-Ring, Seal, and Gasket Installation Tools"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Label Application and Marking End-Effectors"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Adhesive Tape and Film Application Tooling"
         }
       ]
     },
     {
       "chapter_index": 28,
-      "chapter_title": "Maintenance, Reliability, and Lifecycle Management",
+      "chapter_title": "Material Handling and Palletizing Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Preventive maintenance scheduling for grippers and tooling"
+          "item_title": "Palletizing Gripper Types (Clamp, Fork, Vacuum, Hybrid)"
         },
         {
           "item_index": 2,
-          "item_title": "Wear-part identification and replacement planning"
+          "item_title": "Layer Grippers and Full-Layer Handling"
         },
         {
           "item_index": 3,
-          "item_title": "Failure mode and root cause analysis for tooling systems"
+          "item_title": "Case, Carton, and Tray Handling Tooling"
         },
         {
           "item_index": 4,
-          "item_title": "Spare parts strategy and total cost of ownership"
+          "item_title": "Bag and Sack Palletizing Grippers"
         },
         {
           "item_index": 5,
-          "item_title": "Predictive maintenance using sensor and usage data"
+          "item_title": "Depalletizing and Mixed-Case Handling Tools"
         },
         {
           "item_index": 6,
-          "item_title": "End-of-life, refurbishment, and tooling retirement"
+          "item_title": "Tote, Bin, and Crate Handling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pallet Handling and Slip-Sheet Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Roll and Reel Handling Grippers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Coil and Heavy Sheet Handling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Machine Tending End-Effectors for CNC and Injection Molding"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Double Gripper and Multi-Station Tooling for Cycle Time Reduction"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Press Line Tooling and Tri-Axis Transfer Systems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Parcel and E-Commerce Order Picking End-Effectors"
         }
       ]
     },
     {
       "chapter_index": 29,
-      "chapter_title": "Industry-Specific Tooling Applications",
+      "chapter_title": "Injection Molding and Plastics End-of-Arm Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Automotive assembly and body-in-white tooling"
+          "item_title": "Take-Out Robot Tooling Fundamentals"
         },
         {
           "item_index": 2,
-          "item_title": "Electronics and semiconductor handling tools"
+          "item_title": "Sprue and Runner Pickers"
         },
         {
           "item_index": 3,
-          "item_title": "Food, beverage, and pharmaceutical hygienic tooling"
+          "item_title": "In-Mold Labeling and Insert Loading Tooling"
         },
         {
           "item_index": 4,
-          "item_title": "Aerospace composite handling and assembly tooling"
+          "item_title": "Part Cooling and Post-Mold Handling Tooling"
         },
         {
           "item_index": 5,
-          "item_title": "Agricultural and produce-handling end-effectors"
+          "item_title": "Cleanroom Medical Molding Tooling"
         },
         {
           "item_index": 6,
-          "item_title": "Medical and surgical robotic instrument end-effectors"
+          "item_title": "Vacuum and Mechanical Combination Tooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stack Mold and Multi-Cavity Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Quick-Change Tooling for Mold Changeovers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sensor and Part Verification for Molded Parts"
         }
       ]
     },
     {
       "chapter_index": 30,
-      "chapter_title": "Humanoid and Advanced Dexterous End-Effectors",
+      "chapter_title": "Food, Pharma, and Hygienic Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Humanoid hand design philosophies and technology landscape"
+          "item_title": "Hygienic Design Principles and Standards"
         },
         {
           "item_index": 2,
-          "item_title": "Tendon-driven versus linkage-driven humanoid hand architectures"
+          "item_title": "Food-Grade Materials and Regulatory Compliance"
         },
         {
           "item_index": 3,
-          "item_title": "Embedded tactile skin for whole-hand sensing"
+          "item_title": "Washdown and Ingress Protection Considerations"
         },
         {
           "item_index": 4,
-          "item_title": "Teleoperation and data-glove-based hand training"
+          "item_title": "Clean-in-Place and Cleanability Design"
         },
         {
           "item_index": 5,
-          "item_title": "In-hand manipulation and dexterous re-grasping"
+          "item_title": "Handling Meat, Poultry, and Fish"
         },
         {
           "item_index": 6,
-          "item_title": "Reliability, cost, and manufacturability challenges at scale"
+          "item_title": "Handling Produce and Delicate Foods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bakery and Confectionery Handling Tools"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Primary and Secondary Packaging Tools"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pharmaceutical Vial, Syringe, and Blister Handling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Aseptic and Cleanroom Tooling Considerations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Allergen and Cross-Contamination Control in Tooling Design"
         }
       ]
     },
     {
       "chapter_index": 31,
-      "chapter_title": "Emerging Trends and the Future of End-Effector Technology",
+      "chapter_title": "Electronics, Semiconductor, and Micro-Handling End-Effectors",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Foundation models and generalist manipulation policies"
+          "item_title": "Wafer Handling End-Effectors and Edge Grippers"
         },
         {
           "item_index": 2,
-          "item_title": "Self-healing and adaptive smart-material grippers"
+          "item_title": "Electrostatic Discharge (ESD) Safe Tooling"
         },
         {
           "item_index": 3,
-          "item_title": "Bio-hybrid and living-material actuators"
+          "item_title": "Cleanroom Classification and Particle Control"
         },
         {
           "item_index": 4,
-          "item_title": "Multi-arm and swarm-coordinated tooling"
+          "item_title": "Pick-and-Place Nozzles for SMT Components"
         },
         {
           "item_index": 5,
-          "item_title": "Energy harvesting and untethered soft actuation"
+          "item_title": "Micro-Gripper Technologies (MEMS, Piezoelectric, Electrostatic)"
         },
         {
           "item_index": 6,
-          "item_title": "Sustainability and circular-economy considerations in tooling design"
+          "item_title": "Precision Alignment and Sub-Micron Positioning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Display Panel and Glass Substrate Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "PCB Handling and Connector Insertion"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Battery Cell and Pack Handling Tooling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Micro-Assembly and Optical Component Handling"
         }
       ]
     },
     {
       "chapter_index": 32,
-      "chapter_title": "Professional Practice and Continuing Education in Tooling Engineering",
+      "chapter_title": "Aerospace, Composites, and Large-Structure Tooling",
       "items": [
         {
           "item_index": 1,
-          "item_title": "Robotics integrator and tooling engineer career paths"
+          "item_title": "Automated Fiber Placement and Tape Laying Heads"
         },
         {
           "item_index": 2,
-          "item_title": "Relevant professional certifications and standards bodies"
+          "item_title": "Composite Ply Pick-and-Place End-Effectors"
         },
         {
           "item_index": 3,
-          "item_title": "Vendor ecosystems and system integrator selection criteria"
+          "item_title": "Drilling and Fastening End-Effectors for Airframes"
         },
         {
           "item_index": 4,
-          "item_title": "Technical documentation and datasheet literacy"
+          "item_title": "Crawler and Track-Mounted Tooling"
         },
         {
           "item_index": 5,
-          "item_title": "Conferences, journals, and communities of practice"
+          "item_title": "Large Panel and Skin Handling"
         },
         {
           "item_index": 6,
-          "item_title": "Building a tooling design portfolio through hands-on practice"
+          "item_title": "Sealant Application for Aircraft Structures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Non-Destructive Inspection End-Effectors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Coordinate Metrology and Tool Accuracy Compensation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Handling Prepreg and Dry Fiber Materials"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Medical, Surgical, and Laboratory Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Surgical Robot Instrument Design Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sterilization Compatibility and Material Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Laboratory Automation Pipetting and Liquid Handling End-Effectors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Microplate and Labware Grippers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sample Tube and Vial Handling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Rehabilitation and Assistive Robot End-Effectors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regulatory Considerations for Medical Tooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Force-Limited and Safe Tissue Interaction Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Agricultural, Construction, and Field Robotics Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Harvesting End-Effectors for Fruits and Vegetables"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cutting and Detachment Mechanisms for Crops"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Selective Weeding and Spraying Tools"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Milking and Livestock Handling Tools"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Construction Robot Tooling (Drilling, Bricklaying, Welding, Rebar Tying)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "3D Printing and Additive Construction Heads"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Excavator and Heavy Equipment Attachments for Robotic Operation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Environmental Hardening for Outdoor Tooling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Underwater, Nuclear, and Hazardous Environment Tooling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Space Robotics Grippers and Servicing Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Additive Manufacturing and Hybrid Process Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robotic Extrusion and Fused Deposition Heads"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Directed Energy Deposition and Wire Arc Additive Manufacturing Heads"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Concrete and Large-Format 3D Printing Heads"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hybrid Additive-Subtractive Tooling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Print Path Planning and Tool Orientation Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Additive Manufacturing of End-Effectors and Custom Tooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lattice and Generative Design for Gripper Components"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Material and Process Selection for Printed Tooling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Post-Processing and Qualification of Printed Tooling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Collaborative Robot Tooling and Human Safety",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Collaborative Operation Modes and Tooling Implications"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO 10218 and ISO/TS 15066 Requirements for End-Effectors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Power and Force Limiting and Contact Force Thresholds"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pinch Points, Sharp Edges, and Hazard Elimination in Tool Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Force-Limited Grippers and Safe Grip Force Selection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Assessment for Cobot Applications with Tools"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety-Rated Sensing and Monitoring in Tools"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pressure Mapping and Collision Force Measurement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hand-Guiding Devices and Enabling Switches on Tools"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cobot Tool Ecosystems and Plug-and-Play Kits"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Handling Hazardous Payloads with Cobots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Electrical, Communication, and Controls Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tool Power Distribution and Wiring Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital I/O Interfaces and Signal Types"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fieldbus Protocols (EtherCAT, PROFINET, EtherNet/IP, IO-Link)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IO-Link Devices, Masters, and Parameterization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tool-Flange Electrical Interfaces on Cobots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robot Controller Integration and Tool Data Configuration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "PLC and Robot Coordination for Tooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tool Changer Utility Signal Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gripper Programming Interfaces and URCaps-Style Plugins"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ROS and ROS 2 Drivers for Grippers and Tools"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Real-Time Control, Latency, and Determinism Considerations"
+        },
+        {
+          "item_index": 12,
+          "item_title": "EMC, Grounding, and Shielding for Tooling Electronics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cable Selection for Continuous Flexing Applications"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Wireless Tool Communication and Power"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Pneumatics, Hydraulics, and Utility Systems for Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Compressed Air System Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Valve Types and Manifold Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tubing, Fittings, and Flow Sizing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pressure Regulation and Flow Control Circuits"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Air Quality Classes and Filtration Standards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Leak Management and Energy Optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hydraulic Circuits and Accumulators for Tooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fluid Media Handling and Coolant Delivery"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Electrical Power Quality and Supply for Tools"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Utility Routing Through Robot Arms and Dress Packs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Simulation, Modeling, and Digital Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CAD Design Workflows for End-Effectors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Finite Element Analysis of Tooling Structures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multibody Dynamics Simulation of Grippers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Grasp Simulation and Contact Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Offline Programming and Cell Simulation with Tooling Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reachability and Cycle Time Analysis with Tools"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Twins of End-Effectors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Physics Engines and Simulation Environments for Manipulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Kinematic Modeling of Compliant Mechanisms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Validation of Simulation against Physical Testing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Generative Design and Optimization Tools for Tooling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Materials, Manufacturing, and Surface Engineering for Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Metals for Gripper Bodies and Fingers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Engineering Plastics and Composites in Tooling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Elastomers and Contact Materials Selection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardening, Coating, and Wear-Resistant Surface Treatments"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CNC Machining of Tooling Components"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sheet Metal and Welded Tooling Frames"
+        },
+        {
+          "item_index": 7,
+          "item_title": "3D Printing Technologies for Tooling (FDM, SLS, SLA, Metal)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Anodizing, Plating, and Corrosion Protection"
+        },
+        {
+          "item_index": 9,
+          "item_title": "High-Temperature and Chemical-Resistant Materials"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Static Dissipative and Conductive Materials"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Material Compatibility with Foods, Pharmaceuticals, and Cleanrooms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Calibration, Setup, and Commissioning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "TCP Calibration Methods (Multi-Point, Four-Point, Six-Point)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tool Frame Verification and Accuracy Checks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Payload and Center of Gravity Identification Procedures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gripper Teaching and Parameter Setup"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mechanical Alignment and Squareness Verification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Laser Tracker and Metrology-Based Calibration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Force and Torque Sensor Zeroing and Calibration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vacuum and Pneumatic System Commissioning Checks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dry Run, Cold Run, and Production Trial Procedures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Site Acceptance Testing for Tooling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Commissioning Documentation and Handover"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Testing, Validation, and Reliability Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test Plan Development for End-Effectors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Grip Force and Holding Force Measurement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Repeatability and Accuracy Testing Standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fatigue, Life-Cycle, and Endurance Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Environmental Testing (Temperature, Humidity, Dust, Chemicals)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vibration and Shock Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Failure Mode and Effects Analysis (FMEA) for Tooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reliability Metrics (MTBF, MTTR, Availability)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Root Cause Analysis of Tooling Failures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Statistical Process Control for Tool-Dependent Processes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Measurement System Analysis for Tool Verification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Maintenance, Diagnostics, and Lifecycle Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Preventive Maintenance Schedules for End-Effectors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Wear Parts Inventory and Spare Parts Strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive Maintenance Using Sensor Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Condition Monitoring of Grippers and Tool Changers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Diagnostics via Fieldbus and IO-Link"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Troubleshooting Common Gripper Faults"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tool Changer Cleaning and Lubrication Practices"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tool Crib Management and Tool Tracking"
+        },
+        {
+          "item_index": 9,
+          "item_title": "RFID and Tool Identification Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lifecycle Cost Analysis and Retrofit Decisions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Documentation, Drawings, and Configuration Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Obsolescence Management and Upgrade Paths"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Safety, Standards, and Regulatory Compliance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Machinery Directive and Risk Assessment Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO 10218-1 and ISO 10218-2 Overview"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISO 11593 and ISO 9409 Tooling Interface Standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO 13849 and IEC 62061 Functional Safety for Tooling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gripper Safe-State Design and Power Loss Behavior"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Guarding, Light Curtains, and Cell Safety with Tooling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lockout/Tagout and Safe Tool Changing Procedures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electrical Safety and Grounding Standards"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pressure Equipment and Vacuum System Safety"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Laser, Welding, and Process-Specific Safety Standards"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hazardous Atmosphere Standards (ATEX) for Tooling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CE, UL, and Regional Certification Processes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Food and Pharma Regulatory Standards for Tooling"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cybersecurity Considerations for Networked Tooling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Intelligent and AI-Enabled End-Effectors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Smart Grippers with Embedded Sensors and Processing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Embedded Controllers and Edge Computing in Tools"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Machine Learning for Grasp Success Prediction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reinforcement Learning for Manipulation Skills"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Imitation Learning and Teleoperated Demonstration for Tool Use"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Foundation Models and Vision-Language-Action Models for Manipulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sim-to-Real Transfer for Grasping"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Adaptive Grip Force Control Using Learned Policies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Anomaly Detection and Self-Diagnosis in Tooling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Collection Pipelines from End-Effectors"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Industrial IoT and Cloud Connectivity for Tooling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Self-Configuring and Plug-and-Play Tool Recognition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Emerging Technologies and Research Frontiers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Variable Stiffness and Adaptive Compliance Actuators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bio-Inspired End-Effector Designs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Origami and Kirigami-Based Grippers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electroactive and Smart Material Actuators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Magnetically Actuated Micro-Manipulators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Acoustic and Ultrasonic Levitation Handling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Electrostatic and Electrowetting Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Robotic Skin and Distributed Sensing Surfaces"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Modular Self-Reconfigurable Tooling Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Humanoid Robot Hands and General-Purpose Manipulation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mobile Manipulator Tooling and Multi-Tool Platforms"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sustainable and Energy-Efficient Tooling Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "System Integration and Application Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Application Analysis and Requirements Gathering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Concept Generation and Trade-Off Evaluation for Tooling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Handling Analysis and Part Variability Study"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cell Layout and Tooling Interaction Planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cycle Time Budgeting and Optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi-Function and Multi-Part Tool Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Make versus Buy Decisions for End-Effectors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vendor Selection and Catalog Component Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Project Management and Cost Estimation for Tooling Projects"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Design Reviews, Prototyping, and Iteration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Case Studies in Automotive Body Shop Tooling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Case Studies in Logistics and Warehouse Picking"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Case Studies in Electronics Assembly"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Case Studies in Food Packaging Lines"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Capstone Design of a Complete End-Effector System"
         }
       ]
     }

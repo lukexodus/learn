@@ -1,0 +1,701 @@
+{
+  "topic": "Human-Robot Collaboration (HRC) & Cobotics",
+  "topic_slug": "humanrobot_collaboration_hrc_cobotics",
+  "generated_at": "2026-09-28T03:43:25.228350",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations & Scope of Human-Robot Collaboration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining Human-Robot Collaboration versus Coexistence and Cooperation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "History and Evolution from Fixed Automation to Cobotics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Taxonomy of Human-Robot Interaction Levels"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Core Terminology: Cobot, HRC, HRI, and Shared Workspace"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Caged Industrial Robots versus Collaborative Robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industrial Drivers for Cobotics Adoption"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Overview of the Cobotics Ecosystem and Stakeholders"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Robotics Fundamentals for Cobotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Forward and Inverse Kinematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robot Dynamics and Equations of Motion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Degrees of Freedom and Workspace Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Coordinate Frames and Transformations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trajectory Generation and Motion Planning Basics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Redundant Manipulators and Null-Space Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robot Classification by Payload, Reach, and Configuration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Collaborative Robot Hardware & Actuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Series Elastic Actuators and Variable Stiffness Actuation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Torque-Controlled Joint Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lightweight Materials and Structural Design for Safety"
+        },
+        {
+          "item_index": 4,
+          "item_title": "End-of-Arm Tooling for Collaborative Tasks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Grippers: Mechanical, Vacuum, Soft, and Adaptive"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Payload and Reach Trade-offs in Cobot Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Power Systems and Energy Efficiency in Cobot Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Safety Standards, Regulations & Risk Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO 10218-1:2025 and ISO 10218-2:2025 Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Transition from ISO/TS 15066:2016 to Integrated Collaborative Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robot Class I and Class II Functional Safety Classification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO 12100 Risk Assessment Methodology"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Power and Force Limiting (PFL) Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Speed and Separation Monitoring (SSM)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hand Guiding and Safety-Rated Monitored Stop"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Biomechanical Limits and Pain Threshold Research"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cybersecurity Requirements for Collaborative Robot Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regional Regulatory Frameworks: CE Marking, OSHA, ANSI/RIA R15.06, and CSA Z434"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Sensing & Perception Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Force and Torque Sensing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tactile and Capacitive Proximity Sensing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Depth Cameras, Time-of-Flight, and Stereo Vision"
+        },
+        {
+          "item_index": 4,
+          "item_title": "LiDAR for Human Detection in Shared Workspaces"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human Pose Estimation and Skeleton Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gesture and Activity Recognition"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Wearable Sensors: EMG, IMU, and Exoskeleton Feedback"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi-Sensor Fusion for Safety-Critical Perception"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Physical Interaction & Compliance Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Impedance Control Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Admittance Control Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hybrid Position and Force Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Variable Impedance and Stiffness Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Compliant and Soft Robotics Approaches"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Physical Human-Robot Interaction (pHRI) Safety Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Collision Detection and Reaction Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Human Intention Recognition & Prediction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Motion Intention Prediction Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Probabilistic and Bayesian Models of Human Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Machine Learning for Intent Classification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Human Motion Modeling and Forecasting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Anticipatory and Predictive Control Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shared and Traded Control Frameworks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Task Allocation & Collaborative Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human-Robot Task Allocation Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dynamic and Real-Time Task Scheduling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mixed-Initiative Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Skill-Based versus Role-Based Allocation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Workflow and Cell Layout Design for HRC"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Collaborative Assembly Sequencing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Human Factors, Ergonomics & Trust",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical Ergonomics and Workload Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cognitive Ergonomics in Shared Workspaces"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Trust Calibration in Human-Robot Teams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Situational Awareness and Transparency"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mental Workload and Fatigue Measurement"
+        },
+        {
+          "item_index": 6,
+          "item_title": "User Experience Design for Cobot Interfaces"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Operator Training and Onboarding Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Interaction Modalities & Interfaces",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Speech and Natural Language Interfaces"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gesture-Based Control Interfaces"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Haptic Feedback and Force Reflection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Visual Signaling: LEDs, Projection, and Status Displays"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Augmented Reality for Collaborative Workflows"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Virtual Reality for Training and Simulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multimodal Interaction Design Principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "AI, Machine Learning & Foundation Models in Cobotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reinforcement Learning for Robot Skill Acquisition"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Imitation Learning and Learning from Demonstration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deep Learning for Perception and Scene Understanding"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vision-Language-Action Models for Manipulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Robot Foundation Models and Cross-Embodiment Policies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "World Models for Action Planning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Large Language Models for Task Instruction and Reasoning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Explainable AI and Safety Assurance in Learned Policies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Predictive Maintenance Using Machine Learning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Programming, Simulation & Digital Twins",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lead-Through and Hand-Guiding Programming"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Offline Programming and Simulation Environments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robot Operating System (ROS/ROS 2) for Cobotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Twin Development for HRC Cells"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Physics-Based Simulation and Sim-to-Real Transfer"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Low-Code and No-Code Cobot Programming Platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Mobile Cobots & Multi-Robot Collaboration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mobile Manipulation: AMR and Collaborative Arm Integration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multi-Robot Coordination and Task Sharing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Swarm Robotics Principles for Collaborative Tasks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet Management for Mobile Cobots"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human-Swarm Interaction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Embodied Multi-Agent Systems for Manufacturing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Humanoid Robots as Collaborative Co-Workers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Humanoid versus Traditional Cobot Form Factors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bipedal Locomotion and Whole-Body Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dexterous Manipulation and Hand Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Humanoid Foundation Models and Dual-System Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Case Studies in Industrial Humanoid Deployment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety Considerations Specific to Humanoid Platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "System Integration & Industrial Deployment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Collaborative Cell Design Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integration with PLCs and Industrial Control Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial Communication Protocols: EtherCAT, PROFINET, and OPC UA"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensor and Safety System Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Commissioning and Site Acceptance Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Maintenance and Lifecycle Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Industry Platforms & Software Ecosystem",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Universal Robots and the URCap Ecosystem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "KUKA LBR iiwa and Sensitive Robotics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ABB YuMi and GoFa Platforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "FANUC CRX Series"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Franka Robotics and Research-Oriented Platforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Techman, Doosan, and Emerging Asian Manufacturers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Comparative Platform Evaluation Criteria"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Application Domains & Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automotive Assembly and Final Trim"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Electronics and Precision Assembly"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Logistics, Piece-Picking, and Palletizing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Healthcare and Surgical Assistance Robotics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Food and Beverage Processing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Agriculture and Field Robotics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Laboratory and Life Sciences Automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Testing, Validation & Certification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional Safety Testing per IEC 61508 and IEC 62061"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Biomechanical Impact Testing Protocols"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Collaborative Operation Validation Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pilot Deployment and Phased Rollout Methodologies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Post-Deployment Monitoring and Incident Review"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Economics, Workforce Impact & Change Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost-Benefit Analysis and ROI Modeling for Cobots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Total Cost of Ownership for Collaborative Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Labor Market Impact and Job Redesign"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reskilling and Workforce Transition Programs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "SME Adoption Barriers and Enablers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Change Management for Human-Robot Teams"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Ethics, Law & Policy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ethical Frameworks for Human-Robot Interaction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Liability and Accountability in HRC Incidents"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Privacy in Sensor-Rich Collaborative Environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Labor Rights and Robot Co-Working Conditions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Standards Bodies and Policy Development Processes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Emerging Trends & Future Directions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical AI and the Convergence of Foundation Models with Robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dual-Arm and Bimanual Collaborative Manipulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Soft Robotics and Compliant Material Innovations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "5G and Edge Computing for Low-Latency Collaboration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Brain-Computer Interfaces for Robot Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Generalist Robot Policies and Cross-Task Transfer"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The Future Convergence of Humanoid and Fixed Cobot Markets"
+        }
+      ]
+    }
+  ]
+}

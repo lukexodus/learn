@@ -1,0 +1,759 @@
+{
+  "topic": "Autonomous Mobile Robots (AMRs)",
+  "topic_slug": "autonomous_mobile_robots_amrs",
+  "generated_at": "2026-09-28T04:57:08.176570",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Mobile Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "History and evolution of autonomous mobile robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robot classification and taxonomy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mobile robot applications across industries"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fundamental coordinate frames and reference systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Degrees of freedom and configuration space"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mobile robot design constraints and tradeoffs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Kinematics and Locomotion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Wheeled locomotion architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Differential drive kinematics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ackermann steering kinematics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Omnidirectional and mecanum wheel kinematics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Synchro-drive and tricycle configurations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Legged locomotion fundamentals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tracked and hybrid locomotion systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Forward and inverse kinematic models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nonholonomic constraints"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Wheel slippage and traction modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Dynamics and Actuation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rigid body dynamics for mobile robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Motor types and selection criteria"
+        },
+        {
+          "item_index": 3,
+          "item_title": "DC motor modeling and control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gearbox and transmission design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Motor driver electronics and H-bridges"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Torque, speed, and power tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Battery systems and power budgeting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Thermal and mechanical load considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Sensors for Perception",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Proprioceptive vs exteroceptive sensing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Wheel encoders and odometry sensing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inertial measurement units"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ultrasonic and infrared range sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "2D and 3D LiDAR fundamentals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "RGB and RGB-D cameras"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stereo vision systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "GPS and GNSS positioning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Magnetic and inductive line sensors"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sensor noise characterization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sensor fusion principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "State Estimation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Odometry-based pose estimation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Error propagation in dead reckoning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kalman filter fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Extended Kalman filter for nonlinear systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unscented Kalman filter"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Particle filter methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor fusion architectures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bias estimation and calibration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi-sensor time synchronization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Mapping",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Occupancy grid mapping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Feature-based mapping"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Topological mapping"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Semantic mapping"
+        },
+        {
+          "item_index": 5,
+          "item_title": "3D mapping and point clouds"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Map representation tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Map merging and multi-robot mapping"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dynamic environment mapping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Localization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Markov localization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Monte Carlo localization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Landmark-based localization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scan matching techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Global localization and kidnapped robot problem"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Indoor localization technologies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Outdoor and GNSS-denied localization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Simultaneous Localization and Mapping",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SLAM problem formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "EKF-SLAM"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Graph-based SLAM"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Factor graphs and pose graph optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Particle filter SLAM (FastSLAM)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Visual SLAM"
+        },
+        {
+          "item_index": 7,
+          "item_title": "LiDAR SLAM"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Visual-inertial SLAM"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Loop closure detection"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Multi-robot collaborative SLAM"
+        },
+        {
+          "item_index": 11,
+          "item_title": "SLAM benchmarking and datasets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Path Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Configuration space representation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Graph search algorithms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dijkstra and A* planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "D* and D* Lite for dynamic replanning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sampling-based planning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Rapidly-exploring random trees"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Probabilistic roadmaps"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Potential field methods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Trajectory optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Multi-goal and coverage path planning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hierarchical planning architectures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Motion Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Trajectory tracking control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PID control for mobile robots"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Model predictive control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Feedback linearization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pure pursuit controllers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dynamic window approach"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Timed elastic band local planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Velocity and acceleration profile generation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Smooth path interpolation methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Obstacle Avoidance and Safety",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reactive obstacle avoidance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vector field histogram methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Social force models for pedestrian environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety-rated scanners and standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Emergency stop systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Functional safety architectures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Risk assessment for AMR deployment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Multi-Robot Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fleet management architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Task allocation algorithms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Traffic management and deadlock avoidance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-robot coordination protocols"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Swarm robotics principles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Distributed decision making"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Communication protocols for robot fleets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Software Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robot software design patterns"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robot Operating System fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ROS 2 architecture and DDS middleware"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Node design and message passing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Behavior trees for robot control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Finite state machines in robotics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Real-time operating system considerations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Simulation environments and digital twins"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hardware abstraction layers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Perception and Machine Learning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Object detection for robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Semantic segmentation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deep learning for obstacle classification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reinforcement learning for navigation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Imitation learning approaches"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sim-to-real transfer techniques"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Anomaly detection in sensor streams"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Human-Robot Interaction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Interface design for operators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robot-to-human communication signals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shared workspace safety design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Voice and gesture interaction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Teleoperation systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trust and predictability in robot behavior"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Systems Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hardware-software integration workflows"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Networking and communication infrastructure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Charging and docking systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet dashboards and monitoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Integration with warehouse execution systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integration with enterprise resource planning systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Edge computing and onboard compute selection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Testing and Validation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Unit testing for robotics software"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardware-in-the-loop testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simulation-based validation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Field testing methodologies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Performance benchmarking metrics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Regression testing for navigation stacks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reliability and mean-time-between-failure analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Standards, Regulation, and Ethics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial safety standards for AMRs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Regulatory frameworks by region"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ethical considerations in autonomous systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data privacy in robot sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Liability frameworks for autonomous operation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Industry Applications and Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Warehouse and logistics AMRs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Manufacturing and factory floor AMRs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Last-mile delivery robots"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Agricultural autonomous vehicles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Healthcare and hospital logistics robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cleaning and facility service robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Outdoor and off-road autonomous platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Advanced Topics and Emerging Trends",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Foundation models for robot perception and planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vision-language-action models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Neuromorphic sensing and computing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Legged and dynamic mobility research frontiers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Long-horizon autonomy and lifelong learning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robot fleet cybersecurity"
+        }
+      ]
+    }
+  ]
+}

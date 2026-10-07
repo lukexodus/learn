@@ -1,0 +1,1047 @@
+{
+  "topic": "Agile & Modular Design (Robotics)",
+  "topic_slug": "agile_modular_design_robotics",
+  "generated_at": "2026-09-28T00:21:28.323283",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Robotic System Design Paradigms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining a robotic system across mechanical, electrical, and software layers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Monolithic versus modular design philosophies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Historical evolution of robot architecture design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Overview of design methodologies in robotics engineering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Systems thinking and hierarchical decomposition in robot design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Robot Kinematics and Dynamics Primer",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coordinate frames and homogeneous transformations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forward and inverse kinematics fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Degrees of freedom and workspace analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rigid body dynamics and equations of motion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Relevance of kinematic structure to modular design choices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Sensing, Perception, and Actuation Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Common sensor modalities: encoders, IMUs, force/torque, vision"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Actuator types: electric motors, hydraulic, pneumatic, and soft actuators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensor and actuator selection criteria for modular systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Perception pipeline basics for design context"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Signal conditioning and interfacing considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Control System Architectures for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Centralized versus distributed control architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hierarchical and behavior-based control models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real-time control loop design considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Feedback control fundamentals for robotic actuation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Control architecture implications for modularity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Foundations of Modularity in Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining modularity: coupling, cohesion, and abstraction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Modularity versus integrality in system design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Benefits of modularity: reuse, scalability, maintainability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Costs and risks of over-modularization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modularity in the broader history of engineering design theory"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Modularity Taxonomies and Classification Schemes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Component-sharing versus component-swapping modularity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bus, sectional, and slot modular architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Function-structure mapping in modular systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Platform-based design and product family architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modularity classification applied to robotic systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Interface Design and Contract Specification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of clean interface design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mechanical, electrical, and informational interface types"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Interface contracts and specification documents"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tolerance stacking and interface compatibility"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Managing interface evolution over module generations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Modularity Analysis Methods and Design Trade-offs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Design Structure Matrix (DSM) construction and analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Clustering algorithms for identifying modules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quantifying modularity: metrics and indices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modularity versus performance optimization trade-offs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Decision frameworks for modular versus integral choices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Modular Robot Architecture Classification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Chain-type modular robot architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lattice-type modular robot architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mobile and hybrid modular robot architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Truss and continuum modular structures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Comparative strengths and limitations of each architecture type"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Mechanical Connector and Docking Mechanism Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Passive versus active docking mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Genderless connector design principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Alignment tolerance and self-correcting docking"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Latching, locking, and structural load transfer"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Connector durability and wear considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Homogeneous and Heterogeneous Module Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Homogeneous module design and identical-unit systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Heterogeneous module design and specialized units"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Trade-offs between homogeneity and specialization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Module standardization versus task-specific customization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hybrid homogeneous-heterogeneous system design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Landmark Modular Robot Platforms and Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Chain-based platforms: PolyBot and CKBot"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lattice-based platforms: M-TRAN and ATRON"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hybrid platforms: SMORES and ModRED"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Commercial and industrial modular robot products"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Comparative analysis of design decisions across platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Self-Reconfigurable Robotics Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definitions and taxonomy of self-reconfiguration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reconfiguration mechanisms and actuation strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metamorphic robot concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Self-assembly versus self-reconfiguration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Applications enabled by reconfigurability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Reconfiguration Planning Algorithms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Motion planning for module reconfiguration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Graph-based representations of modular robot states"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Centralized versus distributed reconfiguration planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Locomotion strategies via sequential reconfiguration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Computational complexity of reconfiguration planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Distributed Control for Modular and Swarm Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distributed control architectures for modular robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Local rules producing global behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Consensus and synchronization across modules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fault tolerance through distributed redundancy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Swarm robotics as an extension of modular principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Component-Based Software Engineering for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of component-based software design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Encapsulation and reuse in robotic software components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Publish-subscribe and service-oriented patterns"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dependency injection and configuration management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software modularity mapped to hardware modularity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "ROS and ROS 2 Architecture Deep Dive",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS computation graph: nodes, topics, services, and actions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ROS 2 architectural improvements and DDS middleware"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quality of Service (QoS) policies and real-time behavior"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Package structure and workspace organization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Node lifecycle management and composition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Middleware Alternatives and Selection Criteria",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "YARP architecture and use cases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OROCOS real-time control framework"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MOOS and other robotics middleware options"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Criteria for middleware selection in modular projects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interoperability between middleware ecosystems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Modular Electrical and PCB Design Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modular PCB architecture and daughterboard design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Standardized connector footprints and pinouts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Power regulation and distribution on modular boards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Signal integrity considerations across module boundaries"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Design for manufacturability in modular electronics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Communication Bus Standards and Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CAN bus fundamentals and applications in robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "I2C and SPI for intra-module communication"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EtherCAT and industrial real-time networking"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wireless communication options for modular systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bus arbitration and addressing schemes for scalable modules"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Plug-and-Play Sensor and Actuator Modules",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Self-identifying module concepts and auto-detection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Standardized driver and firmware interfaces"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hot-swappable module design considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Calibration handling for interchangeable modules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Case examples of plug-and-play robotic subsystems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Agile Manifesto, Values, and Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Origins and history of the Agile Manifesto"
+        },
+        {
+          "item_index": 2,
+          "item_title": "The four values and twelve principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agile versus traditional Waterfall development"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Iterative and incremental delivery concepts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Common misconceptions about agile practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Scrum Framework in Depth",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scrum roles: Product Owner, Scrum Master, Development Team"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scrum events: sprint planning, daily standup, review, retrospective"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scrum artifacts: product backlog, sprint backlog, increment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Backlog refinement and prioritization techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Estimation methods: story points and planning poker"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Kanban and Flow-Based Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kanban board design and workflow visualization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Work-in-progress (WIP) limits and flow efficiency"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cumulative flow diagrams and flow metrics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cycle time, lead time, and throughput measurement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Combining Kanban with Scrum (Scrumban)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Extreme Programming and Lean Practices",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "XP engineering practices: pair programming, TDD, refactoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Continuous integration as an XP practice"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lean software development principles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Eliminating waste in development workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Applicability of XP practices beyond pure software contexts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Scaled Agile Frameworks for Larger Organizations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scaled Agile Framework (SAFe) overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Large-Scale Scrum (LeSS) principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Coordinating multiple agile teams on complex robotic systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Program-level planning and release trains"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Choosing a scaling framework for engineering organizations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Adapting Agile for Hardware-Software Co-Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fundamental challenges of agile in physical product development"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Decoupling software iteration speed from hardware iteration speed"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Managing shared backlogs across disciplines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Synchronizing sprint cadences across mechanical, electrical, and software teams"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agile Hardware Development (AHD) framework principles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Hybrid Agile-Stage-Gate Models for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Stage-gate process fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integrating agile sprints within stage-gate milestones"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Managing long-lead-time components within iterative cycles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk-based gating for hardware-intensive projects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Case patterns of hybrid model adoption in robotics companies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Rapid Prototyping and Iterative Fabrication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "3D printing and additive manufacturing for rapid iteration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Laser cutting and subtractive rapid fabrication methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modular prototyping kits and reference hardware platforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Breadboarding and rapid electronics iteration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Minimum Viable Robot (MVR) scoping and definition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Simulation-Driven Development and Digital Twins",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of simulation in accelerating design iteration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physics simulation engines: Gazebo, Webots, MuJoCo, PyBullet"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital twin concepts applied to iterative robot design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sim-to-real transfer challenges and mitigation techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulation as a substitute for early physical prototyping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Model-Based Systems Engineering Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Model-Based Systems Engineering (MBSE) fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SysML and system modeling notations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Linking requirements, models, and modular architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Traceability across mechanical, electrical, and software models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "MBSE support for agile iteration in complex systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Continuous Integration, Deployment, and RoboOps",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CI/CD pipeline design for robotics codebases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Automated build and test infrastructure for robotic software"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fleet-wide software deployment strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "RoboOps: operations practices for deployed robotic systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rollback and versioning strategies for field-deployed robots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Test-Driven Development and Hardware-in-the-Loop Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test-Driven Development (TDD) principles applied to robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Unit testing strategies for robotic software components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hardware-in-the-loop (HIL) test rig design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Software-in-the-loop (SIL) testing approaches"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Continuous regression testing across modular configurations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "System Integration, Fault Isolation, and Diagnostics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Integration testing strategies for multi-module systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fault isolation techniques in modular architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Built-in self-test (BIST) design for modules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Health monitoring and diagnostic data collection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Root cause analysis across module boundaries"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Verification, Validation, and Safety in Modular Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Verification versus validation in systems engineering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Safety case development for modular robotic systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Functional safety standards relevant to robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk assessment for reconfigurable and modular hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Certification challenges posed by modularity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Cross-Functional Teams and Roles in Agile Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Composing cross-functional teams: mechanical, electrical, software, and ME"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Product Owner and Scrum Master roles adapted to hardware contexts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Communication rituals for interdisciplinary agile teams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Managing dependencies between disciplines within a sprint"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distributed and remote collaboration in agile robotics teams"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Standards, Documentation, and Design-for-Modularity Guidelines",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Design-for-modularity heuristics and checklists"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industry standardization efforts: ROS-Industrial and open hardware initiatives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modular Open Systems Approach (MOSA) principles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Interface documentation and API versioning practices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Backward compatibility and module lifecycle management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Requirements, Risk, and Metrics for Agile Robotics Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Requirements elicitation and management in agile robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk identification for hardware-software co-development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Adapted agile metrics: velocity, cycle time, and throughput for hardware"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Budgeting and resourcing iterative hardware development cycles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stakeholder communication and roadmap management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Industry Case Studies and Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modular robotics in manufacturing and warehouse automation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Agile robotics practices in startups and research laboratories"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modularity in space and field robotics for maintainability"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Swarm and collective robotics as applied modularity"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lessons from successful and failed agile robotics initiatives"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Advanced Topics and Emerging Directions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AI and machine learning integration in modular robotic systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Self-assembling and self-healing modular architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Open-source hardware and software ecosystems for robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital-twin-driven continuous development pipelines"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Research frontiers in reconfigurable and modular robotics"
+        }
+      ]
+    }
+  ]
+}

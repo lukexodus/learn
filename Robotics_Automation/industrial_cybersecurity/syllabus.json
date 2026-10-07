@@ -1,0 +1,791 @@
+{
+  "topic": "Industrial Cybersecurity",
+  "topic_slug": "industrial_cybersecurity",
+  "generated_at": "2026-09-28T04:50:09.660240",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Industrial Cybersecurity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Operational technology versus information technology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "History and evolution of industrial control systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Critical infrastructure sectors overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IT and OT convergence"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Key terminology and acronyms in ICS and OT"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Why availability and safety outweigh confidentiality in OT"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Industrial Control System Components",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Programmable Logic Controllers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Remote Terminal Units"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed Control Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supervisory Control and Data Acquisition systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human Machine Interfaces"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensors, actuators, and field instrumentation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Engineering workstations and data historians"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safety Instrumented Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Industrial Network Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purdue Enterprise Reference Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISA-95 architecture model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network levels from enterprise to field devices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Zones and conduits concept"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industrial demilitarized zone design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Remote site and wireless network architecture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Industrial Communication Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modbus RTU and Modbus TCP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DNP3"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EtherNet/IP and the Common Industrial Protocol"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PROFINET and PROFIBUS"
+        },
+        {
+          "item_index": 5,
+          "item_title": "OPC and OPC UA"
+        },
+        {
+          "item_index": 6,
+          "item_title": "IEC 61850 for substation automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "HART and fieldbus protocols"
+        },
+        {
+          "item_index": 8,
+          "item_title": "BACnet for building automation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Insecure by design protocol weaknesses"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Secure Protocols and Cryptography for OT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DNP3 Secure Authentication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OPC UA security model and certificates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "TLS and VPN use in industrial networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Public key infrastructure for OT devices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Network layer encryption with MACsec"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Key management on resource constrained devices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "ICS Threat Landscape",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Threat actor categories and motivations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nation state and APT campaigns against critical infrastructure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ransomware impacts on OT operations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Insider threats in industrial environments"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supply chain and third party attack vectors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Exploitation of internet exposed OT devices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "ICS Malware Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Stuxnet and centrifuge sabotage"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Havex and ICS reconnaissance campaigns"
+        },
+        {
+          "item_index": 3,
+          "item_title": "BlackEnergy2 and the Ukraine grid attacks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industroyer and CrashOverride"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Triton and Trisis safety system manipulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industroyer2"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pipedream and Incontroller"
+        },
+        {
+          "item_index": 8,
+          "item_title": "FrostyGoop and Fuxnet"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "ICS Attack Frameworks and Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The ICS Cyber Kill Chain"
+        },
+        {
+          "item_index": 2,
+          "item_title": "MITRE ATT&CK for ICS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Diamond Model applied to OT intrusions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mapping adversary progression to the Purdue model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Consequence based attack path analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Standards, Regulations, and Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 62443 series overview and structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "NIST SP 800-82 Guide to ICS Security"
+        },
+        {
+          "item_index": 3,
+          "item_title": "NIST Cybersecurity Framework in OT contexts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "NERC CIP standards for the electric sector"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ISO/IEC 27001 alignment with OT"
+        },
+        {
+          "item_index": 6,
+          "item_title": "The EU NIS2 Directive"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The EU Cyber Resilience Act"
+        },
+        {
+          "item_index": 8,
+          "item_title": "TSA pipeline and rail security directives"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "IEC 62443 In Depth",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 62443-2-1 security program requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 62443-2-4 service provider requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEC 62443-3-2 risk assessment and system partitioning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IEC 62443-3-3 system security requirements and security levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IEC 62443-4-1 secure product development lifecycle"
+        },
+        {
+          "item_index": 6,
+          "item_title": "IEC 62443-4-2 component technical security requirements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Security levels, maturity levels, and security protection ratings"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Risk Assessment and Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Asset inventory and discovery methodologies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Qualitative and quantitative risk assessment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Threat modeling for industrial systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Business impact analysis for OT processes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Consequence driven cyber informed engineering"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vulnerability scoring adapted for OT"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Third party and vendor risk assessment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Network Segmentation and Defense in Depth",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Implementing zones and conduits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Firewall design for control networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial demilitarized zones in practice"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Unidirectional gateways and data diodes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Micro-segmentation in OT networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Secure remote access architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Jump hosts and engineering access control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Zero Trust and Secure by Design for OT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Zero trust principles applied to OT"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Limits of zero trust for safety critical functions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cyber informed engineering principles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Engineering based and inherently secure controls"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Secure by design product development"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fail-safe and fail-secure design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Identity and Access Management for OT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role-based access control in industrial systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Privileged access management for engineering workstations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi-factor authentication in legacy environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vendor and third party remote access governance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Physical access control integration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Credential hygiene on embedded devices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Vulnerability and Patch Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Passive versus active OT asset discovery"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Monitoring CISA ICS advisories and alerts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The OT:ICEFALL research and insecure by design findings"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Patch management in continuous operation environments"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Compensating controls for unpatchable systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Configuration and change management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Legacy and end of life system risk handling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Security Monitoring and Threat Detection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Passive network monitoring for OT traffic"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ICS aware intrusion detection systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Behavioral baselining and anomaly detection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "SIEM integration with OT log sources"
+        },
+        {
+          "item_index": 5,
+          "item_title": "OT specific threat intelligence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deception technology and OT honeypots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Closing the visibility gap across the IT and OT boundary"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Incident Response and Recovery",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ICS incident response planning and playbooks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Defining roles and authority across OT, IT, and engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital forensics on embedded and legacy devices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Evidence preservation without disrupting operations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safe shutdown and failover procedures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Business continuity and disaster recovery for OT"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tabletop exercises and OT specific drills"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Safety and Security Convergence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional safety and cybersecurity overlap"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 61511 and Safety Instrumented Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Integrity Levels and cyber risk"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cyber-physical consequence analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The Triton attack on safety controllers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "ICS Penetration Testing and Red Teaming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Safety considerations for testing live environments"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ICS specific penetration testing methodology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Testing in lab and digital twin environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Purple teaming across IT and OT boundaries"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reporting and remediation prioritization for OT findings"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Sector-Specific Industrial Cybersecurity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Electric power generation, transmission, and distribution"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Oil and gas upstream, midstream, and downstream"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Water and wastewater treatment systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Manufacturing and discrete process industries"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transportation, rail, and maritime systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Building automation and smart facilities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pharmaceutical and food and beverage production"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "IIoT, Cloud, and Emerging Technology Security",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial Internet of Things architecture and risk"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cloud connectivity for historian and analytics data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Edge computing security in industrial settings"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital twin and simulation security"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Private wireless and 5G in industrial environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "AI and machine learning applications in OT defense"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Autonomous and AI driven threats to industrial systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Governance, Risk, and Compliance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Building an OT cybersecurity governance program"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Policy and procedure development for OT"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Security awareness training for operations staff"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Maturity models and OT security metrics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Compliance auditing across ICS standards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cyber incident disclosure and regulatory reporting obligations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cyber insurance considerations for OT risk"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Executive and board level OT risk communication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Hands-On Labs and Practical Skills",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Building a home ICS test lab"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ICS simulation platforms and virtual PLCs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Packet analysis of industrial protocols"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Configuring and validating network segmentation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulated ICS incident response exercises"
+        },
+        {
+          "item_index": 6,
+          "item_title": "ICS focused capture the flag challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Career Development and Certification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial cybersecurity career roles and paths"
+        },
+        {
+          "item_index": 2,
+          "item_title": "GIAC GICSP and GRID certifications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISA and IEC 62443 Cybersecurity Certificate Program"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CISSP and CISM with an OT specialization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building a professional portfolio"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Professional communities and industry conferences"
+        }
+      ]
+    }
+  ]
+}

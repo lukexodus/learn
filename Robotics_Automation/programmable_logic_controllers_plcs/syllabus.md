@@ -1,236 +1,340 @@
 ## Table of Contents: Programmable Logic Controllers (PLCs)
 
-### Introduction to Industrial Automation and PLCs
+### Foundations and History of Industrial Automation
 
-- History and Evolution of Programmable Logic Controllers
-- Relay Logic Systems and Their Limitations
-- PLC vs PC-Based Control vs Distributed Control Systems
-- PLC vs PAC (Programmable Automation Controller)
-- Major PLC Manufacturers and Platform Ecosystems
-- Industries and Applications Using PLCs
-- Regulatory Bodies and Industry Standards Overview
+- Relay logic and hard-wired control panels
+- Origins of the PLC and the Modicon 084
+- Evolution from relay ladder logic to modern PLCs
+- PLCs versus PACs, DCS, and embedded controllers
+- The automation pyramid and levels of control
+- Industries and applications of PLCs
+- Overview of major PLC manufacturers
+- Advantages of programmable control over hard-wired logic
 
 ### PLC Hardware Architecture
 
-- Central Processing Unit (CPU) Fundamentals
-- Power Supply Units and Sizing
-- Modular, Compact, and Rack-Based PLC Designs
-- Digital and Analog Input Modules
-- Digital, Analog, Relay, and Transistor Output Modules
-- Communication and Expansion Modules
-- Memory Types and Organization
-- Backplanes and Chassis Configuration
+- Central processing unit fundamentals
+- Power supply sizing and selection
+- Chassis, racks, and backplanes
+- Modular, compact, and integrated PLC form factors
+- Discrete input and output modules
+- Analog input and output modules
+- Special function and intelligent I/O modules
+- Memory types and memory organization
+- The scan cycle and program execution order
 
-### PLC Scan Cycle and Processing
+### Electrical and Wiring Fundamentals for PLCs
 
-- The PLC Scan Cycle Explained
-- Input Scan, Program Execution, and Output Scan Phases
-- Scan Time and Its Impact on Control Performance
-- Watchdog Timers and Fault Detection
-- Interrupts and Immediate I/O Updates
-- Synchronous vs Asynchronous Execution Models
+- Sourcing versus sinking I/O wiring
+- AC versus DC input and output circuits
+- Wiring discrete input and output devices
+- Wiring analog sensors and 4-20mA current loops
+- Grounding, shielding, and electrical noise immunity
+- Control panel layout and enclosure design
+- Wire numbering and panel documentation standards
+- Electrical safety standards for control systems
 
 ### Number Systems and Data Representation
 
-- Binary Number System Fundamentals
-- Octal and Hexadecimal Number Systems
-- Binary Coded Decimal (BCD)
-- Boolean Logic and Truth Tables
-- Bit, Byte, Word, and Double Word Data Types
-- Integer, Floating Point, and String Data Types
-- Signed vs Unsigned Number Representation
+- Binary, octal, and hexadecimal number systems
+- Binary coded decimal
+- Signed integers and two's complement representation
+- Floating-point real number representation
+- Boolean logic and truth tables
+- PLC data types: BOOL, INT, DINT, REAL, STRING
+- Arrays, structures, and user-defined data types
 
-### IEC 61131-3 Programming Languages
+### IEC 61131-3 Programming Languages Overview
 
-- Overview of the IEC 61131-3 Standard
-- Ladder Diagram (LD) Language
-- Function Block Diagram (FBD) Language
-- Structured Text (ST) Language
-- Instruction List (IL) Language
-- Sequential Function Chart (SFC) Language
+- History and purpose of the IEC 61131-3 standard
+- The five standard programming languages
+- Program organization units: programs, functions, function blocks
+- Variable declarations, scope, and naming
+- Choosing a language for the task at hand
+- Portability and vendor implementation differences
 
-### Ladder Logic Fundamentals
+### Ladder Logic Programming
 
-- Contacts, Coils, and Basic Rungs
-- Normally Open and Normally Closed Logic
-- Series and Parallel Rung Logic
-- Latching and Unlatching (Set/Reset) Instructions
-- On-Delay, Off-Delay, and Retentive Timers
-- Up, Down, and Up/Down Counters
-- Comparison Instructions
-- Math and Arithmetic Instructions
+- Ladder diagram fundamentals: rails, rungs, contacts, coils
+- Normally open and normally closed contacts
+- Output coils, latches, and unlatches
+- Series and parallel logic branches
+- Rung ordering and scan sequence effects
+- Boolean logic implementation in ladder diagrams
+- Rising-edge and falling-edge detection instructions
+- Internal memory bits and flags
+- Common ladder logic pitfalls and best practices
 
-### Intermediate and Advanced Ladder Logic
+### Function Block Diagram Programming
 
-- Data Move and Copy Instructions
-- Jump, Label, and Subroutine Instructions
-- Master Control Relay Instructions
-- Indirect and Indexed Addressing
-- Arrays and User-Defined Data Structures
-- Bit Shift and Sequencer Instructions
-- Modular Program Organization Units
+- Function block diagram fundamentals
+- Standard function blocks for logic, timing, and counting
+- Creating and instantiating custom function blocks
+- Signal flow and connection rules
+- Combining function block diagrams with other languages
+- Function block diagram use cases in process control
 
-### Structured Text and Function Block Programming
+### Structured Text Programming
 
-- Structured Text Syntax and Control Structures
-- Loops and Conditional Statements in Structured Text
-- Creating and Using User-Defined Function Blocks
-- Encapsulation and Reusable Code Design
-- Sequential Function Chart Design Patterns
-- State Machine Programming Techniques
+- Structured text syntax fundamentals
+- Expressions, operators, and assignment statements
+- Conditional statements: IF and CASE
+- Loop constructs: FOR, WHILE, and REPEAT
+- Structured text for complex math and data processing
+- Calling functions and function blocks from structured text
+- Structured text coding standards and readability
 
-### Input/Output (I/O) Systems and Wiring
+### Instruction List and Sequential Function Chart Programming
 
-- Discrete I/O Wiring Fundamentals
-- Sourcing vs Sinking Configurations
-- Analog Signal Types and Scaling
-- Distributed I/O and Remote I/O Racks
-- Intrinsically Safe I/O for Hazardous Locations
-- I/O Addressing Conventions
-- Signal Conditioning and Isolation
+- Instruction list and statement list fundamentals
+- Stack-based execution and IL operators
+- Sequential function chart steps, transitions, and actions
+- Grafcet notation and origins
+- Parallel and alternative branching in sequential function charts
+- Using sequential function charts for batch and sequential processes
+- Converting between sequential function charts and other languages
 
-### Sensors and Field Devices
+### Timers, Counters, and Sequencing
 
-- Inductive and Capacitive Proximity Sensors
-- Photoelectric Sensors and Configurations
-- Limit Switches and Mechanical Sensors
-- Pressure, Temperature, Flow, and Level Sensors
-- Incremental and Absolute Encoders
-- Basic Machine Vision Sensor Integration
-- Sensor Selection Criteria
+- On-delay and off-delay timers
+- Retentive and accumulating timers
+- Up-counters, down-counters, and up/down counters
+- Cascading timers and counters
+- One-shot and pulse logic
+- Sequencer instructions and state machine design
+- Practical timing and counting applications
 
-### Motor Control and Drives
+### Data Handling and Math Instructions
 
-- Motor Starters, Contactors, and Overloads
-- Variable Frequency Drive Fundamentals
-- Integrating Variable Frequency Drives with PLCs
-- Servo Motor Control Basics
-- Stepper Motor Control Basics
-- Soft Starters and Motor Protection
+- Move, copy, and data transfer instructions
+- Arithmetic instructions: add, subtract, multiply, divide
+- Comparison instructions
+- Logical and bitwise instructions
+- Data conversion instructions
+- Array and table manipulation
+- Shift registers and FIFO/LIFO stacks
+- String handling instructions
 
-### Industrial Networking and Communication Protocols
+### Program Control and Structuring
 
-- Serial Communication Using RS-232 and RS-485
+- Jump and label instructions
+- Subroutines and subroutine calls
+- Master control relay instructions
+- Program organization: main routines, subroutines, and tasks
+- Structured programming principles for PLC applications
+- Modular and reusable code design
+- User-defined function blocks and add-on instructions
+- Program documentation and commenting standards
+
+### Analog I/O and Signal Processing
+
+- Analog signal fundamentals: voltage and current loops
+- Analog-to-digital and digital-to-analog conversion
+- Scaling raw values to engineering units
+- Signal filtering and noise reduction
+- Resolution, accuracy, and calibration
+- Thermocouple and RTD temperature inputs
+- Analog output control of actuators
+
+### Process Control and PID
+
+- Open-loop versus closed-loop control
+- Proportional, integral, and derivative control theory
+- PID tuning methods
+- PID instructions across PLC platforms
+- Cascade, ratio, and feedforward control
+- Anti-windup and bumpless transfer
+- On/off bang-bang control
+- Practical process control case studies
+
+### Sensors, Actuators, and Field Devices
+
+- Discrete sensors: limit switches and proximity sensors
+- Sensing technologies: inductive, capacitive, ultrasonic, and optical
+- Encoders and position feedback devices
+- Pressure, temperature, level, and flow sensors
+- Solenoid valves and pneumatic actuators
+- Hydraulic actuators and control
+- Relays, contactors, and solid-state relays
+- Selecting and specifying field devices
+
+### Motor Control Fundamentals
+
+- Three-phase induction motor theory
+- Manual, magnetic, and reduced-voltage motor starters
+- Overload protection and motor circuit sizing
+- Start-stop, jog, and forward-reverse control circuits
+- Interlocking and safety in motor control circuits
+- Soft starters
+- Motor control center organization
+
+### Variable Frequency Drives and Servo Control
+
+- Variable frequency drive operating principles
+- VFD parameter configuration
+- PLC-to-VFD communication and control
+- Dynamic and regenerative braking methods
+- Servo motor and drive fundamentals
+- Motion control instructions and motion profiles
+- Closed-loop positioning and feedback
+- Electronic gearing and cam profiles
+
+### PLC Communication Protocols
+
+- Serial communication fundamentals: RS-232, RS-422, RS-485
 - Modbus RTU and Modbus TCP
-- EtherNet/IP Fundamentals
-- PROFIBUS and PROFINET
+- Profibus DP and Profibus PA
+- Profinet
+- EtherNet/IP and the Common Industrial Protocol
 - DeviceNet and ControlNet
-- OPC DA and OPC UA
-- Industrial Ethernet Topologies and Switches
+- CANopen
+- Selecting a communication protocol for an application
 
-### Human-Machine Interfaces (HMI)
+### Industrial Networking and Ethernet
 
-- HMI Hardware Types and Selection
-- HMI Software and Screen Design Principles
-- Tag Database Configuration
-- Alarming and Event Logging
-- Trending and Historical Data Display
-- HMI to PLC Communication Setup
-- User Access Levels and HMI Security
+- Industrial Ethernet fundamentals
+- Network topologies: star, ring, and daisy chain
+- Managed versus unmanaged industrial switches
+- VLANs and network segmentation
+- Time-Sensitive Networking
+- Ring redundancy and media redundancy protocols
+- Wireless industrial communication
+- Industrial network troubleshooting tools
 
-### SCADA Systems Integration
+### HMI Design and Integration
 
-- SCADA Architecture Fundamentals
-- PLC to SCADA Data Exchange
-- Remote Terminal Units vs PLCs
-- Telemetry and Remote Monitoring
-- Historian Systems and Data Logging
-- Redundancy and Failover in SCADA Systems
+- HMI hardware types: panel-mount, industrial PC, and mobile
+- HMI software and tag database configuration
+- Screen navigation and hierarchy design
+- Alarming and event logging
+- Trending and historical data display
+- High-performance HMI design principles
+- User access levels and HMI security
+- PLC-to-HMI communication configuration
 
-### Process Control Concepts
+### SCADA Systems
 
-- Open-Loop vs Closed-Loop Control
-- PID Control Theory Fundamentals
-- PID Tuning Methods in PLCs
-- Cascade and Ratio Control
-- Feedforward Control Strategies
-- Introduction to Batch Process Control
+- SCADA architecture and components
+- Master terminal units and remote terminal units
+- SCADA versus DCS versus PLC-based control
+- Historian databases and data logging
+- Alarm management in SCADA systems
+- Redundancy and failover in SCADA architectures
+- SCADA in utilities and remote monitoring
+- Common SCADA software platforms
 
-### Safety Systems and Functional Safety
+### Functional Safety and Safety PLCs
 
-- Safety PLCs and Safety-Rated I/O
-- Emergency Stop Circuit Design
-- Safety Relays and Light Curtains
+- Functional safety concepts and terminology
+- Risk assessment and hazard analysis
+- IEC 61508 and the safety lifecycle
+- IEC 62061 and ISO 13849 for machinery safety
 - Safety Integrity Levels and Performance Levels
-- IEC 61508 and IEC 62061 Overview
-- Lockout/Tagout (LOTO) Integration with Control Systems
-- Risk Assessment for Machine Safety
+- Safety PLCs and safety-rated I/O
+- Safety instrumented systems and IEC 61511
+- Emergency stop circuits and safety relays
+- Light curtains, safety mats, and interlocks
 
-### PLC Programming Software Platforms
+### Industrial Control System Cybersecurity
 
-- Siemens TIA Portal and STEP 7
-- Rockwell Automation Studio 5000 and RSLogix
-- Schneider Electric EcoStruxure and Unity Pro
-- Mitsubishi GX Works
-- Omron Sysmac Studio
-- CODESYS and Vendor-Neutral Platforms
+- OT versus IT security fundamentals
+- The Purdue Model for industrial networks
+- IEC 62443 standard overview
+- Network segmentation, zones, and conduits
+- Firewalls, DMZs, and secure remote access
+- PLC-specific vulnerabilities and hardening
+- Patch management in OT environments
+- Incident response for industrial control systems
 
-### Project Development Workflow
+### Siemens PLC Platform
 
-- Interpreting P&IDs and Electrical Schematics
-- Developing I/O Lists and Tag Naming Conventions
-- Functional Specification Writing
-- Modular Program Structuring and Design Patterns
-- Version Control for PLC Programs
-- Documentation Standards and Deliverables
+- Siemens SIMATIC product family overview
+- The TIA Portal software environment
+- S7-1200 and S7-1500 hardware and programming
+- Siemens data blocks and memory areas
+- PLCSIM simulation
+- Siemens communication: Profinet and the S7 protocol
+- Migrating legacy S5 and S7-300/400 programs
 
-### Installation and Commissioning
+### Rockwell Automation PLC Platform
 
-- Control Panel Layout and Wiring Standards
-- Grounding, Bonding, and Shielding Practices
-- Electrical Noise and EMI Mitigation
-- Pre-Commissioning Checks and I/O Verification
-- Loop Checking and Point-to-Point Testing
-- Startup Sequencing and System Handover
+- Allen-Bradley product family overview
+- Studio 5000 and RSLogix software environments
+- ControlLogix, CompactLogix, and MicroLogix hardware
+- Tag-based programming and controller organization
+- Add-On Instructions
+- EtherNet/IP configuration in Studio 5000
+- FactoryTalk View HMI integration
 
-### Troubleshooting and Maintenance
+### Other Major PLC Platforms
 
-- Diagnostic Tools and Status Indicators
-- Systematic Fault-Finding Methodology
-- Using Force and Override Functions Safely
-- Firmware Updates and Version Management
-- Preventive Maintenance Practices
-- Common Failure Modes and Root Cause Analysis
+- Mitsubishi Electric FX and iQ-R series
+- Omron CP and NX series with Sysmac Studio
+- Schneider Electric Modicon and EcoStruxure
+- ABB AC500 series
+- CODESYS as a vendor-independent runtime
+- Comparing platform ecosystems and selection criteria
 
-### Industrial Control System Security
+### Programming Best Practices and Software Engineering
 
-- ICS Security Fundamentals
-- Network Segmentation and DMZ Design
-- Access Control and Authentication for PLCs
-- Firmware and Patch Management
-- IEC 62443 Overview
-- Common ICS Vulnerabilities and Attack Vectors
-- Incident Response Planning for Control Systems
+- Naming conventions and tag organization
+- Version control for PLC programs
+- Code review and peer review practices
+- Simulation and offline testing
+- Commissioning and startup procedures
+- Documentation standards: P&IDs, I/O lists, and wiring diagrams
+- Change management on live systems
+- Backup and disaster recovery for PLC programs
 
-### Industry 4.0 and IIoT Integration
+### Troubleshooting and Diagnostics
 
-- Role of PLCs in the Industrial Internet of Things
-- Edge Computing in Industrial Automation
-- MQTT and Industrial Data Streaming Protocols
-- Cloud Connectivity for Industrial Data
-- Digital Twins in Automation Systems
-- Predictive Maintenance Using PLC Data
+- Systematic troubleshooting methodology
+- Using status indicators and diagnostic displays
+- Force and override functions and their risks
+- Fault codes and error handling
+- Online monitoring and cross-reference tools
+- Common hardware failure modes
+- Common wiring and grounding faults
+- Preventive and predictive maintenance for PLC systems
 
-### Motion Control and Robotics Integration
+### Batch Processing and Sequential Control
 
-- Motion Control Instructions and Profiles
-- Coordinated Multi-Axis Motion Control
-- Integrating Industrial Robots with PLCs
-- Machine Vision System Integration
-- Synchronizing Motion and Discrete Logic
+- The ISA-88 batch control standard
+- Recipe management
+- Phase logic and state models
+- Interlocks and permissives
+- Alarm rationalization
+- Sequential operation of multi-step processes
+- Batch reporting and genealogy
 
-### Industry-Specific PLC Applications
+### Industry 4.0, IIoT, and Emerging Technologies
 
-- Manufacturing and Packaging Automation
-- Oil, Gas, and Petrochemical Applications
-- Water and Wastewater Treatment Systems
-- Food and Beverage Processing Automation
-- Building Automation and HVAC Control
+- The Industrial Internet of Things
+- OPC UA architecture and information modeling
+- MQTT and Sparkplug B for IIoT messaging
+- Edge computing and edge-capable PLCs
+- Digital twins in automation
+- Cloud connectivity for industrial data
+- Predictive maintenance using PLC-generated data
+- Artificial intelligence and machine learning at the edge
+- Soft PLCs and virtualized control
 
-### Simulation, Virtual Commissioning, and Career Development
+### Robotics and Advanced Automation Integration
 
-- PLC Simulation Software and Emulators
-- Digital Twin-Based Virtual Commissioning
-- Hardware-in-the-Loop Testing
-- Industry Certifications and Credentialing
-- Continuing Education and Career Pathways in Automation
+- PLC-to-robot controller communication
+- Coordinating robots and PLCs in a work cell
+- Machine vision system integration
+- Machine safety in robotic work cells
+- Conveyor tracking and pick-and-place applications
+- Collaborative robots in PLC-controlled cells
+- Robot cell layout and cycle time optimization
+
+### Project Lifecycle, Career, and Certification
+
+- The automation project lifecycle from specification to commissioning
+- Reading and creating P&IDs and electrical schematics
+- Cost estimation and system specification
+- Vendor and platform selection criteria
+- Professional certifications in industrial automation
+- Career paths in industrial automation
+- Continuing education and staying current with automation technology

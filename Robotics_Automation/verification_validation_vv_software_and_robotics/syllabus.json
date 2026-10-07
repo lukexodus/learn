@@ -1,0 +1,1223 @@
+{
+  "topic": "Verification & Validation (V&V) (Software and Robotics)",
+  "topic_slug": "verification_validation_vv_software_and_robotics",
+  "generated_at": "2026-09-27T22:55:11.350937",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations and Terminology of Verification and Validation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definitions of Verification versus Validation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Historical Origins of V&V in Systems Engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Cost of Defects and the Economic Case for V&V"
+        },
+        {
+          "item_index": 4,
+          "item_title": "V&V versus Quality Assurance versus Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Static versus Dynamic Verification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Objective Evidence and Traceability Concepts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Verification and Validation Across the System Lifecycle"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Key Roles: Developer, Independent V&V, and Quality Assurance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "V&V Standards and Process Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEEE 1012 Standard for System, Software, and Hardware V&V"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO/IEC/IEEE 29119 Software Testing Standard"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEEE 829 and Test Documentation Standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Independent Verification and Validation (IV&V) Principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Integrity Levels and Rigor Allocation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "NASA and Defense V&V Guidance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capability Maturity Models and V&V Process Assessment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "International and Domain-Specific V&V Standards Landscape"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "V&V Across the Software Development Lifecycle",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The V-Model of Development and Verification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Waterfall Lifecycle V&V Activities"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agile and Iterative Development V&V Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "DevOps, DevSecOps, and Continuous V&V"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Spiral and Incremental Lifecycle Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Requirements-Phase Verification Activities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Design-Phase Verification Activities"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Maintenance-Phase and Regression V&V"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Requirements Engineering for V&V",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Requirements Elicitation and Specification Quality"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functional versus Non-Functional Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Requirements Testability and Ambiguity Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Requirements Traceability Matrices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Formal and Semi-Formal Requirements Notations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Requirements-Based Test Case Derivation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Requirements Validation with Stakeholders"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Managing Requirements Change and Volatility"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Static Verification Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Code Reviews, Walkthroughs, and Inspections"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Static Code Analysis Tools and Techniques"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Control Flow and Data Flow Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cyclomatic Complexity and Code Metrics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coding Standards and MISRA Compliance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Symbolic Execution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Abstract Interpretation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Static Analysis for Concurrency and Memory Safety"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Software Testing Fundamentals and Test Design Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Black-Box versus White-Box versus Gray-Box Testing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Equivalence Partitioning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Boundary Value Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Decision Table and Cause-Effect Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "State Transition Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Combinatorial and Pairwise Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mutation Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Property-Based and Model-Based Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Software Testing Levels and Types",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Unit Testing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integration Testing Strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "System Testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Acceptance Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Regression Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Performance, Load, and Stress Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Security Testing Fundamentals"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fuzz Testing and Fault Injection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Test Management, Planning, and Metrics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test Strategy and Test Plan Development"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk-Based Test Prioritization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Test Case Design and Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Test Environment and Test Data Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coverage Criteria: Statement, Branch, Path, and MC/DC"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Defect Tracking and Root Cause Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Test Metrics and Exit Criteria"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Test Process Improvement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Test Automation and Continuous Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test Automation Frameworks and Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Continuous Integration and Continuous Testing Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ROS and ROS2 Testing Frameworks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Automated Regression Suites"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Test Oracles and Result Verification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Flaky Test Detection and Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automated Static and Dynamic Analysis in CI"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Build and Release Verification Gates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Formal Methods and Mathematical Verification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Formal Specification Languages (Z, VDM, B-Method)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Design by Contract and Hoare Logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Temporal Logic (LTL, CTL, MTL)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "SAT and SMT Solving Foundations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Refinement and Stepwise Formal Development"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Formal Methods Adoption Challenges and Scalability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lightweight versus Heavyweight Formal Methods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Formal Methods in Safety-Critical Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Model Checking and Theorem Proving",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of Model Checking"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model Checking Tools (SPIN, NuSMV, UPPAAL)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Theorem Proving Tools (Coq, Isabelle/HOL, PVS)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hybrid Systems and Timed Automata Verification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "State Space Explosion and Abstraction Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bounded Model Checking"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Compositional Verification"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Model Checking Robot Control Software"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Software Reliability, Safety Analysis, and Hazard Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Failure Mode and Effects Analysis (FMEA)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fault Tree Analysis (FTA)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hazard and Operability Study (HAZOP)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "System-Theoretic Process Analysis (STPA) and STAMP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Common Cause Failure Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reliability Growth Modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Redundancy and Fault-Tolerant Design Verification"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safety Requirements Allocation and Safety Integrity Levels"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Safety Cases and Assurance Arguments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structure and Purpose of a Safety Case"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Goal Structuring Notation (GSN)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Claims, Arguments, and Evidence (CAE) Notation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Assurance Case Patterns and Anti-Patterns"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Confidence and Defeater Analysis in Assurance Cases"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Assurance 2.0 and Evidence-Centered Approaches"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety Case Maintenance Across the Lifecycle"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Independent Assessment of Safety Cases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Functional Safety and Certification Standards",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 61508 Functional Safety Framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO 26262 for Automotive Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "DO-178C and Airborne Software Certification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "DO-254 for Airborne Electronic Hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ARP4754A/B and System-Level Development Assurance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "DO-330, DO-331, DO-332, and DO-333 Supplements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Development Assurance Levels and Software Levels"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Medical Device Software V&V (IEC 62304)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Introduction to Robotic Systems Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robot Hardware Components and Sensor Suites"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Actuators and Motion Control Basics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Control Architectures: Deliberative, Reactive, and Hybrid"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Perception-Action Loop Fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Kinematics and Dynamics Relevant to V&V"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robot Vocabulary and Classification (ISO 8373)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Distributed and Networked Robot Architectures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Real-Time Operating Systems for Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Robot Middleware and Software Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robot Operating System (ROS) and ROS2 Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nodes, Topics, Services, and Actions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Quality of Service in Distributed Robot Middleware"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Model-Based Robotics Software Frameworks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Behavior Trees and Finite State Machines for Robot Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Middleware Verification Challenges"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Software Component Reuse and Certification Implications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Versioning and Compatibility Across Middleware Releases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "V&V Challenges Unique to Robotic and Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical Embodiment and Real-World Uncertainty"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sensor Noise, Calibration, and Validation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Actuator Wear and Degradation Over Time"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Real-Time and Timing Constraint Verification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Concurrency and Distributed Execution Verification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Environmental Variability and Unstructured Settings"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Emergent Behavior in Complex Robotic Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Combining Continuous and Discrete System Verification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Simulation-Based Verification and Validation for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of Simulation in the V&V Process"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Gazebo and Open-Source Physics Simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "NVIDIA Isaac Sim and Omniverse-Based Simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CARLA, AirSim, and Domain-Specific Simulators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Twin Concepts for Ongoing Validation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Domain Randomization and Synthetic Data Generation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The Simulation-to-Reality Gap"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Monte Carlo and Scenario-Based Simulation Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Model-in-the-Loop, Software-in-the-Loop, and Hardware-in-the-Loop Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Model-in-the-Loop (MIL) Testing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Software-in-the-Loop (SIL) Testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Processor-in-the-Loop (PIL) Testing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardware-in-the-Loop (HIL) Test Rig Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sensor and Actuator Emulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vehicle-in-the-Loop and Robot-in-the-Loop Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fault Injection in HIL Environments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transitioning from Simulation to Physical Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Field Testing, Physical Validation, and Data Collection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Test Track and Controlled Environment Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Field Trial Planning and Execution"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Telemetry, Data Logging, and Instrumentation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Edge Case and Long-Tail Scenario Identification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Environmental and Endurance Stress Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Post-Incident Investigation and Root Cause Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data-Driven Validation from Fleet Operations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ethical and Safety Protocols for Physical Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Robot and Machinery Safety Standards",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO 12100 Risk Assessment for Machinery"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO 10218-1 and ISO 10218-2 Industrial Robot Safety"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISO/TS 15066 Collaborative Robot Requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO 13482 Personal Care Robot Safety"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Power and Force Limiting and Speed and Separation Monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Assessment and Reduction Methodology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "End-Effector and Tooling Safety (ISO/TR 20218)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regional and Industry-Specific Robot Safety Regulations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Verification and Validation of Autonomous Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Levels of Autonomy and Rigor Allocation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Operational Design Domain (ODD) Definition and Testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scenario Catalogs and Scenario-Based Validation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Edge Case and Corner Case Generation Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Responsibility-Sensitive Safety and Formal Driving Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Assurance Cases for Autonomous Products (UL 4600)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ISO/TR 4804 Safety and Cybersecurity for Automated Driving"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi-Layered Defense-in-Depth Validation Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Safety of the Intended Functionality and Autonomy Safety Cases",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO 21448 Safety of the Intended Functionality (SOTIF)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Functional Insufficiencies versus Systematic Failures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Triggering Conditions and Performance Limitations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Known-Unsafe, Known-Safe, and Unknown Scenario Spaces"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Perception System Validation Under SOTIF"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Combining ISO 26262 and ISO 21448 Analyses"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ISO/PAS 8800 Safety and Artificial Intelligence for Vehicles"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Continuous Field Monitoring and SOTIF Argument Updates"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Verification and Validation of Machine Learning Components",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Unique V&V Challenges for Data-Driven Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Training, Validation, and Test Data Quality"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dataset Bias, Coverage, and Distributional Shift"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cross-Validation and Statistical Evaluation Techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Adversarial Testing and Adversarial Example Generation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Out-of-Distribution and Novelty Detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Uncertainty Quantification for Perception and Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ISO/IEC TR 24029 Neural Network Robustness Assessment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Formal Verification of Neural Networks and Learning-Enabled Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Specification of Properties for Neural Network Verification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SMT-Based Verification (Reluplex, Marabou)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Abstract Interpretation for Neural Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mixed-Integer Linear Programming Approaches"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bound Propagation and Certified Robustness Training"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Verifying Neural Network Controllers in Hybrid Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Control Barrier Functions and Reachability Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scalability Limits and Open Problems in DNN Verification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Runtime Verification and Operational Monitoring",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles of Runtime Verification and Monitoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Monitor Specification Languages and Temporal Properties"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Runtime Monitors for Autonomous Vehicles and Robots"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Design-Time Assumption Checking at Runtime"
+        },
+        {
+          "item_index": 5,
+          "item_title": "STPA-Driven Multilevel Runtime Monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Anomaly Detection and Environmental Assumption Violations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fail-Safe and Fail-Operational Response Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "DevOps-Integrated Continuous Operational Assurance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Human Factors and Human-Robot Interaction Validation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human-in-the-Loop Testing Methodologies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Usability and User Acceptance Validation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cognitive Workload and Situational Awareness Assessment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Physical Human-Robot Collaboration Safety Validation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trust Calibration and Transparency Evaluation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Teleoperation and Shared Autonomy Validation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Accessibility and Diverse User Population Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ethnographic and Field Study Methods in HRI Validation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Multi-Robot and Distributed Systems Verification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Verification Challenges in Multi-Robot Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Swarm Behavior Specification and Verification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed Consensus and Coordination Verification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Communication Reliability and Network Partition Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vehicle-in-the-Loop Testing for Robot Swarms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Emergent Collective Behavior Validation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scalability Testing for Fleet Deployments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi-Agent Formal Verification Approaches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "V&V Tools, Infrastructure, and Configuration Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Static Analysis Tool Selection and Integration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Test Management and Requirements Traceability Tools"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Version Control Practices Supporting V&V"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Configuration Management of V&V Artifacts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Defect and Issue Tracking Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Continuous Integration Infrastructure for Robotics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Management for Simulation and Field Test Results"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Toolchain Qualification (DO-330 and Analogous Guidance)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Certification, Regulatory Compliance, and Industry Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Certification Processes and Regulatory Bodies Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Airworthiness Certification for Aircraft and Drones"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Automotive Functional Safety Certification Pathways"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Medical and Surgical Robotics Certification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industrial Robot Compliance and Third-Party Assessment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Documentation and Evidence Packages for Certification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Independent Audits and Certification Authority Interaction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cross-Border and Multi-Jurisdiction Certification Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Emerging Topics: Foundation Models, Generalist Robots, and Frontier V&V Challenges",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vision-Language-Action Models and Generalist Robot Policies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Verifying Foundation Models Through Safety Module Decomposition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Jailbreaking and Adversarial Manipulation of LLM-Controlled Robots"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Verifier Frameworks for Robot Policies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "World Models as Policy Evaluators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Neuro-Symbolic Approaches Bridging Learned and Formal Verification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Red-Teaming and Hallucination Detection for Embodied AI"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Open Research Problems in Trustworthy Autonomous Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Case Studies, Capstone Practice, and Applied V&V",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Case Study: Notable Software Failure Root Causes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Case Study: Autonomous Vehicle Safety Incidents and Lessons"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Case Study: Industrial Robot Incident Investigations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Case Study: Successful IV&V Program Implementations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Comparative Analysis of V&V Approaches Across Industries"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Building a V&V Plan for a Robotic System from Scratch"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Conducting a Mock Safety Case Review"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capstone Project: End-to-End V&V of an Autonomous Robot"
+        }
+      ]
+    }
+  ]
+}

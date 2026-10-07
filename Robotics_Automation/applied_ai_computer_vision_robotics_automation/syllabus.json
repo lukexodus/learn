@@ -1,0 +1,1255 @@
+{
+  "topic": "Applied AI & Computer Vision (Robotics & Automation)",
+  "topic_slug": "applied_ai_computer_vision_robotics_automation",
+  "generated_at": "2026-09-27T18:03:32.902654",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Mathematical Foundations for AI and Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear algebra: vectors, matrices, and eigendecomposition"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multivariable calculus and gradient based reasoning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Probability theory and random variables"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Statistical estimation and inference"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Convex and nonconvex optimization theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ordinary differential equations for dynamic systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Numerical linear algebra and matrix decompositions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Coordinate geometry and homogeneous transformations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Programming and Software Foundations for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Python for scientific computing and prototyping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "C++ for real time robotic systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data structures and algorithms for embedded systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Version control and collaborative codebases"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Software architecture patterns for robotics stacks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Concurrency, multithreading, and real time constraints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Build systems and dependency management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Debugging and profiling embedded software"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Probabilistic Reasoning and Estimation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bayesian inference fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Kalman filters and extended Kalman filters"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Unscented Kalman filters"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Particle filters and sequential Monte Carlo methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Markov chains and Markov decision processes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hidden Markov models for state estimation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Information theory fundamentals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Machine Learning Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supervised learning and regression models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Classification algorithms and decision boundaries"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Unsupervised learning and clustering"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dimensionality reduction techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model evaluation and cross validation techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bias variance tradeoff and regularization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ensemble methods and boosting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Feature engineering for structured and visual data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Deep Learning Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Perceptrons and multilayer network fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Backpropagation and automatic differentiation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Activation functions and weight initialization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Optimizers: stochastic gradient descent, momentum, and Adam"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Batch normalization and regularization techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Loss function design for vision and control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Autoencoders and representation learning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transfer learning and fine tuning strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Classical Computer Vision Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Image formation and pinhole camera models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Color spaces and image representations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Convolution, filtering, and edge detection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Corner and keypoint detection methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Classical image segmentation techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Morphological image operations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Camera calibration and lens distortion correction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Histogram and frequency domain techniques"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Convolutional Neural Networks and Vision Architectures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Convolution operations and receptive fields"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Classic CNN architectures from LeNet to ResNet"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Efficient architectures for edge devices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Skip connections and feature pyramid networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Neural architecture search and model scaling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pretrained backbones and transfer strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interpretability of convolutional features"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Object Detection and Segmentation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Two stage detectors and region proposals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single stage and NMS free detectors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Anchor based versus anchor free detection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Semantic segmentation architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Instance and panoptic segmentation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Promptable segmentation foundation models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Detection and segmentation evaluation metrics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Open vocabulary and zero shot detection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "3D Vision and Geometric Computer Vision",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Epipolar geometry and stereo vision"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Structure from motion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Point cloud representations and processing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Monocular and stereo depth estimation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "3D object detection and pose estimation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Neural radiance fields and 3D Gaussian splatting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "LiDAR point cloud processing pipelines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Video Understanding and Temporal Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Optical flow estimation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single and multi object tracking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Action and activity recognition"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Temporal convolutional and recurrent models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Video transformer architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Event based and neuromorphic vision"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reidentification across cameras and time"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Vision Transformers and Modern Architectures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Self attention and the transformer block"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vision Transformer fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hierarchical and hybrid vision architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Self supervised visual pretraining"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scaling laws for vision models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Efficient transformers for edge inference"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Positional encodings for visual data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Multimodal and Vision Language Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Contrastive vision language pretraining"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vision language model architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Visual question answering and grounding"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Open vocabulary and referring expression grounding"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Visual reasoning and multimodal chain of thought"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Document understanding and OCR focused models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Evaluating multimodal and vision language systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Generative Models for Vision",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Variational autoencoders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Generative adversarial networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Diffusion model fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Text to image generation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Synthetic data generation for training"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Domain randomization via generative methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Image to image translation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Robotic Sensors and Perception Hardware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Monocular, stereo, and RGBD cameras"
+        },
+        {
+          "item_index": 2,
+          "item_title": "LiDAR systems and scanning principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inertial measurement units and proprioception"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Force, torque, and tactile sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Encoders and joint level sensing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor selection and specification tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi sensor calibration and synchronization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Robot Kinematics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coordinate frames and rigid transformations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forward kinematics of manipulators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inverse kinematics: analytical and numerical methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Denavit Hartenberg parameterization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Jacobians and differential kinematics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workspace analysis and singularities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Kinematics of mobile and legged platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Robot Dynamics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rigid body dynamics fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lagrangian formulation of robot dynamics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Newton Euler recursive dynamics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Contact and friction modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "System identification for robotic systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Actuator dynamics and modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Floating base dynamics for legged systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Control Systems for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classical feedback control and PID tuning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "State space representation and pole placement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Optimal control: LQR and LQG"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Model predictive control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Impedance and force control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Adaptive and robust control methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Whole body control for humanoids"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Motion Planning and Navigation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Configuration space representation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sampling based planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Search based planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trajectory optimization methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Local planning and reactive obstacle avoidance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Global path planning for mobile robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Motion planning under uncertainty"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "SLAM and State Estimation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Probabilistic robotics fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Kalman filter and particle filter SLAM"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Graph based SLAM and pose graph optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Visual SLAM and visual inertial odometry"
+        },
+        {
+          "item_index": 5,
+          "item_title": "LiDAR based SLAM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Loop closure detection and map management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi session and long term mapping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Sensor Fusion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi sensor fusion architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Complementary and Kalman based fusion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Camera and LiDAR fusion techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Visual inertial fusion systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Uncertainty representation and propagation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time synchronization across sensor streams"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor fault detection and redundancy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Reinforcement Learning for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MDP formulation of robot control tasks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Value based methods and Q learning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Policy gradient methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Actor critic algorithms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model based reinforcement learning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sim2Real transfer and domain randomization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reward shaping and curriculum design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Imitation Learning and Learning from Demonstration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Behavior cloning fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dataset aggregation methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inverse reinforcement learning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Diffusion policies for manipulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Teleoperation based demonstration collection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Action chunking transformer policies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Demonstration learning across robot embodiments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Robot Foundation Models and Vision Language Action Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Dual system VLA architecture principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Foundation models across robot embodiments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Open source VLA models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "NVIDIA GR00T and world model based planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Internet scale co training approaches"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Large scale robot learning datasets"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Evaluating generalist robot policies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "ROS2 and Robotics Middleware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS2 architecture and DDS communication"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nodes, topics, services, and actions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "URDF and robot description formats"
+        },
+        {
+          "item_index": 4,
+          "item_title": "TF2 and coordinate frame management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Navigation stack fundamentals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "MoveIt motion planning integration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Package structure and launch systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Simulation and Sim2Real Transfer",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physics engine fundamentals and contact solvers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "NVIDIA Isaac Sim and Isaac Lab"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MuJoCo and MJX for contact rich manipulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Genesis and GPU parallel simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Gazebo for ROS native simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Domain randomization strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital twins and Real2Sim pipelines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Embedded Systems and Edge AI Deployment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Embedded compute platforms for robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model quantization and pruning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inference optimization frameworks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Real time operating system considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Power and thermal constraints on robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "On device deployment pipelines"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hardware and software co design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Manipulation and Grasping",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Grasp analysis and grasp quality metrics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Analytical versus data driven grasp synthesis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dexterous multi finger manipulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tactile feedback in manipulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bimanual manipulation strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "In hand manipulation and tool use"
+        },
+        {
+          "item_index": 7,
+          "item_title": "End effector and gripper design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Legged and Humanoid Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bipedal locomotion fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Zero moment point and capture point control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Learned locomotion via reinforcement learning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Whole body motion generation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Balance recovery and fall mitigation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Current humanoid platforms and design tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Combined locomotion and manipulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Multi Robot Systems and Swarm Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distributed coordination algorithms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multi robot task allocation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Formation control strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Swarm intelligence principles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Communication constrained multi robot systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Collaborative multi robot SLAM"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi agent reinforcement learning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Human Robot Interaction and Collaborative Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Safety standards for collaborative robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Human intent recognition and prediction"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Natural language interfaces for robots"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Shared autonomy and teleoperation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Social robotics and nonverbal communication"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trust and explainability in human robot interaction"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Physical human robot interaction safety"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Industrial Automation and Manufacturing Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Programmable logic controllers and industrial control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Machine vision for quality inspection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robotic arms in assembly and welding"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Warehouse automation with AGVs and AMRs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital twins for factory automation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Predictive maintenance with AI"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industrial integration standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Autonomous Vehicles and Mobile Robot Navigation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Perception stacks for autonomous driving"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multi sensor suites: camera, radar, and LiDAR"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Localization for autonomous vehicles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Behavior prediction and motion planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "End to end learned driving policies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Navigation in unstructured outdoor environments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety validation and testing frameworks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Testing, Safety, and Reliability Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional safety standards for robotics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk assessment methodologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Formal verification of control systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hardware in the loop testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fault tolerance and redundancy design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Failure mode and effects analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Continuous validation of deployed systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Ethics, Standards, and Regulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AI safety in embodied systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bias and fairness in vision based systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data privacy for vision equipped robots"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Regulatory frameworks for autonomous systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Societal and labor impact of automation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dual use and misuse considerations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "International robotics standards bodies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "MLOps and Production Deployment for Robotics AI",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data pipelines for robot learning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Experiment tracking and reproducibility"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Model versioning and continuous integration for robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fleet learning and over the air updates"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Monitoring deployed robot performance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Staged rollouts and A/B testing of policies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Telemetry, logging, and continual learning loops"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Capstone Projects and Career Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "End to end perception to action project design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a robotics and vision portfolio"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Contributing to open source robotics frameworks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Robotics competitions and standard benchmarks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reproducing and analyzing research papers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Research versus industry career paths"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Strategies for staying current in a fast moving field"
+        }
+      ]
+    }
+  ]
+}

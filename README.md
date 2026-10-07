@@ -120,11 +120,16 @@ Applied fields:
 ## Robotics_Automation
 
 - `Robotics_Automation/actuation_power_transmission`
+- `Robotics_Automation/agile_modular_design_robotics`
+- `Robotics_Automation/applied_ai_computer_vision_robotics_automation`
 - `Robotics_Automation/artificial_intelligence_predictive_maintenance`
+- `Robotics_Automation/autonomous_mobile_robots_amrs`
 - `Robotics_Automation/control_theory_pid_beyond_robotics_automation_context`
 - `Robotics_Automation/cyberphysical_systems_cps_industry_40`
 - `Robotics_Automation/endeffectors_tooling_robotics_automation`
 - `Robotics_Automation/fluid_power_systems_pneumatics_hydraulics`
+- `Robotics_Automation/humanrobot_collaboration_hrc_cobotics`
+- `Robotics_Automation/industrial_cybersecurity`
 - `Robotics_Automation/industrial_networks_communication_protocols`
 - `Robotics_Automation/industrial_organizational_ergonomics_the_human_side_of_automation`
 - `Robotics_Automation/industry_40_the_digital_twin`
@@ -132,8 +137,10 @@ Applied fields:
 - `Robotics_Automation/programmable_logic_controllers_plcs`
 - `Robotics_Automation/robot_operating_system_rosros2`
 - `Robotics_Automation/sensors_measurement_robotics_automation_context`
+- `Robotics_Automation/simulation_digital_twins_robotics_automation_context`
 - `Robotics_Automation/software_engineering_practices_robotics_automation_context`
 - `Robotics_Automation/systems_architecture_design_robotics_automation`
+- `Robotics_Automation/verification_validation_vv_software_and_robotics`
 
 ## Supply_Chain_Logistics
 
@@ -199,3 +206,10 @@ Topics spanning multiple domains are placed in a single primary home:
 | artificial_intelligence_predictive_maintenance | Robotics_Automation | Manufacturing_Engineering |
 | software_engineering_practices_robotics_automation_context | Robotics_Automation | Manufacturing_Engineering |
 | industrial_organizational_ergonomics_the_human_side_of_automation | Robotics_Automation | Business_Management |
+| agile_modular_design_robotics | Robotics_Automation | Manufacturing_Engineering |
+| applied_ai_computer_vision_robotics_automation | Robotics_Automation | Manufacturing_Engineering |
+| autonomous_mobile_robots_amrs | Robotics_Automation | Supply_Chain_Logistics |
+| humanrobot_collaboration_hrc_cobotics | Robotics_Automation | Business_Management |
+| industrial_cybersecurity | Robotics_Automation | Law_Governance_Risk |
+| simulation_digital_twins_robotics_automation_context | Robotics_Automation | Manufacturing_Engineering |
+| verification_validation_vv_software_and_robotics | Robotics_Automation | Manufacturing_Engineering |

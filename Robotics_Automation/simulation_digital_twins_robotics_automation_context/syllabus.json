@@ -1,0 +1,1303 @@
+{
+  "topic": "Simulation & Digital Twins (Robotics & Automation Context)",
+  "topic_slug": "simulation_digital_twins_robotics_automation_context",
+  "generated_at": "2026-09-27T18:01:05.892764",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Simulation and Digital Twins",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "What is a simulation versus a digital twin"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital twin maturity levels: descriptive, informative, predictive, prescriptive, autonomous"
+        },
+        {
+          "item_index": 3,
+          "item_title": "History of simulation in engineering and robotics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Role of simulation across the robot and product lifecycle"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital thread and product lifecycle management concepts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation and digital twins within Industry 4.0 and Industry 5.0"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Physical AI and embodied intelligence overview"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Career paths and industry landscape in simulation and digital twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mathematical Foundations for Simulation and Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear algebra: vectors, matrices, transformations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coordinate frames and homogeneous transformations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rotation representations: Euler angles, rotation matrices, quaternions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Calculus and differential equations for dynamic systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Numerical integration methods: Euler, Runge-Kutta, implicit solvers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Probability, statistics, and stochastic processes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Optimization theory basics for control and learning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Signal processing fundamentals"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Graph theory for multibody and multi-agent systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Programming and Software Engineering Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Python for robotics and simulation scripting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "C++ fundamentals for real-time simulation code"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Version control workflows with Git"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Software architecture patterns for simulation systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Containerization with Docker for reproducible environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Continuous integration for simulation and robotics codebases"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Parallel and GPU-accelerated computing basics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scene description and robot description languages: URDF, SDF, USD, MJCF"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Classical Mechanics and Physics for Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Newtonian mechanics and rigid body motion"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lagrangian and Hamiltonian formulations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kinematics of particles and rigid bodies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Forces, torques, and moments of inertia"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Friction models: Coulomb, viscous, and stiction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Energy methods and conservation principles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Material properties relevant to simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Thermodynamics and heat transfer basics for physical twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Physics Engine Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of a physics engine in a simulation pipeline"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Discrete versus continuous collision detection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Constraint solvers and iterative methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time-stepping schemes and simulation stability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Comparing physics engines: PhysX, Bullet, ODE, DART, MuJoCo, Newton"
+        },
+        {
+          "item_index": 6,
+          "item_title": "GPU-accelerated physics simulation principles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Deterministic versus stochastic simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Benchmarking physics engine accuracy and performance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Rigid Body and Multibody Dynamics Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rigid body equations of motion"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Articulated body algorithms for kinematic chains"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Joint types and constraint formulations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Forward and inverse dynamics simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Closed-loop and parallel mechanism simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stability and numerical drift in multibody systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Model reduction techniques for complex mechanisms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Collision Detection and Contact Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Broad-phase and narrow-phase collision detection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bounding volume hierarchies and spatial partitioning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Contact point generation and penetration resolution"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Friction and restitution modeling at contacts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Soft contact and compliant contact models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Self-collision handling for articulated robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Common contact simulation failure modes and mitigations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Soft Body, Fluid, and Deformable Object Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mass-spring and finite element models for soft bodies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Position-based dynamics and XPBD"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Material point method for granular and plastic materials"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Smoothed particle hydrodynamics for fluid simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cloth and cable simulation techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Coupled rigid-soft-fluid multiphysics simulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Applications in soft robotics and deformable object manipulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Robot Description and Modeling Formats",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "URDF structure and best practices"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SDF world and model description files"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MJCF format for MuJoCo-based models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "OpenUSD and Universal Scene Description for robotics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Xacro macros for parameterized robot models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Importing CAD assemblies into simulation-ready models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mass, inertia, and center-of-mass estimation from geometry"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Converting between robot description formats"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Kinematics Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Forward kinematics of serial manipulators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inverse kinematics algorithms and solvers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Denavit-Hartenberg and product-of-exponentials conventions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Workspace analysis and reachability simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Kinematics of mobile robots and wheeled platforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Kinematics of legged and humanoid robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Redundancy resolution and null-space control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Closed-chain and parallel robot kinematics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Dynamics and Actuator Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manipulator dynamics and equations of motion"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Actuator modeling: electric motors, hydraulics, pneumatics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gear train, backlash, and transmission compliance modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Torque and force limits and saturation effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Motor controller and driver simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Battery and power system modeling for mobile robots"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thermal effects on actuator performance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Sensor Simulation and Synthetic Perception",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Camera models: pinhole, distortion, and RGB-D simulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "LiDAR and ray-casting sensor simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IMU, GPS, and proprioceptive sensor noise modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Force-torque and tactile sensor simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Photorealistic rendering and ray tracing for synthetic data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Domain randomization for perception robustness"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automatic ground-truth labeling and dataset generation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sensor fusion pipelines validated in simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "ROS 2 and Gazebo Simulation Ecosystem",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS 2 architecture: nodes, topics, services, actions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ROS 2 distributions and long-term support release cycles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gazebo simulator architecture and plugin system"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ros2_control framework for controller simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bridging Gazebo and ROS 2 topics and services"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Navigation stack simulation and testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Motion planning in simulated environments with MoveIt"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Building custom Gazebo worlds and sensor plugins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "NVIDIA Omniverse and Isaac Platform",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Omniverse platform architecture and OpenUSD foundations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Isaac Sim scene composition and asset workflows"
+        },
+        {
+          "item_index": 3,
+          "item_title": "GPU-accelerated PhysX simulation in Isaac Sim"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-sensor RTX rendering for cameras and LiDAR"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Isaac Lab environments for reinforcement and imitation learning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Isaac ROS hardware-accelerated perception packages"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Synthetic data generation and domain randomization pipelines"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Newton physics engine integration with Isaac Sim and Isaac Lab"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cloud deployment and scaling of Omniverse-based simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Alternative and Emerging Simulation Platforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MuJoCo and MuJoCo Playground for research-grade physics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Genesis universal physics engine and generative simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Webots for educational and research robotics simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CoppeliaSim scripting and remote API workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PyBullet for lightweight reinforcement learning environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Unity and Unreal Engine for robotics visualization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Choosing a simulator based on fidelity, speed, and licensing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cross-simulator model portability and benchmarking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "3D Modeling, CAD, and Scene Authoring for Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CAD fundamentals for mechanical assemblies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Exporting CAD models for simulation and rendering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Procedural environment and scene generation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Photogrammetry and 3D scanning for real-world asset capture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Texturing, materials, and physically based rendering"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Level-of-detail and optimization for large-scale scenes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital asset libraries and reuse strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Reinforcement Learning for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Markov decision processes and reinforcement learning fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Policy gradient and actor-critic algorithms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "GPU-parallel environment simulation for large-scale training"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reward shaping and curriculum design for robotic tasks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Locomotion policy training for legged and humanoid robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Manipulation and grasping policy training"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi-task and generalist policy training"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Evaluation and benchmarking of learned policies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Imitation Learning and Learning from Demonstration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Behavior cloning fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Teleoperation systems for demonstration collection"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inverse reinforcement learning concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Diffusion policy and action-generation architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Combining simulation and human demonstration data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data augmentation for imitation learning datasets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Domain Randomization and Sim-to-Real Transfer",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reality gap sources: dynamics, visual, and sensor mismatch"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Domain randomization strategies for physics and appearance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "System identification for simulation calibration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Adaptive and online domain adaptation techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Progressive sim-to-real training curricula"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hardware-in-the-loop validation of transferred policies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Case studies of successful sim-to-real deployments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Foundation Models, Vision-Language-Action Models, and World Models for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vision-language-action model architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dual-system generalist policies combining deliberation and reactive control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "World foundation models for predictive simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Generative video and world models for synthetic trajectory data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fine-tuning foundation models for specific robot embodiments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evaluating generalist robot policies across platforms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ethical and safety considerations for foundation-model-driven robots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Discrete-Event and Systems Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discrete-event simulation fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Queueing theory for production and logistics systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Monte Carlo methods for uncertainty and risk simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Agent-based modeling for complex systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Discrete-event simulation tools and platforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hybrid discrete-continuous simulation for cyber-physical systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Throughput and bottleneck analysis using simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Digital Twin Architecture and Design Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital twin reference architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physical-to-virtual and virtual-to-physical synchronization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "State estimation and data assimilation for live twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Model fidelity tradeoffs: physics-based, data-driven, and hybrid twins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital twin lifecycle management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Designing for scalability across single assets and fleets"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Twin-of-twins and system-of-systems modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Digital Twin Standards and Interoperability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Asset Administration Shell structure and submodels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OPC Unified Architecture for industrial communication"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AutomationML for engineering data exchange"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IEC 63278 and related digital twin standardization efforts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Semantic modeling and ontologies for asset interoperability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data spaces and cross-organization data sharing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital product passports and lifecycle documentation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Digital Twin Platforms and Enterprise Tooling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Siemens Xcelerator and Tecnomatix for manufacturing twins"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dassault Systemes 3DEXPERIENCE and DELMIA simulation suite"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ansys Twin Builder for systems-level twin modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PTC ThingWorx and Vuforia for industrial IoT twins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Microsoft Azure Digital Twins service architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "AWS IoT TwinMaker and cloud twin composition"
+        },
+        {
+          "item_index": 7,
+          "item_title": "NVIDIA Omniverse Enterprise for industrial digital twins"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Evaluating and selecting a digital twin platform for an organization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Industrial Automation and Control Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLC and SCADA fundamentals for digital twin integration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Manufacturing execution systems and twin data flows"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictive maintenance using twin-based analytics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Process optimization through what-if simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital twins for robotic work cells and production lines"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Virtual commissioning workflows"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety interlock simulation for automated systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "IoT, Edge, and Real-Time Data Synchronization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IoT sensor networks feeding digital twin state"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Edge computing architectures for low-latency twins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time-series databases for twin telemetry"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Messaging protocols for twin data: MQTT, DDS, AMQP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Latency, bandwidth, and synchronization tradeoffs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Edge-to-cloud data pipeline design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Cloud and Distributed Simulation Infrastructure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cloud GPU infrastructure for large-scale simulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distributed and multi-node simulation scaling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Containerized simulation deployment and orchestration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Simulation-as-a-service platforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost and performance optimization for cloud simulation workloads"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data security and access control in cloud-hosted twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Data Management, Analytics, and Visualization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data pipelines for simulation and twin telemetry"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dashboarding and visualization tools for twin monitoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Anomaly detection using twin and sensor data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Machine learning models trained on twin-generated data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data versioning and provenance for simulation experiments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reporting and decision-support systems built on twin data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Multi-Robot and Swarm Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi-agent simulation architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Communication and coordination modeling between robots"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed task allocation simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Swarm behavior modeling and emergent dynamics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scalability challenges in large multi-robot simulations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi-robot SLAM and shared mapping simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Human-Robot Interaction Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Simulating human presence and behavior around robots"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Social navigation and shared-space simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety zone and collision-avoidance simulation with humans"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Virtual reality interfaces for human-in-the-loop simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ergonomics and workspace simulation for collaborative robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evaluating trust and usability through simulated scenarios"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Verification, Validation, and Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Verification versus validation in simulation contexts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model credibility assessment frameworks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Test case design for simulated robotic systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Regression testing for simulation and control software"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Statistical validation against real-world data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Uncertainty quantification in simulation results"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Hardware-in-the-Loop and Software-in-the-Loop Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software-in-the-loop testing architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardware-in-the-loop rig design and integration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real-time operating system considerations for HIL"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fault injection and edge-case testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Continuous testing pipelines combining simulation and hardware"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Certification and compliance testing using simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Safety, Reliability, and Security in Digital Twins",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional safety standards relevant to robotic systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk assessment using simulated failure scenarios"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cybersecurity threats to digital twin infrastructure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Secure communication and authentication for twin data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resilience and redundancy design for critical twins"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Privacy considerations in human-involving simulations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Domain Applications: Manufacturing and Process Industries",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital twins for discrete manufacturing lines"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Process industry twins for continuous and batch production"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robotic welding, assembly, and material handling simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quality inspection simulation using synthetic data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Factory layout planning and throughput simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supply chain and logistics digital twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Domain Applications: Autonomous Vehicles, Drones, and Mobile Robots",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Autonomous vehicle simulation environments and scenario libraries"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Drone flight dynamics and airspace simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Warehouse and last-mile delivery robot simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Off-road and agricultural robot simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simulation for autonomous vehicle safety validation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Traffic and multi-vehicle interaction simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Domain Applications: Healthcare, Smart Cities, and Other Sectors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Surgical and medical robotics simulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital twins for hospitals and healthcare facilities"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Smart city infrastructure and traffic digital twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Energy grid and building digital twins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Space robotics and extraterrestrial simulation environments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Entertainment and character robot simulation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Capstone Projects and Portfolio Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scoping an end-to-end simulation or digital twin project"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Building a robot simulation from CAD to controller validation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Building an industrial process digital twin prototype"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Training and deploying a sim-to-real reinforcement learning policy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Documenting and presenting simulation engineering work"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Open-source contribution and community engagement strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Emerging Trends and Future Directions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Generative AI for automatic scene and environment creation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Neural and learned physics simulators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Convergence of world models and digital twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Autonomous, self-optimizing digital twins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Standardization efforts across simulation and twin ecosystems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Open research problems in simulation-based robot learning"
+        }
+      ]
+    }
+  ]
+}
