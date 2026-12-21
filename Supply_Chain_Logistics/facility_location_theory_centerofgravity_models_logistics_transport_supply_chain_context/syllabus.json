@@ -1,0 +1,3299 @@
+{
+  "topic": "Facility Location Theory & Center-of-Gravity Models (Logistics, Transport, Supply Chain Context)",
+  "topic_slug": "facility_location_theory_centerofgravity_models_logistics_transport_supply_chain_context",
+  "generated_at": "2026-10-01T12:41:39.565722",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Facility Location in Logistics and Supply Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope and Purpose of Facility Location Theory"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Facility Location within Supply Chain Network Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Strategic Versus Tactical Versus Operational Location Decisions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Taxonomy of Logistics Facilities"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Objectives of Location Decisions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cost Drivers of Network Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Service Level and Lead Time Considerations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Taxonomy of Location Problems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Planar Versus Network Versus Discrete Location Spaces"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Minisum Versus Minimax Versus Covering Objectives"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Single-Facility Versus Multi-Facility Problems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Static Versus Dynamic Versus Stochastic Problems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Desirable Versus Undesirable Facilities"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Historical Development of Location Science"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Standard Notation and Terminology"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Location Decision Process Overview"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mathematical and Computational Prerequisites",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coordinate Geometry and Vector Algebra"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Weighted Averages and Centroids"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Calculus of Several Variables and Gradients"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Convex Sets and Convex Functions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Norms and Metric Spaces"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Linear Programming and Duality Essentials"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integer and Mixed-Integer Programming Essentials"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Graph Theory and Shortest Paths"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Probability and Expectation for Spatial Demand"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Computational Complexity and NP-Hardness"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Algorithm Analysis and Big-O Notation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Numerical Optimization Basics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Spreadsheet and Scripting Foundations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Classical Location Theory and Spatial Economics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Von Thunen Land Use Theory"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bid-Rent Theory and Land Rent Gradients"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Launhardt and Weber Least-Cost Industrial Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Locational Triangle and Material Index"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Weight-Losing Versus Weight-Gaining Production"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Isotims and Isodapanes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Critical Isodapane and Labor Cost Orientation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Agglomeration and Deglomeration Forces"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hoover Transfer Cost Theory"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Palander Market Area Competition"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Losch Profit-Maximizing Spatial Equilibrium"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Central Place Theory"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hotelling Linear City Model"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Principle of Minimum Differentiation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Maximum Differentiation Under Quadratic Transport Costs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Spatial Pricing Policies (FOB Uniform Delivered and Basing Point)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Transport Rate Tapering and Terminal Costs"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Industrial Clusters and Competitive Advantage"
+        },
+        {
+          "item_index": 19,
+          "item_title": "New Economic Geography and Core-Periphery Models"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Limitations of Classical Theories in Modern Logistics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Distance Measures and Transport Cost Functions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Euclidean Distance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Squared Euclidean Distance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rectilinear (Manhattan) Distance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chebyshev Distance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Minkowski Distance and Lp Norms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Block Norms and Polyhedral Gauges"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Great-Circle Distance and the Haversine Formula"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Geodesic Distance on the Ellipsoid (Vincenty and Karney)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Map Projections and Coordinate Reference Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Road Network Distance and Shortest Paths"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Circuity Factor and Detour Index"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Travel Time Versus Distance Metrics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Distance Matrices at Scale"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Routing Engines for Distance and Time Matrices"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Distance with Barriers and Forbidden Regions"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Distance Decay Functions"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Linear Versus Concave Versus Convex Transport Cost Functions"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Step Cost and Zone-Based Rate Functions"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Ton-Kilometer and Cost-per-Mile Models"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Full Truckload Versus Less-Than-Truckload Cost Structures"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Modal Cost Structures Across Road Rail Sea and Air"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Effect of Metric Choice on Optimal Locations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Qualitative and Multi-Criteria Site Selection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Location Factor Identification and Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tangible Versus Intangible Factors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Factor Rating and Weighted Scoring Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Brown-Gibson Composite Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Checklist and Screening Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Analytic Hierarchy Process (AHP)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Analytic Network Process (ANP)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "TOPSIS"
+        },
+        {
+          "item_index": 9,
+          "item_title": "ELECTRE and PROMETHEE Outranking Methods"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Envelopment Analysis for Site Efficiency"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fuzzy Multi-Criteria Decision Making"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Delphi and Expert Elicitation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Weight Elicitation and Rank Reversal"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Macro-Level Versus Micro-Level Site Selection"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Long-List to Short-List Screening Funnel"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Classical Operations Management Location Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Break-Even and Cost-Volume Location Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Total Cost Comparison of Candidate Sites"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Load-Distance Method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Grid Method and Median Method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transportation Method for Plant and Warehouse Selection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transportation Simplex and Stepping-Stone Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transshipment Model"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Assignment Problem for Site Allocation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Minimum-Cost Network Flow Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Center-of-Gravity Versus Load-Distance Versus Median Methods"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hybrid Quantitative and Qualitative Workflows"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Textbook Problem Archetypes and Solution Patterns"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Center-of-Gravity Method Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose and Position of the Method in Location Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physical Analogy to Center of Mass"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Assumptions and Applicability Conditions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Planar Coordinate Grid Setup"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Weighted Centroid Formula"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Choice of Weights (Volume Frequency Demand)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Rate-Adjusted Weights (Volume Multiplied by Transport Rate)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inbound Versus Outbound Flow Weighting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Step-by-Step Calculation Procedure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Worked Example with Plants and Markets"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Worked Example with Customer Zones"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Mapping the Centroid to Feasible Candidate Sites"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Interpreting Results and Sanity Checks"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Squared-Distance Minimization Property"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Why the Centroid Does Not Minimize Total Distance"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Centroid as Starting Point for Iterative Algorithms"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Limitations of the Basic Method"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Geographic and Network Adaptations of Center-of-Gravity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Error from Treating Latitude and Longitude as Planar Coordinates"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Projection-Based Centroid Computation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Spherical Center-of-Gravity via Cartesian Conversion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Great-Circle Weighted Mean Position"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Antimeridian and Polar Edge Cases"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network-Constrained Center-of-Gravity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Snapping Centroids to Road Network Nodes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Time-Weighted and Cost-Weighted Centroids"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Isochrone-Based Centroid Adjustment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Total Cost Surface Mapping Around the Centroid"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Land Cost and Zoning Overlays on the Centroid Region"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Barrier-Aware Adjustment for Rivers Mountains and Water Crossings"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi-Island and Archipelago Centroid Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Multi-Facility and Constrained Center-of-Gravity Extensions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi-Echelon Center-of-Gravity from Plants to Distribution Centers to Customers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Clustering Demand Before Centroid Calculation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Iterative Centroid Allocation (Cooper-Style Refinement)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Capacity-Constrained Centroid Allocation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Balanced Clustering with Centroid Targets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integration of Existing Facilities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Incorporating Fixed Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Incorporating Service Level Constraints"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hierarchical Centroid Decomposition for National Networks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Selecting the Number of Centers via Cost Curves"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Centroid-Based Territory Assignment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cross-Dock and Transshipment Point Centroid Placement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Center-of-Gravity Sensitivity Uncertainty and Validation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensitivity to Weights and Coordinates"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Demand Drift and Dynamic Center-of-Gravity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Flat Cost Surface Near the Optimum"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cost Penalty of the Centroid Versus the Weber Optimum"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bounds on Centroid Suboptimality"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Outlier Influence and Trimmed Centroids"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robust and Median-Based Alternatives"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bootstrap and Monte Carlo Confidence Regions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario-Weighted Centroids"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Backtesting Centroid Decisions on Historical Data"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Comparison with Load-Distance Rankings"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Visual Communication of Centroid Results to Stakeholders"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Common Errors in Centroid Studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Spatial Centrography and Descriptive Spatial Statistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mean Center"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Weighted Mean Center"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Median Center"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Center of Minimum Distance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Central Feature"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Standard Distance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Standard Deviational Ellipse"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Population Centroid Concept"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Temporal Movement of Spatial Centers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nearest Neighbor Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Kernel Density Estimation of Demand"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Spatial Autocorrelation and Moran's I"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hot Spot Analysis (Getis-Ord)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Dispersion and Concentration Measures for Demand"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Weber Problem and Single-Facility Minisum Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Weber Problem Formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Geometric Median and Spatial Median"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fermat-Torricelli Problem for Three Points"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Steiner Point and Torricelli Construction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Varignon Frame Mechanical Analog"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Convexity and Uniqueness of the Solution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Optimality Conditions and Subgradients"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Majority Theorem"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Weiszfeld Algorithm"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Convergence Properties of Weiszfeld"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Singularity Handling (Kuhn and Vardi-Zhang Modifications)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Accelerated and Newton-Type Methods"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Second-Order Cone Programming Formulation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Rectilinear Weber Problem and Weighted Median"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Separability of Rectilinear Minisum"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Squared Euclidean Weber and Closed-Form Solution"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Lp-Norm Weber Problem"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Weber Problem on the Sphere"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Weber Problem with Forbidden Regions and Barriers"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Weber Problem with Attraction and Repulsion"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Weber Problem with Fixed Charges and Concave Costs"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Inverse Weber Problem"
+        },
+        {
+          "item_index": 23,
+          "item_title": "Probabilistic and Robust Weber Problem"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Single-Facility Minimax Equity and Cent-Dian Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Minimax (One-Center) Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Smallest Enclosing Circle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Elzinga-Hearn Algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Welzl Randomized Algorithm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Megiddo Linear-Time Algorithm"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Weighted Minimax Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Rectilinear Minimax Problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Minimax with Constraints and Forbidden Regions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lexicographic Minimax"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cent-Dian Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ordered Median Problem"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Equity Measures for Single-Facility Siting"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Minimax Versus Minisum Trade-Offs"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Solution Sensitivity to Peripheral Demand Points"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Multi-Facility Continuous Location and Location-Allocation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi-Source Weber Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Location-Allocation Concept"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cooper's Alternating Location-Allocation Heuristic"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nonconvexity and Local Optima"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi-Start Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Squared Euclidean Multi-Facility Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Rectilinear Multi-Facility Problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Facility-to-Facility Interaction Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Capacitated Multi-Source Weber Problem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Continuous p-Median and Relation to k-Means"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metaheuristics for the Multi-Source Weber Problem"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Exact Methods (Branch-and-Bound Column Generation Big Square Small Square)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi-Facility Minimax Problem"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Existing-Plus-New Facility Location"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Choosing the Number of Facilities"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Discretization of Planar Problems onto Candidate Grids"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Clustering Voronoi Diagrams and Computational Geometry",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Voronoi Diagrams"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Delaunay Triangulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fortune's Sweep-Line Algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Weighted and Power Voronoi Diagrams"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Network Voronoi Diagrams"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Convex Hull Algorithms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spatial Indexing with k-d Trees and R-Trees"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Nearest Neighbor Search"
+        },
+        {
+          "item_index": 9,
+          "item_title": "k-Means Clustering"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lloyd's Algorithm and Centroidal Voronoi Tessellations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "k-Medoids PAM and CLARA"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacitated and Balanced Clustering"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hierarchical Agglomerative Clustering of Demand"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Density-Based Clustering with DBSCAN"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Gaussian Mixture Models for Demand"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Clustering Quality Metrics (Silhouette Elbow Gap Statistic)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Geohash and Hexagonal Spatial Grids"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Network Location Theory",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Graph Representations of Transportation Networks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vertex Versus Absolute Solutions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hakimi Median Theorem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hakimi Center Theorem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Finite Dominating Sets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Median Problems on Trees (Goldman Algorithm)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Center Problems on Trees (Handler Algorithm)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Location on Cycles and Cactus Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Location on General Networks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Median Path and Center Path Problems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Corridor and Rapid Transit Alignment Location"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Obnoxious Facilities on Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network Location with Uncertain Edge Lengths"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Conditional Location Problems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "All-Pairs Shortest Path Preprocessing for Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Covering Location Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Covering Concepts and Coverage Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distance-Based and Time-Based Coverage Radii"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Location Set Covering Problem (LSCP)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Maximal Covering Location Problem (MCLP)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reduction Rules for Covering Problems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Coverage Versus Facility Count Trade-Off Curves"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Backup Coverage Problem (BACOP)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Double Standard Model (DSM)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hierarchical Location Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Gradual Coverage and Decay Functions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cooperative Covering"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacitated Covering Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Probabilistic Covering (MEXCLP and MALP)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Planar and Continuous Covering"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Lagrangian and Greedy Heuristics for Covering"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Covering Models for Same-Day and Next-Day Delivery Networks"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Covering Models in Emergency Services"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "p-Median Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "p-Median Problem Formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hakimi Node-Optimality Property"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Strong Versus Weak LP Relaxations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Aggregated Versus Disaggregated Formulations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lagrangian Relaxation for p-Median"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Greedy Add and Greedy Drop Heuristics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Teitz-Bart Vertex Substitution"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Whitaker Fast Interchange"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Heuristic Concentration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Resende-Werneck Hybrid Heuristic"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metaheuristics for p-Median"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacitated p-Median Problem"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Single-Source Assignment Constraints"
+        },
+        {
+          "item_index": 14,
+          "item_title": "p-Median with Fixed Costs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Large-Scale p-Median Solution Strategies"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Demand Aggregation Error in p-Median"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Benchmark Instances (OR-Library pmed)"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Complexity and Approximation Results for p-Median"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "p-Center Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vertex p-Center Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Absolute p-Center on Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Compact p-Center Formulations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Covering-Based Binary Search for p-Center"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hochbaum-Shmoys Approximation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Weighted p-Center"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capacitated p-Center"
+        },
+        {
+          "item_index": 8,
+          "item_title": "p-Center with Equity Concerns"
+        },
+        {
+          "item_index": 9,
+          "item_title": "p-Center Hardness and Inapproximability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Heuristics for p-Center"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Conditional p-Center"
+        },
+        {
+          "item_index": 12,
+          "item_title": "p-Centdian Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Fixed-Charge Facility Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Uncapacitated Facility Location Problem (UFLP)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Simple Plant Location Problem"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Baumol-Wolfe Warehouse Location Model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Weak Versus Strong Formulations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capacitated Facility Location Problem (CFLP)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Single-Source Capacitated Location"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Kuehn-Hamburger Add and Drop Heuristics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Efroymson-Ray Branch and Bound"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dual Ascent (DUALOC)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lagrangian Relaxation for Capacitated Location"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Benders Decomposition for Facility Location"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Valid Inequalities and Cutting Planes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi-Commodity Capacitated Facility Location"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Concave Costs and Economies of Scale"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Modular Capacity and Capacity Level Selection"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Piecewise Linear and Staircase Cost Structures"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Prize-Collecting and Outlier Variants"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Approximation Algorithms and Theoretical Guarantees",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Metric Facility Location Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "LP Rounding Algorithms (Shmoys-Tardos-Aardal)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Primal-Dual Algorithm (Jain-Vazirani)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Greedy Algorithms (Mettu-Plaxton and Jain-Mahdian-Saberi)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Local Search Approximation for k-Median"
+        },
+        {
+          "item_index": 6,
+          "item_title": "k-Median Approximation Algorithms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "k-Center Two-Approximation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hardness of Approximation Results"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bicriteria Approximation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capacitated Facility Location Approximations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Online Facility Location (Meyerson)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Streaming and Distributed Facility Location"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Approximation with Outliers and Fairness Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Hub Location Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hub-and-Spoke Network Concept"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Economies of Scale and Discount Factors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "p-Hub Median Problem (O'Kelly)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single Allocation Versus Multiple Allocation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Linearized Formulations for Hub Location"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Uncapacitated Hub Location Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capacitated Hub Location Problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hub Covering Problem"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hub Center Problem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hub Arc Location and Incomplete Hub Networks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hub Network Topologies (Star Ring Tree)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Hub-and-Spoke Versus Point-to-Point Versus Hybrid Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hub Location with Congestion"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Hub Location with Time Bounds and Service Levels"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Hub Location Under Uncertainty"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Hub Heuristics and Metaheuristics"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Hub Benchmark Datasets (CAB AP TR USA)"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Air Express and Parcel Hub Design"
+        },
+        {
+          "item_index": 19,
+          "item_title": "LTL Terminal Network Design"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Rail and Intermodal Hub Design"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Liner Shipping and Transshipment Port Design"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Postal Network Hub Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Intermodal Terminals Ports and Freight Nodes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Seaport Location and Hinterland Access"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Port Choice and Hinterland Competition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dry Port and Inland Terminal Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Intermodal Rail-Road Terminal Location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Freight Village and Logistics Park Siting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Airport and Air Cargo Facility Location"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Truck Terminal and Depot Location"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cross-Docking Terminal Location"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transshipment Node Location in Multimodal Networks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Modal Shift and Intermodal Competitiveness"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Corridor and Gateway Planning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Border and Customs Facility Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Gravity and Spatial Interaction Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Newtonian Gravity Analogy in Spatial Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Disambiguating Center-of-Gravity from Gravity Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reilly's Law of Retail Gravitation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Breaking Point Formula"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Huff Probabilistic Model"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multiplicative Competitive Interaction Model"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multinomial Logit Choice Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Unconstrained Gravity Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Production-Constrained and Attraction-Constrained Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Doubly Constrained Gravity Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Entropy Maximization in Spatial Interaction"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Distance Decay Calibration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Poisson Regression Calibration of Gravity Models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Potential Models and Accessibility Indices"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Gravity Models of Freight Flows"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Trade Area Delineation (Thiessen Polygons and Drive-Time Catchments)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Analog and Regression Site Models"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Gravity-Based Demand Allocation in Location Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Competitive Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Competitive Location on the Line Plane and Network"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Medianoid and Centroid Problems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Leader-Follower (Stackelberg) Location Games"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nash Equilibrium in Location Games"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Location-Price Equilibrium"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Maximum Capture Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Captured Demand and Market Share Maximization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cannibalization and Market Overlap"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Attractiveness Functions and Facility Quality"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Entry and Exit in Competitive Location"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Franchise and Chain Network Expansion"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Competitive Location Under Uncertainty"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Competitive Hub Location"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Bilevel Formulations of Competitive Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Undesirable and Obnoxious Facility Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Obnoxious Facility Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Maximin and Maxisum Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "p-Dispersion Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Largest Empty Circle Problem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Semi-Obnoxious Facility Location"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Attraction-Repulsion Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hazardous Materials Facility Siting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hazmat Routing and Location Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Waste Facility Siting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Risk and Exposure Measures"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Equity in Siting of Undesirable Facilities"
+        },
+        {
+          "item_index": 12,
+          "item_title": "NIMBY and Community Acceptance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Environmental Impact Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Flow-Capturing and Flow-Refueling Location Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flow-Capturing Location Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Path-Based Demand Interception"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Flow-Refueling Location Model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Node-Based Versus Path-Based Formulations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electric Vehicle Charging Station Siting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hydrogen and Alternative Fuel Station Siting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Deviation and Detour Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capacitated Flow Interception"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Competitive Flow Capture"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Corridor Station Spacing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Battery Swap Station Location"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Charging Depot Location for Electric Fleets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Truck Stop and Rest Area Location"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Inspection and Weigh Station Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Supply Chain Network Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Network Design Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single-Echelon Versus Multi-Echelon Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two-Echelon Facility Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Geoffrion-Graves Distribution System Design Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi-Commodity and Multi-Product Network Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Production-Distribution Network Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Single Sourcing Versus Multiple Sourcing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inbound Outbound and Transshipment Flows"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bill of Materials and Component Sourcing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fixed-Charge Network Flow Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mode Selection in Network Design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Make-or-Buy and Outsourcing Decisions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Third-Party Logistics Network Use"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Greenfield Analysis"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Brownfield Network Optimization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Facility Consolidation Closure and Relocation"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Reverse Logistics Network Design"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Closed-Loop Supply Chain Network Design"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Green Supply Chain Network Design"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Omnichannel Network Design"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Network Baseline Building and Calibration"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Scenario Analysis in Network Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Inventory-Location Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Risk Pooling Effect"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Square Root Law for Inventory Consolidation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Stock and Network Structure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cycle Stock and Ordering Economies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Economic Order Quantity in Location Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Joint Location-Inventory Models (Daskin Coullard Shen)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nonlinear Location-Inventory Formulations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lagrangian and Column Generation for Location-Inventory"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi-Echelon Inventory Placement"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Forward Stocking Locations for Spare Parts"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lead Time Versus Inventory Trade-Off"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Service Level and Fill Rate Constraints"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network Cost Trade-Off Curves"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Centralization Versus Decentralization Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Location-Routing and Continuous Approximation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Location-Routing Problem Formulations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capacitated Location-Routing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two-Echelon Location-Routing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sequential Versus Integrated Location-Routing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cluster-First Route-Second Heuristics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Metaheuristics for Location-Routing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Exact Methods for Location-Routing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Beardwood-Halton-Hammersley Theorem"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tour Length Approximations and Square-Root Scaling Laws"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Continuous Approximation of Distribution Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Demand Density Functions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Optimal Number of Facilities by Continuous Approximation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Optimal Service Region Shapes (Hexagons)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Strip Strategy for Delivery Territories"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Transport Inventory and Facility Cost Scaling Laws"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Last-Mile Hub and Micro-Depot Location"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Parcel Locker and Pickup Point Location"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Drone Port and Vertiport Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Facility Count Size and Timing Decisions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Optimal Number of Warehouses"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network Cost Versus Facility Count Curves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Capacity Sizing and Scale Economies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Six-Tenths Rule for Capacity Cost"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capacity Expansion Timing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi-Period Facility Location"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Facility Relocation Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Phase-In and Phase-Out Planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lease Versus Own Decisions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Flexible and Modular Facility Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Network Expansion Under Demand Growth"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Shared and Multi-User Warehousing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Demand Modeling Data Preparation and Aggregation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Demand Data Sources and Collection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Demand Point Representation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Demand Aggregation Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Aggregation Error Types (Hillsman-Rhoda)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modifiable Areal Unit Problem"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Customer Segmentation and ABC Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order and Shipment Profiling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Demand Forecasting for Network Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Growth Scenarios and Demand Shifts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Population-Based Demand Proxies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Freight Generation and Commodity Flow Data"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Geocoding and Address Standardization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Data Cleaning and Master Data Validation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cost Data Collection and Rate Benchmarking"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Service Requirement Data (Lead Times and Time Windows)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Synthetic Demand Generation for Testing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Cost Modeling and Financial Evaluation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed Versus Variable Cost Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Step Costs and Capacity Thresholds"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Land Construction and Fit-Out Costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Labor Cost and Productivity by Location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Utility and Energy Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inventory Carrying Cost Components"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transportation Cost Modeling Approaches"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fuel Surcharges Tolls and Accessorial Charges"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Total Landed Cost"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Total Cost of Ownership for Sites"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Taxes Duties and Incentives"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Special Economic Zones and Free Trade Zones"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Net Present Value and Internal Rate of Return"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Discounted Cash Flow and Payback Analysis"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Capital Budgeting for Network Changes"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Real Options Valuation of Flexibility"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Monte Carlo Financial Risk Analysis"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Exchange Rate and Inflation Effects"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Transfer Pricing Considerations"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Carbon Pricing and Emission Cost Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "International and Global Location Decisions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Country Selection Factors"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Offshoring Nearshoring and Reshoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Friend-Shoring and Geopolitical Considerations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trade Agreements and Rules of Origin"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tariffs and Duty Drawback"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bonded Warehouses and Free Zones"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Logistics Performance Index Assessment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Infrastructure Quality Assessment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Labor Market Assessment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Political and Regulatory Risk"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Currency Risk and Hedging"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cultural and Institutional Distance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Global Production Networks"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Regional Distribution Center Strategy"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Gateway and Entry Port Strategy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Uncertainty Stochastic and Robust Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources of Uncertainty in Location Decisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scenario-Based Planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two-Stage Stochastic Facility Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-Stage Stochastic Location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sample Average Approximation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Chance-Constrained Location Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robust Optimization for Location"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Minimax Regret Facility Location"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Distributionally Robust Facility Location"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Stochastic p-Median and Stochastic Covering"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fuzzy and Possibilistic Location Models"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Value of the Stochastic Solution"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Expected Value of Perfect Information"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Robustness Versus Optimality Trade-Offs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Simulation-Optimization for Location"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Reliability Disruption and Interdiction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Facility Disruption Risk"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reliability Fixed-Charge Location Problem"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reliability p-Median Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Backup Assignment and Fallback Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fortification Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "r-Interdiction Median Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Defender-Attacker-Defender Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Protection Planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Natural Hazard Exposure (Flood Typhoon Earthquake)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Climate Risk and Adaptation in Siting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Single Point of Failure Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Supply Chain Resilience Metrics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Redundancy and Dual Sourcing Strategies"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Strategic Stockpile Location"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Business Continuity Facility Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Congestion and Queueing in Service System Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Queueing Basics for Location Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stochastic Queue Median"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hypercube Queueing Model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Congested Facility Location Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Busy Probability and Server Availability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Queueing Maximal Availability Location Problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ambulance Location and Redeployment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mobile Server and Dynamic Relocation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dock and Gate Congestion in Terminals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Multi-Objective Equity and Sustainable Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multi-Objective Formulation Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pareto Optimality and Efficient Frontiers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Weighted Sum and Epsilon-Constraint Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Goal Programming for Location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lexicographic Optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Evolutionary Multi-Objective Algorithms (NSGA-II)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cost-Service Trade-Offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Efficiency-Equity Trade-Offs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gini Coefficient and Lorenz Curve Measures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Theil and Atkinson Indices"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Spatial Justice and Environmental Justice"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Carbon Footprint Modeling of Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Emission Factors and Scope Categories"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Triple Bottom Line Network Design"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Noise and Air Quality Externalities"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Districting and Territory Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Districting Criteria (Contiguity Compactness Balance)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Territory Design Formulations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sales and Service Territory Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Delivery Zone and Postal Zone Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Set Partitioning Approaches"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Location-Based Territory Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capacitated Territory Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Compactness Measures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dynamic Territory Rebalancing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Heuristics for Territory Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vehicle Fleet Zoning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Geospatial Analytics and GIS for Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "GIS Fundamentals (Vector and Raster Data)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spatial Overlay and Buffer Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Spatial Joins and Aggregation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Network Analysis Workflows (Service Areas and OD Matrices)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Location-Allocation Tools in GIS"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Isochrone Generation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Accessibility Measures and Floating Catchment Areas"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Site Suitability Analysis with Weighted Overlay"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Raster Cost Surface and Least-Cost Path Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Population and Demographic Grids"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Open Geospatial Data (OpenStreetMap Census Satellite)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Remote Sensing for Site Assessment"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Spatial SQL with PostGIS"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Python Geospatial Stack (GeoPandas Shapely PyProj OSMnx)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Interactive Mapping and Flow Map Visualization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Cartographic Communication for Decision Makers"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Spatial Data Quality and Uncertainty"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Mathematical Programming and Exact Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Mixed-Integer Programming Formulation Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Big-M and Indicator Constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Linearization of Product Terms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Strengthening Formulations and Valid Inequalities"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Branch-and-Bound"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Branch-and-Cut"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Branch-and-Price"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lagrangian Relaxation and Subgradient Optimization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Benders Decomposition and Pareto-Optimal Cuts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Dantzig-Wolfe Decomposition and Column Generation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Dual Ascent and Dual Adjustment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Symmetry Breaking"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Preprocessing and Variable Fixing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Second-Order Cone and Nonlinear Programming for Planar Location"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Global Optimization for Nonconvex Location Problems"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Constraint Programming for Location"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Solver Selection and Tuning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Heuristics and Metaheuristics for Location",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Constructive Greedy Heuristics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Local Search and Neighborhood Structures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Interchange Heuristics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Simulated Annealing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tabu Search"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Genetic and Memetic Algorithms"
+        },
+        {
+          "item_index": 7,
+          "item_title": "GRASP"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Variable Neighborhood Search"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Iterated Local Search"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ant Colony and Particle Swarm Optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Matheuristics (Fix-and-Optimize and Local Branching)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lagrangian Heuristics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Parameter Tuning and Algorithm Benchmarking"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Performance Metrics for Heuristic Evaluation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Parallel and GPU-Accelerated Heuristics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Software Tools and Implementation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Excel Center-of-Gravity Template with SUMPRODUCT"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Excel Solver for Location Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "NumPy Implementation of Weighted Centroids"
+        },
+        {
+          "item_index": 4,
+          "item_title": "SciPy Optimization for Weber Problems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PuLP and Pyomo for Facility Location"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Google OR-Tools for Location Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gurobi CPLEX and HiGHS Workflows"
+        },
+        {
+          "item_index": 8,
+          "item_title": "JuMP and Julia Modeling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "R Packages for Spatial Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Algebraic Modeling Languages (AMPL and GAMS)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Commercial Network Design Platforms"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Pipelines and Reproducible Workflows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Unit Testing and Verification of Location Code"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Benchmark Instance Libraries (OR-Library TSPLIB)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Cloud Deployment of Location Models"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Building a Location Decision Support System"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Application Domains in Logistics and Transport",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distribution Center Network Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Retail Store Network Planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "E-Commerce Fulfillment Center Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dark Store and Micro-Fulfillment Siting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ship-from-Store Network Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cold Chain Facility Location"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Agri-Food Collection and Processing Hubs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Biomass and Biofuel Facility Location"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Waste Transfer and Recycling Facility Location"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Healthcare Facility and Blood Bank Location"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vaccine Distribution Network Design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Humanitarian Relief Warehouse Pre-Positioning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Disaster Shelter Location and Evacuation Planning"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Emergency Medical Service Station Location"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Fire and Police Station Location"
+        },
+        {
+          "item_index": 16,
+          "item_title": "School and Public Service Siting"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Spare Parts Depot Location"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Bike Share and Micromobility Station Location"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Public Transit Stop and Station Location"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Island and Archipelago Logistics Network Design"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Urban Freight Consolidation Centers"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Logistics Sprawl and Urban Land Use Dynamics"
+        },
+        {
+          "item_index": 23,
+          "item_title": "Rural Access and Last-Mile Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Site Selection Process Due Diligence and Implementation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Site Selection Project Lifecycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Requirements Definition and Site Specifications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Land Availability and Zoning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Permitting and Regulatory Compliance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Environmental Impact Assessment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Utilities and Infrastructure Access"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transportation Accessibility Assessment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Labor Availability and Wage Surveys"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Incentive Negotiation with Local Governments"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Real Estate Market Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Legal Title and Property Due Diligence"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Geotechnical and Flood Risk Studies"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Site Visits and Field Assessment"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Community and Stakeholder Engagement"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Implementation Planning and Ramp-Up"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Change Management in Network Transitions"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Post-Implementation Review and Benchmarking"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Public Sector Siting and Procurement Considerations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Model Validation Sensitivity and Decision Governance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Model Verification and Validation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Baseline Replication and Back-Casting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensitivity Analysis Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scenario Design and Stress Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tornado Charts and Break-Even Thresholds"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Granularity and Simplification Trade-Offs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Result Interpretation and Decision Communication"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Stakeholder Alignment and Executive Reporting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Assumption Logging and Documentation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Common Modeling Pitfalls and Failure Modes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ethics and Fairness in Location Decisions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Governance of Recurring Network Reviews"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Advanced Topics and Research Frontiers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Machine Learning for Location Problems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Predict-Then-Optimize Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Graph Neural Networks for Facility Location"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reinforcement Learning for Dynamic Location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Learning to Branch in Location MIPs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bilevel Optimization in Location"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Online and Dynamic Facility Location"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fair and Privacy-Preserving Facility Location"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Twins of Logistics Networks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Simulation-Based Network Evaluation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Autonomous Vehicles and Drones in Network Design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Crowdsourced and Shared Logistics Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Physical Internet and Open Logistics Networks"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Quantum and Annealing Approaches to Location"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Climate Transition and Network Redesign"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Real-Time Mobility Data for Demand Estimation"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Open Problems in Location Science"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Capstone Case Studies and Practice Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Single Warehouse Siting with Center-of-Gravity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multi-Plant Distribution Network Redesign"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Regional Distribution Network with p-Median"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Emergency Coverage Planning with MCLP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hub Network Design for Express Freight"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capacitated Facility Location with Fixed Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "City Logistics Micro-Hub Network"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Humanitarian Pre-Positioning Case"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Global Network Design Case"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Algorithm Benchmarking Project"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Center-of-Gravity Calculator Implementation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "End-to-End Location Analytics Pipeline"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1693 @@
+{
+  "topic": "Trade-Off Analysis: Cost vs. Speed vs. Resilience (Logistics, Transport, Supply Chain Context)",
+  "topic_slug": "tradeoff_analysis_cost_vs_speed_vs_resilience_logistics_transport_supply_chain_context",
+  "generated_at": "2026-10-01T13:05:47.870977",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Logistics, Transport and Supply Chain Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope of Supply Chain Management, Logistics and Transport"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physical, Information and Financial Flows"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supply Chain Stages, Tiers and Echelons"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Key Actors and Their Incentives"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shippers, Carriers, Forwarders and Brokers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Third Party and Fourth Party Logistics Providers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Network Nodes, Links and Flows"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Order Fulfillment and Order to Cash Cycle"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Push, Pull and Hybrid Supply Chains"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Service Levels and Core Logistics Metrics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Alignment of Supply Chain Strategy with Business Strategy"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Functional versus Innovative Product Supply Chains"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Efficient, Responsive and Resilient Supply Chain Archetypes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Principles of Tradeoff Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Anatomy of a Tradeoff"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scarcity, Constraints and Opportunity Cost"
+        },
+        {
+          "item_index": 3,
+          "item_title": "The Cost Speed Resilience Triangle"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Why All Three Cannot Be Maximized Together"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Marginal Analysis and Diminishing Returns"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Local versus Global Optimization and Suboptimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pareto Efficiency and the Pareto Frontier"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dominated and Non Dominated Alternatives"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Order Winners and Order Qualifiers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Satisficing versus Optimizing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Operational, Tactical and Strategic Tradeoff Horizons"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reversible versus Irreversible Decisions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Deliberate Prioritization and Intentional Sacrifice"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Differentiated Tradeoffs by Product and Customer Segment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "The Cost Dimension",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Total Cost Approach and Classic Logistics Tradeoffs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Total Landed Cost"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Total Cost of Ownership"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Logistics Cost Components"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fixed, Variable and Semi Variable Costs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Visible and Hidden Costs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Activity Based Costing for Logistics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cost to Serve Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inventory Carrying Cost"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Working Capital and Cash Conversion Cycle"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Freight Rate Structures and Accessorial Charges"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Fuel Cost Dynamics and Surcharge Mechanisms"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Currency and Exchange Rate Exposure"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Duties, Taxes and Trade Costs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Economies of Scale, Scope and Density"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Cost of Complexity and Product Variety"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Cost Reduction Levers and Benchmarking"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Cost Volatility and Budget Risk"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "The Speed Dimension",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lead Time Components and Order Cycle Time"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Transit Time versus Total Delivery Time"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dwell, Waiting and Idle Time"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Throughput and Velocity"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lead Time Variability and Reliability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time Based Competition"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Customer Willingness to Pay for Speed"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Time Sensitivity and Value of Time for Cargo"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Perishability, Obsolescence and Product Lifecycle Pressure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Delivery Promises and Promise Date Reliability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Expedited and Premium Freight"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cutoff Times and Scheduling Windows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Bottlenecks and Theory of Constraints"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Time Compression Economics and Parallel Processing"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Demand Sensing and Rapid Replenishment"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Agility and Responsiveness"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "The Resilience Dimension",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Resilience, Robustness, Agility and Antifragility"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Absorptive, Adaptive and Transformative Capacities"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vulnerability and Criticality Assessment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single Points of Failure"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time to Survive and Time to Recover"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Disruption Profile and Recovery Curve"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supply Chain Mapping and Dependency Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Concentration and Geographic Exposure"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Visibility as a Resilience Foundation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Critical Corridors, Hubs and Infrastructure Dependencies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Resilience Metrics and Indicators"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Resilience Maturity Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cost of Resilience and Return on Resilience"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Business Continuity Standards and Frameworks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Risk and Disruption Landscape",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Risk, Uncertainty and Ambiguity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk Categories and Disruption Typology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Probability and Impact Assessment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Black Swan and Gray Rhino Events"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bullwhip Effect and Demand Amplification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ripple Effects, Cascading Failures and Correlated Risks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Natural Hazard and Climate Risk"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Geopolitical and Trade Policy Risk"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pandemic and Public Health Risk"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Labor and Industrial Action Risk"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cyber and Technology Risk"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Infrastructure and Chokepoint Risk"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Supplier and Counterparty Risk"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cargo Loss, Damage, Theft and Piracy Risk"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Financial and Market Risk"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Risk Appetite and Risk Tolerance"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Risk Registers, Matrices and Leading Indicators"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Interactions Among Cost, Speed and Resilience",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost versus Speed Tradeoff"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cost versus Resilience Tradeoff"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Speed versus Resilience Tradeoff"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Three Way Tradeoff Surface"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lean versus Resilient Debate"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Efficiency and Fragility"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Economics of Slack, Buffers and Idle Capacity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hidden Fragility in Optimized Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Synergies Where Dimensions Align"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capability Investments That Relax Tradeoffs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Nonlinear and Threshold Effects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tradeoff Elasticity"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cost of Delay, Cost of Failure and Cost of Protection"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Short Term Savings versus Long Term Exposure"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Normal Operations versus Crisis Optimization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Mode Choice as a Cost Speed Resilience Decision"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Decision Analysis Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structuring the Decision Problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Defining Alternatives and Decision Criteria"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi Criteria Decision Analysis Overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Weighted Scoring Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Analytic Hierarchy Process"
+        },
+        {
+          "item_index": 6,
+          "item_title": "TOPSIS and Outranking Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Decision Trees and Expected Value"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Expected Utility and Risk Attitudes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Risk Adjusted Cost Comparison"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scenario Planning and Scenario Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Minimax Regret and Robust Decision Making"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Break Even Analysis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sensitivity and Tornado Analysis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Stress Testing and Reverse Stress Testing"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Cost Benefit Analysis and Net Present Value"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Real Options Thinking"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Failure Mode and Effects Analysis"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Bowtie Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Quantitative Foundations for Logistics Tradeoffs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Descriptive Statistics and Variability Measures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Probability Distributions for Demand and Lead Time"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Correlation and Dependence Between Risks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Value at Risk and Conditional Value at Risk"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bayesian Updating for Disruption Probabilities"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time Series Forecasting Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Forecast Error and Bias Measurement"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reliability and Availability Mathematics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Time Value of Money and Discounting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Unit Economics per Shipment, Pallet and Kilometer"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Collection, Cleaning and Quality"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Optimization and Multi Objective Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear Programming Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integer and Mixed Integer Programming"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi Objective Optimization Concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Weighted Sum, Epsilon Constraint and Goal Programming Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pareto Frontier Generation and Interpretation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Flow and Shortest Path Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transportation and Assignment Problems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vehicle Routing Problem and Variants"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Facility Location Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network Design Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Stochastic and Chance Constrained Programming"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Robust Optimization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Heuristics and Metaheuristics"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Solver Tools and Modeling Languages"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Model Assumptions, Validation and Limitations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Simulation and Systems Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Monte Carlo Simulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Discrete Event Simulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agent Based Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "System Dynamics and Feedback Loops"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Queueing Theory and Congestion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Little's Law and Flow Metrics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Twins for Logistics Networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Disruption Scenario Simulation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cascading Failure Modeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network Science Metrics for Resilience"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Experimental Design for Simulation Studies"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Calibration and Validation with Real Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Inventory and Buffer Tradeoffs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cycle, Safety, Pipeline and Anticipation Stock"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Economic Order Quantity and Variants"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reorder Point and Order Up To Policies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety Stock Under Demand and Lead Time Variability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Service Level versus Inventory Investment Curve"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Pooling and Centralization Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi Echelon Inventory Optimization and Positioning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ABC and XYZ Segmentation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Strategic Reserves and Buffer Stock Policies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Obsolescence, Shrinkage and Spoilage Risk"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Just in Time versus Just in Case"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Postponement and Late Stage Customization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Vendor Managed Inventory and Consignment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Network Design and Facility Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Network Design Objectives and Constraints"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Centralized versus Decentralized Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Number of Facilities and Transportation Cost Tradeoff"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hub and Spoke versus Point to Point Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distribution Center Location Decisions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Make Where, Store Where and Serve Where Decisions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regionalization and Localization Strategies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Facility Capacity and Flexibility"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Surge Capacity and Network Redundancy"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Own, Lease and Outsource Decisions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transshipment Hubs and Consolidation Centers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Network Resilience Assessment"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network Redesign Triggers and Transition Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Sourcing and Supplier Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Make or Buy Decisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single, Dual and Multiple Sourcing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supplier Segmentation and the Kraljic Matrix"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Global Sourcing versus Nearshoring and Reshoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Friendshoring and Regional Diversification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier Risk and Financial Health Assessment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sub Supplier and Tier N Visibility"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Strategic Partnerships and Supplier Collaboration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Total Cost of Ownership in Sourcing Decisions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Qualification of Alternative Suppliers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Component Shortages and Allocation Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Supplier Lead Time and Minimum Order Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Transport Modes, Routes and Carriers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modal Characteristics and Cost Speed Capacity Profiles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Road Freight Options"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rail Freight Options"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ocean Freight Options"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Air Freight Options"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inland Waterway and Coastal Shipping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pipeline Transport"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multimodal, Intermodal and Hybrid Services"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Modal Shift and Mode Selection Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Container and Equipment Choices"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Route Selection and Chokepoint Exposure"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Transit Time Reliability by Mode"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Slow Steaming and Speed Optimization"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Carrier Selection and Portfolio Allocation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Carrier Financial Stability and Capacity Risk"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Transport Operations and Capacity Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Full Truckload, Less Than Truckload and Parcel Tradeoffs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Shipment Size and Frequency Tradeoffs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Freight Consolidation and Deconsolidation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Milk Runs and Pooled Distribution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Backhaul and Empty Running"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fleet Sizing and Fleet Mix"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Own Fleet, For Hire and Dedicated Carriage Decisions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Route Planning, Scheduling and Dynamic Rerouting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Driver Availability and Labor Constraints"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Load Planning and Cube Utilization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Spot Market versus Contract Rates"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacity Cycles and Freight Market Dynamics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Peak Season Planning and Surge Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Carrier Performance Management"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Yard, Dock and Appointment Scheduling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Warehousing and Fulfillment Tradeoffs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Warehouse Functions and Flows"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Storage Strategies and Slotting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Picking Methods and Fulfillment Strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Automation versus Manual Labor Tradeoffs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Labor Flexibility and Peak Capacity"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Warehouse Capacity Utilization Curve"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cross Docking Operations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Order Accuracy and Quality Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inventory Accuracy and Cycle Counting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Packaging Design and Protection Tradeoffs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Returns and Reverse Logistics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Fulfillment Center Placement for Ecommerce"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Warehouse Continuity, Security and Backup Sites"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Last Mile and Urban Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Last Mile Cost Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Delivery Speed Tiers and Customer Expectations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Delivery Density and Route Economics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Delivery Time Windows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pickup Points, Lockers and Consolidated Delivery"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Micro Fulfillment and Dark Stores"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Crowdsourced and Gig Delivery Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Failed Delivery and Redelivery Costs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Urban Access Restrictions and Congestion"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Alternative Delivery Vehicles"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Peak Demand and Capacity Surges"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Remote, Rural and Island Delivery Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Global Trade, Ports and Customs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "International Trade Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Incoterms and Risk Transfer Points"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Customs Clearance and Trade Documentation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tariffs, Duties and Trade Agreements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trade Compliance, Sanctions and Export Controls"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Free Trade Zones and Bonded Warehousing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pre Clearance and Trusted Trader Programs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trade Finance and Payment Instruments"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Port Operations, Congestion and Container Dwell"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Container Repositioning and Equipment Availability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shipping Alliances, Blank Sailings and Schedule Reliability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Air Cargo Capacity and Belly Space"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cross Border Trucking and Border Delays"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Trade Policy Shocks and Rerouting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Resilience Strategies and Recovery Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Redundancy Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Flexibility Strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buffer Strategy Selection Across Stock, Capacity and Time"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Route and Mode Diversification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Product and Process Standardization and Modularity"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workforce Cross Training and Flexibility"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Collaboration, Information Sharing and Capacity Pooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Chain Control Towers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Early Warning Systems and Trigger Points"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Business Continuity Planning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Contingency Playbooks and Crisis Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Rapid Reconfiguration and Recovery Execution"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Financial Resilience and Liquidity Buffers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Risk Transfer Through Insurance and Hedging"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Resilience Investment Prioritization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Post Disruption Review and Learning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Contracts, Pricing and Commercial Mechanisms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Service Level Agreements, Incentives and Penalties"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fixed Price versus Variable Price Contracts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Index Linked Pricing and Fuel Adjustment Clauses"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Volume Commitments and Minimum Quantity Terms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Capacity Reservation and Option Contracts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Sharing and Gain Sharing Arrangements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Force Majeure and Liability Clauses"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Demurrage and Detention Terms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Contract Duration and Flexibility Tradeoffs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Procurement Auctions and Competitive Tendering"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Dynamic Pricing for Transport Services"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Outsourcing Contracts and Provider Governance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Technology, Data and Visibility",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transportation Management Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Warehouse Management Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Enterprise Resource Planning Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supply Chain Planning Platforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real Time Visibility and Tracking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Internet of Things and Telematics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Electronic Data Interchange and Application Programming Interfaces"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Master Data and Data Governance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Predictive Analytics and Disruption Prediction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Artificial Intelligence for Decision Support"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Blockchain and Traceability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Robotics, Automation, Autonomous Vehicles and Drones"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cybersecurity in Logistics Operations"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Technology Investment Business Cases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Sustainability, Compliance and Regulatory Tradeoffs",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Extending the Triangle with Sustainability and Compliance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Carbon Accounting and Emissions Measurement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Emissions Profiles by Transport Mode"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cost Speed Resilience and Carbon Tradeoffs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Alternative Fuels and Energy Transition"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Carbon Pricing and Emissions Regulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Circular Supply Chains and Reverse Flows"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Packaging and Waste Tradeoffs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Responsible Sourcing and Social Compliance"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supply Chain Due Diligence Regulations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transport Safety, Labor and Driver Hours Regulation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Green Premium and Customer Willingness to Pay"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Climate Adaptation and Resilient Infrastructure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Sector Specific Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Retail, Fashion and Consumer Goods"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ecommerce and Omnichannel Fulfillment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Automotive, Electronics and Industrial Manufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Food and Agricultural Logistics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cold Chain and Temperature Controlled Logistics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pharmaceutical and Healthcare Logistics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Energy, Bulk and Commodity Logistics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Construction and Project Cargo"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hazardous Materials and Dangerous Goods"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Humanitarian and Disaster Relief Logistics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Public Sector and Defense Logistics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Archipelagic and Island Economy Logistics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Emerging Market Infrastructure Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Case Studies in Disruption and Tradeoff Decisions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Case Study Method for Tradeoff Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pandemic Era Container and Capacity Crisis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Suez Canal Blockage"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Red Sea Rerouting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hanjin Shipping Collapse"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Japan Earthquake and Automotive Supply Disruption"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thailand Floods and Electronics Supply Disruption"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Global Semiconductor Shortage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cyber Attack on a Global Carrier"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Port Labor Strike Scenarios"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Tariff Escalation and Network Rerouting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Typhoon Response and Humanitarian Logistics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Lean Success and Failure Comparisons"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cross Case Pattern Analysis and Lessons Learned"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Organization, Behavior and Governance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cross Functional Alignment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Incentives and Metrics That Shape Tradeoff Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sales and Operations Planning and Integrated Business Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cognitive Biases in Tradeoff Decisions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Risk Culture and Psychological Safety"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Decision Rights and Escalation Paths"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stakeholder Mapping and Negotiation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Communicating Tradeoffs to Executives"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Building the Business Case for Resilience"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Balanced Scorecards and Performance Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Change Management and Adoption"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Continuous Improvement and Learning Loops"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ethics and Social Responsibility in Tradeoff Decisions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Applied Practice and Capstone Methodology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Problem Framing and Scoping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Collection and Baseline Establishment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Defining Criteria, Weights and Constraints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Generating Alternative Strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Building the Evaluation Model"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Testing Robustness of Recommendations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Visualizing Tradeoffs with Pareto, Radar and Tornado Charts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Writing a Tradeoff Decision Memo"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Implementation Roadmap and Pilot Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Monitoring, Triggers and Reassessment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Post Implementation Review"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Templates and Checklists for Tradeoff Analysis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Worked End to End Examples"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Common Pitfalls and Failure Modes"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Mastery Assessment and Practice Scenarios"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3323 @@
+{
+  "topic": "Network Optimization & Linear Programming (Logistics, Transport, Supply Chain Context)",
+  "topic_slug": "network_optimization_linear_programming_logistics_transport_supply_chain_context",
+  "generated_at": "2026-10-01T13:05:49.033266",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Optimization Modeling Foundations for Logistics and Supply Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of optimization in logistics, transportation, and supply chain decisions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Strategic, tactical, and operational planning levels"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Descriptive, predictive, and prescriptive analytics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Anatomy of an optimization model: variables, objective, constraints, parameters"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Taxonomy of optimization problems: LP, IP, MIP, NLP, stochastic, robust"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Linear programming assumptions: proportionality, additivity, divisibility, certainty"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supply chain structure and flows from suppliers to customers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Translating business problems into mathematical models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Optimization modeling lifecycle from problem definition to deployment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Model validation, verification, and sanity checking"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Common modeling pitfalls and good modeling practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Mathematical and Computational Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vectors, matrices, and matrix operations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Linear independence, rank, and basis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Systems of linear equations and Gaussian elimination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Convex sets, convex functions, and convex combinations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hyperplanes, halfspaces, polyhedra, and extreme points"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Gradients, Hessians, and unconstrained optimality conditions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Probability and expectation for planning under uncertainty"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Algorithm analysis and Big O notation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Computational complexity: P, NP, NP hard, NP complete"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Problem reductions and the hardness of logistics problems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data structures for algorithms: arrays, heaps, queues, hash tables"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Numerical precision, floating point error, and tolerances"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Modeling Languages and Optimization Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Spreadsheet modeling and Excel Solver"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Algebraic modeling languages: AMPL, GAMS, AIMMS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Python modeling: Pyomo, PuLP, Gurobipy, CVXPY, linopy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "JuMP and the Julia optimization ecosystem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Google OR Tools modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Commercial solvers: Gurobi, CPLEX, Xpress, COPT, MOSEK"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Open source solvers: HiGHS, SCIP, CBC, GLPK"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Solver selection and licensing considerations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Separation of model and data"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network and graph libraries: NetworkX, igraph, OR Tools graph"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Routing tools: OSRM, Valhalla, VROOM, PyVRP"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Benchmark libraries: MIPLIB, TSPLIB, CVRPLIB, OR Library"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Version control, testing, and reproducibility for models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Linear Programming Formulation Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Decision variables, objective function, and constraint design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Standard form and canonical form"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Slack, surplus, and artificial variables"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Free variables and variable bounds"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Graphical solution method for two variables"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Feasible region, optimal vertex, and alternative optima"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Infeasibility and unboundedness"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Flow balance and inventory balance constraints"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Capacity and linking constraints"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Linearizing absolute values"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Minimax and maximin objectives"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Piecewise linear convex cost functions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Fractional objectives and the Charnes Cooper transformation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Goal programming and deviation variables"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Classic Linear Programming Models in Logistics and Supply Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Product mix and resource allocation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Blending and diet problems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi period production and inventory planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Aggregate planning with workforce, overtime, and subcontracting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distribution and allocation models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capacity allocation across plants, warehouses, and carriers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fleet allocation and relaxed vehicle assignment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Workforce and shift scheduling relaxations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data envelopment analysis for depot and carrier efficiency"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Two person zero sum games as linear programs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Least absolute deviation and Chebyshev regression as linear programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Geometry and Theory of Linear Programming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fundamental theorem of linear programming"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Basic solutions and basic feasible solutions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Equivalence of vertices, extreme points, and basic feasible solutions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Degeneracy and its geometric meaning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Adjacent vertices and edges of polyhedra"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Representation theorem for polyhedra"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Recession cones and unbounded directions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Farkas lemma and theorems of the alternative"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Optimality conditions for linear programs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Existence of optimal solutions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Simplex Method",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Basic and nonbasic variables"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Simplex tableau and dictionary forms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Entering variable selection and reduced costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Minimum ratio test and leaving variable selection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pivoting operations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Big M method"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Two phase simplex method"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Degeneracy, stalling, and cycling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bland's rule and lexicographic anti cycling rules"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Revised simplex method"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Bounded variable simplex method"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Basis factorization and update schemes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Pricing strategies: Dantzig, steepest edge, devex"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Warm starts and basis reuse"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Worst case versus practical performance of simplex"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Duality Theory",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Constructing the dual from the primal"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Primal dual conversion rules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Weak duality theorem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Strong duality theorem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Complementary slackness conditions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Economic interpretation of dual variables"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Shadow prices and reduced costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dual simplex method"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Primal dual algorithms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Certificates of infeasibility and unboundedness"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Duality in shortest path, maximum flow, and minimum cost flow"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lagrangian view of LP duality"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Dual prices for lane, capacity, and resource valuation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Sensitivity Analysis and Parametric Programming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Allowable ranges for objective coefficients"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Allowable ranges for right hand sides"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Changes in constraint matrix coefficients"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Adding new variables and new constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Simultaneous changes and the hundred percent rule"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Parametric objective and right hand side analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interpreting solver sensitivity reports"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Degeneracy caveats for shadow prices"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario and what if analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capacity expansion evaluation using dual values"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Interior Point Methods and Modern LP Algorithms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Barrier functions and the central path"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Primal dual interior point methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Predictor corrector methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Karmarkar's projective algorithm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ellipsoid method and polynomial solvability of LP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Crossover to basic solutions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Simplex versus interior point trade offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Presolve techniques for linear programs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scaling and numerical conditioning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "First order methods for large scale LP such as PDLP"
+        },
+        {
+          "item_index": 11,
+          "item_title": "GPU accelerated and parallel LP solving"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Decomposition Methods for Large Scale LP",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Block angular and staircase structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dantzig Wolfe decomposition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Column generation fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Benders decomposition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lagrangian relaxation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Subgradient optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bundle methods and dual stabilization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Kelley's cutting plane method"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Row and constraint generation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Price directive versus resource directive decomposition"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Convergence and tailing off behavior"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Parallel and distributed decomposition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Network Modeling Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Graph terminology: nodes, arcs, edges, paths, cycles, trees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Directed, undirected, bipartite, and multigraphs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network representations: adjacency matrix, adjacency list, incidence matrix"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supply, demand, and transshipment nodes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Flow conservation and capacity constraints"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lower bounds on flows and circulations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Arc based versus path based formulations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Node splitting and node capacities"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Super source and super sink constructions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Relationships among network flow problem families"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Connectivity, strongly connected components, and cuts"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Graph traversal: breadth first and depth first search"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Total unimodularity and integrality of network matrices"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Spanning tree structure of basic solutions"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Modeling logistics systems as graphs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Shortest Path Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Shortest path as an LP and network flow problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Label setting and label correcting frameworks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dijkstra's algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bellman Ford algorithm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shortest paths in directed acyclic graphs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Negative cycles and their detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Priority queue implementations and complexity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Floyd Warshall algorithm"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Johnson's algorithm for all pairs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "A star search and admissible heuristics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Bidirectional search"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Contraction hierarchies and road network speedup techniques"
+        },
+        {
+          "item_index": 13,
+          "item_title": "K shortest paths"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Resource constrained shortest paths"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Time dependent shortest paths"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Turn penalties and turn restrictions"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Multi criteria and reliable shortest paths"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Applications: route planning, lane selection, and navigation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Maximum Flow and Minimum Cut",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Maximum flow problem formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Residual networks and augmenting paths"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Max flow min cut theorem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ford Fulkerson method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Edmonds Karp algorithm"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dinic's algorithm"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capacity scaling algorithms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Push relabel algorithms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multiple source and multiple sink problems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Node capacitated maximum flow"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Feasible flows with lower bounds"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Global minimum cut and Gomory Hu trees"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network reliability and vulnerability analysis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Applications: terminal throughput, pipeline capacity, evacuation, bottleneck identification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Minimum Cost Flow Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Minimum cost flow formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Optimality conditions: negative cycles, reduced costs, node potentials"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cycle canceling algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Successive shortest path algorithm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Primal dual algorithm for minimum cost flow"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Out of kilter algorithm"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Network simplex algorithm"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capacity scaling and cost scaling algorithms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Strongly polynomial algorithms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Problem transformations into minimum cost flow"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Generalized network flows with gains and losses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Convex cost network flows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Minimum cost flow with side constraints"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Sensitivity analysis for network flows"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Applications: distribution planning, container repositioning, fleet flow, production inventory networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Transportation Problem",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transportation problem formulation and tableau"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Balanced and unbalanced problems with dummy nodes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Northwest corner method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Least cost method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vogel's approximation method"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stepping stone method"
+        },
+        {
+          "item_index": 7,
+          "item_title": "MODI method"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transportation simplex algorithm"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Degeneracy in transportation problems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Prohibited routes and route capacities"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sensitivity analysis in transportation problems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Bottleneck and time minimizing transportation problems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Fixed charge transportation problem"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Multi product and multi stage transportation problems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Applications: plant to warehouse allocation, sourcing, and distribution planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Transshipment and Hub Network Flows",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transshipment problem formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Conversion of transshipment to transportation form"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Intermediate nodes: cross docks, hubs, ports, terminals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Capacitated transshipment and node throughput limits"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi echelon distribution flow models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hub and spoke flow models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Direct shipping versus consolidation trade offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lateral transshipment in inventory systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Assignment and Matching Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Assignment problem formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hungarian algorithm"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Auction algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Unbalanced and maximization assignment problems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bottleneck assignment problem"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Generalized assignment problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quadratic assignment problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Maximum cardinality bipartite matching"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hall's marriage theorem and König's theorem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Weighted matching in general graphs and the blossom algorithm"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Stable matching and the Gale Shapley algorithm"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Applications: driver to load matching, dock door assignment, task allocation, ride matching"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Spanning Trees and Tree Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Minimum spanning tree problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Kruskal's algorithm"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Prim's algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Boruvka's algorithm"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cut and cycle optimality conditions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Matroids and greedy optimality"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Degree constrained and capacitated spanning trees"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Minimum arborescence and Edmonds algorithm"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Steiner tree problem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Spanning tree LP formulations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Applications: pipeline layout, backbone design, collection trees"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Multi Commodity Network Flows",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Arc based and path based multi commodity formulations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Coupled bundle capacity constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Minimum cost multi commodity flow"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Maximum multi commodity flow and concurrent flow"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fractional solutions and integrality gaps"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Unsplittable and single path flows"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Price directive decomposition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Resource directive decomposition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Column generation for path formulations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lagrangian relaxation of bundle constraints"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fixed charge multi commodity flows"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Applications: freight consolidation, LTL networks, rail blocking, liner shipping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Dynamic Network Flows and Time Expanded Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Space time network construction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Holdover arcs and storage modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Flows over time and transit times"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quickest flow and earliest arrival flow"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Time discretization trade offs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dynamic discretization discovery"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dynamic transshipment and inventory networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fleet and container repositioning models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Time windows in network models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Rolling horizon implementation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Project Networks and Critical Path Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Activity on node and activity on arc representations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Critical path method"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Slack, float, and critical activities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PERT and probabilistic activity durations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Project crashing and time cost trade offs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Linear programming formulation of crashing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Resource constrained project scheduling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Project planning for facility rollouts and network migrations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Dynamic Programming and Sequential Decision Making",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principle of optimality and Bellman equations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forward and backward recursion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dynamic programming for knapsack and resource allocation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dynamic programming for routing subproblems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Held Karp dynamic programming for TSP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Curse of dimensionality and state space reduction"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stochastic dynamic programming"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Markov decision processes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Value iteration and policy iteration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Approximate dynamic programming"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reinforcement learning for sequential logistics decisions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Rolling horizon and model predictive control"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Online optimization and competitive analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Integer Programming Formulation Techniques",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Why integer variables: indivisibility, logic, and fixed costs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Binary variables and logical constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Big M constraints and tightening"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Indicator constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fixed charge and setup cost modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Either or and if then constraints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Disjunctive programming"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Set covering, set packing, and set partitioning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Knapsack and multiple knapsack constraints"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Semi continuous and minimum batch size variables"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Piecewise linear nonconvex functions with binary variables"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Special ordered sets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Quantity discounts and economies of scale"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Linearizing products of binary variables"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Symmetry in formulations"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Strong versus weak formulations"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Extended formulations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Integer Programming Solution Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "LP relaxation and integrality gap"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Complete and implicit enumeration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Branch and bound"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Branching variable and node selection strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Strong branching and reliability branching"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cutting plane methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gomory fractional and mixed integer cuts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mixed integer rounding cuts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cover cuts and lifted cover inequalities"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Flow cover and flow path inequalities"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Clique and odd hole cuts"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Branch and cut"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Preprocessing, probing, and bound tightening"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Primal heuristics: rounding, diving, feasibility pump, RINS"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Lagrangian relaxation for integer programs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Optimality gaps, bounds, and termination criteria"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Symmetry handling in branch and bound"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Parallel branch and bound"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Polyhedral Theory and Valid Inequalities",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Convex hulls and integer hulls"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Valid inequalities, facets, and dimension"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Chvatal Gomory closure and rank"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lifting techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Total dual integrality"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ideal and perfect formulations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Polyhedra of knapsack, set covering, and matching problems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Polyhedra of the traveling salesman problem"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Separation problems and polynomial separation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Disjunctive cuts and lift and project"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Packing, Cutting, and Loading Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Knapsack problem variants"
+        },
+        {
+          "item_index": 2,
+          "item_title": "One dimensional bin packing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cutting stock problem and Gilmore Gomory column generation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Arc flow formulations for packing problems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Two dimensional packing and strip packing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Three dimensional container loading"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pallet loading and mixed pallet building"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Loading constraints: stability, fragility, last in first out"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Routing with two dimensional and three dimensional loading constraints"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ship stowage and container stacking"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Packing heuristics: first fit, best fit, extreme points"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Facility Location Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classification of location models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Center of gravity and continuous location"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Weber problem and Weiszfeld algorithm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "P median problem"
+        },
+        {
+          "item_index": 5,
+          "item_title": "P center problem"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Set covering location problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maximal covering location problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Uncapacitated facility location problem"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Capacitated facility location problem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Single source versus multiple source assignment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multi echelon facility location"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Dynamic and multi period location"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Location inventory models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Hub location problems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Reverse logistics and closed loop network location"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Competitive facility location"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Lagrangian, dual ascent, and Benders approaches to location"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Service territory design and districting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Network Design Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fixed charge network design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Capacitated network design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi commodity capacitated fixed charge network design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cut set, flow cover, and metric inequalities"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Service network design for freight carriers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hierarchical and hub and spoke network design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Strategic supply chain network design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transportation network design: link addition and expansion"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi period and phased network design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Benders and relaxation based algorithms for network design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Survivable and resilient network design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Network interdiction and protection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Traveling Salesman and Arc Routing Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Traveling salesman problem formulations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Miller Tucker Zemlin constraints"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dantzig Fulkerson Johnson subtour elimination constraints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Flow based and time indexed formulations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Subtour separation by minimum cut"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Held Karp relaxation and one tree bounds"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Branch and cut for the TSP"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Nearest neighbor and insertion heuristics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Christofides algorithm"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Two opt and three opt local search"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Or opt moves"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lin Kernighan and LKH heuristics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Asymmetric TSP"
+        },
+        {
+          "item_index": 14,
+          "item_title": "TSP with time windows"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Prize collecting TSP and orienteering"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Chinese postman problem"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Rural postman problem"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Capacitated arc routing problem"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Vehicle Routing Problems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capacitated vehicle routing problem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Two index, three index, and set partitioning formulations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rounded capacity cuts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vehicle routing with time windows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pickup and delivery problem"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dial a ride problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Backhauls and mixed loads"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Heterogeneous fleet VRP"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi depot VRP"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Open VRP"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Split delivery VRP"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Multi trip and multi compartment VRP"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Periodic VRP"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Inventory routing problem"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Production routing problem"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Location routing problem"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Two echelon VRP"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Electric vehicle routing with charging"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Stochastic and dynamic VRP"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Clarke Wright savings algorithm"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Sweep algorithm and cluster first route second"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Route improvement operators: relocate, exchange, cross exchange"
+        },
+        {
+          "item_index": 23,
+          "item_title": "Tabu search for VRP"
+        },
+        {
+          "item_index": 24,
+          "item_title": "Adaptive large neighborhood search for VRP"
+        },
+        {
+          "item_index": 25,
+          "item_title": "Hybrid genetic search for VRP"
+        },
+        {
+          "item_index": 26,
+          "item_title": "Hours of service, break scheduling, and driver regulations"
+        },
+        {
+          "item_index": 27,
+          "item_title": "Rich VRP and real world side constraints"
+        },
+        {
+          "item_index": 28,
+          "item_title": "Benchmark instances and evaluation methodology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Column Generation, Branch and Price, and Labeling Algorithms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Restricted master problem and pricing subproblem"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dantzig Wolfe reformulation for integer programs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Set partitioning master problems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Elementary shortest path problem with resource constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Labeling algorithms and dominance rules"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ng route and cycle elimination relaxations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bidirectional labeling and completion bounds"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dual stabilization techniques"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Branching rules: Ryan Foster, arc, and variable branching"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Subset row cuts and robust cuts"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Diving and restricted master heuristics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Applications: cutting stock, VRP, crew scheduling, generalized assignment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Scheduling and Resource Allocation in Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scheduling problem classification and notation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Single machine, parallel machine, flow shop, and job shop models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time indexed and precedence based formulations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Dispatching rules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Appointment scheduling for docks, gates, and yards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dock door assignment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Staff scheduling and rostering"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Maintenance scheduling for fleets"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Real time rescheduling under disruptions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Crew, Fleet, and Timetable Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Timetable design and periodic timetabling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Line planning and frequency setting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vehicle scheduling as a minimum cost flow problem"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi depot vehicle scheduling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Crew pairing as set partitioning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Crew rostering and work rules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fleet assignment problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Aircraft routing and tail assignment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Rolling stock and locomotive assignment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Integrated vehicle and crew scheduling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Robust scheduling and delay buffers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Disruption management and recovery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Production, Inventory, and Lot Sizing Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Aggregate production planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Master production scheduling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Material requirements planning and bill of materials explosion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Economic order quantity and extensions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Newsvendor model and base stock policies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Uncapacitated lot sizing and Wagner Whitin"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Capacitated lot sizing problem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi level lot sizing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Setup times and setup carryover"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Strong formulations for lot sizing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Joint replenishment problem"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Production and distribution planning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi echelon inventory optimization"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Safety stock placement and guaranteed service models"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Inventory allocation and fair share allocation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Supply Chain Network Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Strategic network design versus tactical network planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply chain master planning models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sales and operations planning optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Capacity planning and expansion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Make versus buy and outsourcing decisions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi sourcing and source allocation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Distribution requirements planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Available to promise and order promising"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Global supply chain models: duties, tariffs, exchange rates"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cost to serve and customer profitability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Inventory positioning and postponement"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Milk run and inbound logistics design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Sourcing and Procurement Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supplier selection and order allocation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quantity discount and volume discount modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Combinatorial auctions and winner determination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transportation procurement and lane bidding"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Carrier selection and contract allocation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bid evaluation with side constraints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spot versus contract carrier trade offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capacity reservation and option contracts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Freight Transportation Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Freight system overview and cost structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Freight rate structures and cost functions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Mode choice and modal split optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Full truckload versus less than truckload planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Load consolidation and shipment pooling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tour planning and driver assignment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fleet sizing and fleet mix"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Empty vehicle repositioning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Drayage and container pickup and delivery"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Intermodal network optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Backhaul matching and load boards"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Collaborative transportation and horizontal cooperation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Road Freight and Last Mile Delivery",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Urban freight and city logistics models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Last mile network design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Delivery time window assignment and slot management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parcel locker and pickup point location"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Same day delivery and dynamic dispatching"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Crowdsourced and gig delivery optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi echelon urban distribution with satellites"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Delivery zone design and territory balancing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Failed delivery and returns handling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hazardous materials routing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Maritime and Port Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Liner shipping network design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ship scheduling and tramp shipping"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fleet deployment and vessel speed optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Container ship stowage planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Empty container repositioning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Berth allocation problem"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quay crane assignment and scheduling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Container yard storage and stacking"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Terminal truck scheduling and gate operations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hinterland and port inland transport"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Weather routing and fuel bunkering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Rail Transport Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Railway infrastructure and capacity modeling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rail freight service design and train blocking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Train timetabling and conflict resolution"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Train routing and platform assignment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Railcar distribution and fleet management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Yard operations and shunting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maintenance and track possession scheduling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Real time train dispatching and rescheduling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Air Transport Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Airline network and hub design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Schedule design and frequency planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gate and stand assignment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Runway sequencing and slot allocation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Air traffic flow management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Airport ground handling and baggage operations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Air cargo network and capacity planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Irregular operations and recovery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Public Transit and Urban Mobility",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transit network and route design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Frequency setting and headway optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stop location and spacing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transfer synchronization and timed transfers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Demand responsive transit"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ride sharing and pooling optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Bike and scooter sharing rebalancing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electric bus charging scheduling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Autonomous vehicle fleet dispatching"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Warehouse and Distribution Center Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Warehouse layout and design optimization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Storage location assignment and slotting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Receiving and put away optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Order batching and wave planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Order picking routing as a TSP variant"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Zone picking and pick path design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Workforce planning and task interleaving"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cross docking operations planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Automated storage and retrieval systems scheduling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Robotic and goods to person systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Inventory allocation across distribution centers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Dock capacity and truck loading sequencing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Revenue Management and Pricing in Transport",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capacity based pricing fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network revenue management as a linear program"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bid price control and displacement costs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Booking limits and nested protection levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Choice based network revenue management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Overbooking models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Freight revenue management and spot pricing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Demand estimation and price elasticity modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Stochastic Programming and Robust Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources of uncertainty in logistics and supply chains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Two stage stochastic programming with recourse"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multi stage stochastic programming"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scenario generation and reduction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sample average approximation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Value of the stochastic solution and expected value of perfect information"
+        },
+        {
+          "item_index": 7,
+          "item_title": "L shaped method and stochastic Benders decomposition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Progressive hedging"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Chance constrained programming"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Robust optimization with box, ellipsoidal, and polyhedral uncertainty sets"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Budgeted uncertainty and the Bertsimas Sim approach"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Adjustable robust optimization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Distributionally robust optimization"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Risk measures: value at risk and conditional value at risk"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Stochastic network flows, routing, and location under uncertainty"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Out of sample testing of stochastic solutions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Multi Objective Optimization and Goal Programming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Pareto optimality and efficient frontiers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Weighted sum method"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Epsilon constraint method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lexicographic and preemptive optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Goal programming: weighted and preemptive"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Compromise programming and Tchebycheff methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi objective shortest path and network flow"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trade offs among cost, service, and emissions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Fairness, equity, and balanced workload objectives"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Multi criteria decision methods: AHP and TOPSIS"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Nonlinear, Convex, and Conic Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Convex programming essentials"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Karush Kuhn Tucker conditions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lagrangian duality for nonlinear programs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quadratic programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Second order cone programming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mixed integer quadratic and conic programming"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Piecewise linear approximation of nonlinear functions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Outer approximation and generalized Benders decomposition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Mixed integer nonlinear programming overview"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nonlinear cost functions: economies of scale, congestion, fuel consumption"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Nonlinear network flow problems and the Frank Wolfe algorithm"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Global optimization and spatial branch and bound"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Equilibrium, Bilevel, and Game Theoretic Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Wardrop user equilibrium and system optimum"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Traffic assignment problem"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Price of anarchy and congestion externalities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Spatial price equilibrium"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Variational inequalities and complementarity problems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bilevel optimization fundamentals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stackelberg games and leader follower models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Toll setting and network pricing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Attacker defender and network interdiction models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cooperative game theory: Shapley value, core, nucleolus"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cost allocation in collaborative logistics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Supply chain contracts and coordination"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Heuristics and Metaheuristics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Constructive and greedy heuristics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Local search and neighborhood structures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "First improvement versus best improvement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Simulated annealing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tabu search"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Variable neighborhood search"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Iterated local search"
+        },
+        {
+          "item_index": 8,
+          "item_title": "GRASP"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Large neighborhood search and adaptive large neighborhood search"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Genetic and memetic algorithms"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ant colony optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Particle swarm optimization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi objective evolutionary algorithms such as NSGA II"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Solution encoding and constraint handling"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Parameter tuning and automated algorithm configuration"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Statistical comparison of heuristics"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Approximation algorithms and performance guarantees"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Matheuristics and Hybrid Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Relax and fix"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fix and optimize"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Local branching"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Relaxation induced neighborhood search"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lagrangian heuristics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Heuristic column generation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Route recombination via set partitioning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Constraint programming basics: domains, propagation, search"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Global constraints for scheduling and routing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "CP SAT modeling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hybrid constraint programming and mixed integer programming"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Warm starting exact solvers with heuristic solutions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Simulation and Queueing Models for Logistics Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discrete event simulation fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Monte Carlo simulation for supply chain risk"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Queueing theory basics: Poisson arrivals, exponential service, multiple servers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Queueing models for terminals, gates, and docks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agent based simulation of logistics systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation optimization methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Validating optimization solutions through simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital twins of supply chains and networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "Solver Performance Engineering and Debugging",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reading and interpreting solver logs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Solver parameters and automated tuning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Formulation tightening for performance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Big M selection and numerical tolerances"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scaling and numerical issues"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Diagnosing infeasibility with IIS and relaxations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "MIP starts, warm starts, and solution hints"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Callbacks, lazy constraints, and user cuts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Symmetry breaking in practice"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Time limits, gap tolerances, and anytime behavior"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Solution pools and multiple solutions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Unit testing and regression testing of models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Benchmark design and performance profiling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Data, Geospatial, and Cost Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data sources: ERP, TMS, WMS, telematics, and order histories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data cleaning, aggregation, and customer clustering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Demand aggregation and forecast inputs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Geocoding and address standardization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distance and travel time matrices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Road network data and OpenStreetMap"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Straight line versus road distances and circuity factors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Time dependent travel times and traffic data"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transportation cost structures and tariffs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fixed, variable, and step cost estimation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Inventory carrying and warehouse cost modeling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Service level and penalty cost modeling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Handling missing and uncertain data"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Network and flow visualization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Deployment, Integration, and Decision Support",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Optimization inside TMS, WMS, ERP, and advanced planning systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Batch versus real time optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Event driven reoptimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "REST APIs and microservices for optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Containerization and cloud deployment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Monitoring, logging, and model governance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Decision support interface design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Explainability of optimization results"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Human in the loop planning and overrides"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scenario management and what if tooling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "KPI design and performance measurement"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Business case development and change management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Machine Learning, AI, and Emerging Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predict then optimize workflows"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Decision focused learning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Learning to branch and learning to cut"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Algorithm selection and solver configuration with machine learning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Neural networks for combinatorial optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Graph neural networks for routing and network problems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reinforcement learning for routing and dispatching"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Embedding trained models in mixed integer programs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Large language models for optimization formulation and code generation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Validation of AI generated optimization models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Drone and autonomous vehicle delivery optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Autonomous mobile robots in warehouses"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Physical internet and hyperconnected logistics"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Quantum and quantum inspired optimization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Sustainable and Green Logistics Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Emissions accounting and carbon footprint models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pollution routing problem"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Carbon constrained and carbon tax network design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electric vehicle fleet planning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Charging station location and scheduling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Circular economy and closed loop supply chains"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reverse logistics network optimization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Green intermodal and modal shift"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Packaging optimization and waste reduction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Humanitarian Logistics and Supply Chain Resilience",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Disaster relief network design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prepositioning of relief inventory"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Last mile relief distribution"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Evacuation planning and flows over time"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Medical supply and vaccine distribution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cold chain and perishable goods logistics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Resilient network design and redundancy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier diversification and risk pooling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Stress testing supply chains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "Case Studies and Capstone Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distribution network redesign for a retailer"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Production and distribution planning for a manufacturer"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Last mile routing for a parcel carrier"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Warehouse location and capacity expansion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fleet sizing and mix for a regional carrier"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Container terminal operations planning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Rail freight blocking and service design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Airline schedule and crew planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Humanitarian relief distribution plan"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Spare parts network optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Presenting results and recommendations to executives"
+        },
+        {
+          "item_index": 12,
+          "item_title": "End to end capstone optimization project"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Mastery Path and Professional Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reading and critiquing operations research literature"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reproducing published algorithms and results"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Experimental methodology and benchmarking"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Writing technical reports and papers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Open source contribution and community engagement"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Optimization competitions and challenge problems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ethics and responsible use of optimization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Building a portfolio of models and projects"
+        }
+      ]
+    }
+  ]
+}

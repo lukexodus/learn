@@ -1,0 +1,2371 @@
+{
+  "topic": "Omnichannel & Direct-to-Consumer (DTC) Design (Logistics, Transport, Supply Chain Context)",
+  "topic_slug": "omnichannel_directtoconsumer_dtc_design_logistics_transport_supply_chain_context",
+  "generated_at": "2026-10-01T13:17:38.566155",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Omnichannel and DTC Commerce",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Retail Evolution from Single Channel to Omnichannel"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Omnichannel Versus Unified Commerce"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Direct to Consumer Models and Definitions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "B2C, B2B, B2B2C, and Hybrid Selling Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "DTC Versus Wholesale Versus Marketplace Distribution"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sales Channel Taxonomy: Stores, Web, Mobile App, Marketplace, Social, Call Center"
+        },
+        {
+          "item_index": 7,
+          "item_title": "The Customer Promise: Speed, Cost, Choice, Convenience, Reliability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Product, Information, Cash, and Returns Flows"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Roles of Merchandising, Ecommerce, Stores, Logistics, and Finance"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Key Ecosystem Players: Brands, Retailers, Carriers, 3PLs, Marketplaces"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Omnichannel Capability Maturity Models"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Core Terminology and Metric Glossary"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Supply Chain and Logistics Fundamentals for Commerce Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Structure, Tiers, and Flows"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SCOR Model and Process Frameworks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Push, Pull, and Decoupling Points"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bullwhip Effect and Demand Amplification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lead Time, Variability, and Little's Law"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cost, Service, and Capital Tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Total Cost of Ownership and Total Landed Cost"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Service Level Concepts: Fill Rate, Cycle Service Level, Perfect Order"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Logistics Cost Structures and Cost Drivers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cash Conversion Cycle and Working Capital Basics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Queueing, Capacity, and Utilization Fundamentals"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lean, Six Sigma, and Theory of Constraints in Logistics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Supply Chain Segmentation by Product and Customer"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Customer Behavior, Expectations, and Demand Drivers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Customer Journey Mapping Across Channels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Path to Purchase and Research Online Purchase Offline Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Delivery Expectations by Segment and Category"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Willingness to Pay for Speed and Convenience"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shipping Cost and Cart Abandonment Dynamics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Channel Switching and Cannibalization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Segmentation by Fulfillment Preference"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Subscription and Replenishment Behavior"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Returns Behavior and Bracketing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Customer Lifetime Value and Cost to Serve"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Loyalty and Membership Programs as Logistics Demand Drivers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Regional, Generational, and Urban Versus Rural Differences"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Voice of the Customer and Experience Measurement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Omnichannel Strategy and Operating Model Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defining Channel Roles and Strategic Intent"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Service Level Strategy and Differentiated Service Tiers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Aligning Network Strategy with Business Strategy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Build, Buy, or Partner Decisions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Centralized Versus Decentralized Operating Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Organizational Design and Cross Functional Governance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Channel Conflict and Pricing Governance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capability Roadmaps and Investment Prioritization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Case Development and ROI Modeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Strategic Metrics and Balanced Scorecards"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Competitive Benchmarking and Market Positioning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Operating Model Blueprinting and Target State Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "DTC Business Models and Unit Economics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digitally Native Brands, Legacy Brand DTC, and Retailer Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contribution Margin per Order"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Customer Acquisition Cost Versus Fulfillment Cost"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Landed Cost Components"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost to Serve by Channel and Segment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Order Profile: Average Order Value, Units per Order, Lines per Order"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Free Shipping Thresholds and Shipping Subsidy Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Returns Economics and Margin Leakage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Subscription and Membership Economics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Promotions and Discount Effects on Operations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Pricing Strategy and Channel Margin Waterfalls"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Inventory Financing and Working Capital Constraints"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Scaling Economics, Fixed Versus Variable Costs, and Breakeven Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Demand Planning and Forecasting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Demand Signals and Data Sources"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forecast Hierarchies: SKU, Location, Channel, and Time"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Statistical Forecasting Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Intermittent and Lumpy Demand"
+        },
+        {
+          "item_index": 5,
+          "item_title": "New Product Introduction Forecasting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Promotion and Event Lift Modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Seasonality, Trend, and Peak Modeling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Channel Cannibalization and Halo Effects"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Forecast Accuracy Metrics: MAPE, WAPE, and Bias"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Probabilistic and Quantile Forecasting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Machine Learning for Demand Forecasting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Demand Sensing and Short Horizon Forecasting"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Forecast Reconciliation Across Hierarchies"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Sales and Operations Planning and Integrated Business Planning"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Collaborative Planning with Marketing, Stores, and Ecommerce"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Inventory Strategy and Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inventory Roles, Types, and Cost Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inventory Positioning Across Network Tiers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Unified Versus Ring Fenced Inventory"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk Pooling and Centralization Effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safety Stock Under Demand and Lead Time Variability"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi Echelon Inventory Optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Service Level Targets by Channel and Segment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Replenishment Policies: Reorder Point, Min Max, and Periodic Review"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Distribution Requirements Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Inventory Segmentation: ABC, XYZ, and Long Tail"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Allocation and Preallocation Logic"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Store Replenishment for Omnichannel"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Slow Movers, Obsolescence, Markdown, and Liquidation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Inventory Accuracy and Cycle Counting"
+        },
+        {
+          "item_index": 15,
+          "item_title": "RFID and Item Level Inventory Tracking"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Vendor Managed Inventory and Consignment"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Postponement and Late Stage Customization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Product Data, Catalog, and Assortment Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Product Information Management Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Item Master Data for Fulfillment: Dimensions, Weight, Hazmat, and Handling Flags"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Identification Standards: GTIN, SKU, and GS1"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Quality, Validation, and Governance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dimension and Weight Capture Processes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Catalog Syndication Across Channels"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Assortment Strategy by Channel and Node"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bundles, Kits, and Variant Modeling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Unit of Measure and Pack Hierarchy Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Product Content Impact on Returns and Conversion"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Asset Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Inventory Visibility and Available to Promise",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Single View of Inventory Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inventory States: On Hand, Available, Reserved, Allocated, and In Transit"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Available to Promise, Capable to Promise, and Available to Sell"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inventory Buffers and Safety Thresholds by Node"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Real Time Versus Batch Inventory Synchronization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inventory Reservation and Soft Allocation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Event Driven Inventory Updates"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Store Inventory Confidence Scoring"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inventory Visibility Across 3PLs, Marketplaces, and Suppliers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Inventory Discrepancy Handling and Reconciliation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Preorder, Backorder, and Future Dated Inventory"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Inventory Accuracy Impact on Promise Reliability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Order Management and Orchestration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Order Lifecycle and State Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Order Capture, Validation, and Enrichment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed Order Management Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sourcing Rules and Node Selection Logic"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Order Routing Optimization: Cost, Speed, and Inventory Health"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Split Shipments and Consolidation Rules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order Types: Ship, Pickup, Transfer, Dropship, and Subscription"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Order Holds, Fraud Review, and Release Logic"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Order Modification and Cancellation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Substitution and Backorder Handling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Exception Management and Order Recovery"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Delivery Date Calculation and Promise Orchestration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Wave Release and Warehouse Interface Design"
+        },
+        {
+          "item_index": 14,
+          "item_title": "OMS Selection and Vendor Landscape"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Order to Cash, Payments, and Tax Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Order to Cash Process Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Payment Authorization, Capture, and Settlement Timing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Partial Shipment Billing and Split Capture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Payment Methods: Cards, Wallets, Buy Now Pay Later, and Cash on Delivery"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Refund and Credit Processing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sales Tax, VAT, and Marketplace Facilitator Rules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Revenue Recognition for Shipped and Delivered Orders"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Chargebacks and Dispute Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Invoicing and Reconciliation for B2B DTC"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Payment Fraud Screening Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gift Cards, Store Credit, and Loyalty Redemption"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Delivery Promise and Checkout Experience Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Checkout Delivery Option Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dynamic Delivery Promise Engines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Delivery Date Prediction Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cutoff Times and Processing Time Logic"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shipping Pricing and Threshold Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Delivery Choice Architecture and Behavioral Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Personalized Delivery Options"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Slot Booking and Capacity Controlled Promises"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainability Options at Checkout"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Proactive Tracking and Notification Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Order Status and Self Service Portals"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Packaging and Unboxing Experience Design"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Promise Accuracy and Reliability Measurement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Fulfillment Network Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Network Design Fundamentals: Nodes, Lanes, and Constraints"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cost and Service Tradeoff Curves"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Center of Gravity and Greenfield Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Facility Location Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Network Modeling Tools and Scenario Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Centralized Versus Distributed Fulfillment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Node Roles: Ecommerce DC, Store Replenishment DC, Forward Deployed, Returns Center"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Stores as Fulfillment Nodes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dark Stores and Micro Fulfillment Nodes in the Network"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Owned Versus 3PL Network Mix"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shared Versus Dedicated Facilities"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Parcel Zone and Transit Time Analysis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Capacity Planning and Peak Flex Strategy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Real Estate Strategy, Leasing, and Site Selection"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Network Resilience and Redundancy"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Network Transition and Migration Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Fulfillment Models and Service Options",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ship from Distribution Center"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ship from Store"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ship from Supplier and Dropship"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Click and Collect and Buy Online Pickup in Store (BOPIS)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Curbside and Drive Up Pickup"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ship to Store and Ship to Pickup Point"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reserve in Store and Endless Aisle"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Buy Online Return in Store (BORIS)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Standard, Expedited, and Next Day Delivery"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Same Day and Scheduled Window Delivery"
+        },
+        {
+          "item_index": 11,
+          "item_title": "On Demand and Instant Delivery"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Subscription and Auto Replenishment Fulfillment"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Made to Order and Personalized Fulfillment"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Preorder, Product Drop, and Flash Sale Fulfillment"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Marketplace Fulfillment Programs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Selecting Fulfillment Models by Product, Segment, and Economics"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Hybrid and Orchestrated Multi Model Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Warehouse and Fulfillment Center Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Warehouse Design Principles and Process Flow"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Facility Sizing, Layout, and Dock Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Receiving, Putaway, and Quality Inspection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Storage Systems: Shelving, Pallet Racking, Mezzanines, and Bins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Slotting and Reslotting Strategy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Each Picking Methods: Discrete, Batch, Zone, Wave, and Cluster"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pick Support Technology: RF, Voice, Pick to Light, and Augmented Reality"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Packing Stations and Cartonization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Value Added Services: Kitting, Gift Wrap, Personalization, and Labeling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Shipping, Manifesting, and Carrier Handoff"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Labor Planning, Engineered Standards, and Workforce Retention"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Warehouse Management System Functions and Configuration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Order Accuracy and Quality Control"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cold Chain and Temperature Controlled Fulfillment"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Hazardous Materials and Regulated Goods Handling"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Safety, Ergonomics, and Facility Compliance"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Lean Warehouse Practices and Throughput Modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Warehouse Automation and Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automation Strategy and Readiness Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Conveyor and Sortation Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Put Walls and Pack Out Sortation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Goods to Person Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Automated Storage and Retrieval Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shuttle and Cube Storage Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Autonomous Mobile Robots and Collaborative Picking"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Robotic Picking and Piece Handling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Automated Packaging and Bagging Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Warehouse Execution and Control Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Computer Vision and Machine Learning in Warehouses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Automation Business Cases and ROI Modeling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Integration, Commissioning, and Ramp Up"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Maintenance, Uptime, and Resilience"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Human and Robot Workforce Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Store Based Fulfillment and Retail Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "The Evolving Role of the Store in Omnichannel"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Store Eligibility and Node Selection for Fulfillment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Store Inventory Accuracy and Backroom Organization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Store Picking Models and Workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pickup Area and Curbside Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Store Labor Models and Workload Balancing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Store Capacity Thresholds and Throttling Logic"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Store Shipping and Carrier Pickup Operations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Store Returns Handling and Restocking"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Store Technology: Mobile Devices, Mobile Point of Sale, and RFID"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Store Incentives, Metrics, and Performance Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Store Replenishment and Transfer Planning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Store Closures, Conversions, and Network Impact"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Associate Experience and Training"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Micro Fulfillment, Dark Stores, and Quick Commerce",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quick Commerce Business Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dark Store Design and Operations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Micro Fulfillment Center Types and Automation Levels"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Assortment and Inventory Strategy for Rapid Delivery"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Order Batching and Picking Optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Rider Dispatch, Routing, and Delivery Time Promises"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Unit Economics of Rapid Delivery"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gig Workforce Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Aggregator and Platform Partnerships"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Grocery and Fresh Specific Operations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Urban Real Estate and Zoning Constraints"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Profitability Pathways and Common Failure Modes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Packaging Design and Parcel Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Packaging Functions and Hierarchy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dimensional Weight Pricing and Cube Optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Right Sizing and Cartonization Algorithms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Protective Packaging and Damage Prevention"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Packaging Testing Standards: ISTA and ASTM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shipper Formats: Mailers, Boxes, and Polybags"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Void Fill and Dunnage Alternatives"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Branded Packaging and Unboxing Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainable and Recyclable Packaging Materials"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Packaging Regulations and Extended Producer Responsibility"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Labeling, Marking, and Compliance Requirements"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reusable and Returnable Packaging Systems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Packaging Cost and Damage Tradeoff Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Transportation Fundamentals for Parcel and Freight",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transport Modes: Road, Rail, Air, Ocean, and Intermodal"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Parcel, Less Than Truckload, and Full Truckload Services"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Carrier Ecosystem and Market Structure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Zones, Transit Times, and Service Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Parcel Rate Structures: Base Rates, Discounts, and Dimensional Weight"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Surcharges and Accessorial Charges"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fuel and Peak Season Surcharges"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Freight Rating, Classification, and Tariffs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transportation Management System Functions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Rate Shopping and Carrier Selection Logic"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shipment Tracking and Visibility Standards"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Claims, Loss, and Damage Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Transportation Spend Analytics and Invoice Audit"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Regulatory Basics: Hours of Service, Weight Limits, and Licensing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Carrier Strategy, Procurement, and Performance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Carrier Mix and Diversification Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "National, Regional, and Local Carrier Roles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Postal Network Injection and Hybrid Services"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parcel Contract Negotiation and Tariff Structures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Volume Commitments, Tiered Discounts, and Incentives"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Capacity Commitments and Peak Season Agreements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Carrier Scorecards and Service Level Agreements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Carrier Onboarding and Label Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Service Failure Refund Claims and Dispute Resolution"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pricing Benchmarking and Market Intelligence"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Carrier Risk, Strikes, and Capacity Shocks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Private Delivery Networks Versus Contracted Carriers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Middle Mile, Linehaul, and Sortation Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Middle Mile Network Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hub and Spoke Versus Point to Point Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Linehaul Planning and Scheduling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cross Docking and Flow Through Operations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sortation Center Design and Throughput"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Zone Skipping and Injection Strategies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Consolidation and Deconsolidation Operations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trailer and Container Load Optimization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Backhaul and Reverse Flows"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fleet Management: Private, Dedicated, and For Hire"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Yard Management and Dock Scheduling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Intermodal and Rail for Ecommerce Volumes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Air Network Design for Time Definite Delivery"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Middle Mile Cost Modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Last Mile Delivery Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Last Mile Cost Structure and Drivers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Delivery Density and Route Economics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Delivery Station and Last Mile Facility Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vehicle Routing Problem and Route Optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dynamic Routing and Real Time Reoptimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time Windows and Delivery Slot Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Delivery Modes: Vans, Cargo Bikes, Couriers on Foot, and Lockers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gig and Crowdsourced Delivery Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Delivery Service Partner and Contractor Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Autonomous Vehicles, Drones, and Sidewalk Robots"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Failed Delivery Prevention and Redelivery Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Proof of Delivery, Photo Capture, and Delivery Exceptions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Residential, Commercial, and Multi Unit Dwelling Delivery"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Rural and Remote Delivery Challenges"
+        },
+        {
+          "item_index": 15,
+          "item_title": "White Glove and Big and Bulky Delivery"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Parcel Lockers and Pickup Drop Off Point Networks"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Package Theft Prevention and Secure Delivery Options"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Urban Logistics, Micro Hubs, and Consolidation Centers"
+        },
+        {
+          "item_index": 19,
+          "item_title": "City Regulations: Low Emission Zones, Curb Management, and Access Restrictions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Returns and Reverse Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Returns Drivers and Return Rates by Category"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Returns Policy Design and Window Strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Return Channels: Mail, Store, Drop Off, Pickup, and Returnless Refunds"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Return Authorization and Label Generation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reverse Logistics Network Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Returns Receiving, Inspection, and Grading"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Disposition Paths: Restock, Refurbish, Repair, Resell, Liquidate, Recycle, and Donate"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Returns Processing Center Design and Throughput"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Returns Fraud and Abuse Prevention"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Refund Timing, Exchanges, and Instant Credit"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Returns Prevention Strategies"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Recommerce and Resale Channel Integration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Returns Cost Modeling and Margin Recovery"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Returns Analytics and Feedback to Merchandising"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Warranty, Repair, and Return Merchandise Authorization Flows"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Returns Related Carbon Footprint"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Cross Border DTC and International Trade",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cross Border Ecommerce Models and Market Entry Strategies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Landed Cost: Duties, Taxes, and Fees"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Incoterms for DTC: DDP Versus DAP"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Customs Clearance, Brokerage, and Documentation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Harmonized System Classification and Tariff Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "De Minimis Thresholds and Policy Changes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "VAT and GST Regimes for Distance Sellers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Restricted, Prohibited, and Regulated Goods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cross Border Carrier and Postal Network Options"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Consolidation, Linehaul, and Injection Strategies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Regional Fulfillment Hubs and Bonded Warehouses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Free Trade Zones and Duty Deferral Programs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cross Border Returns and Duty Drawback"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Localization: Language, Payment, Delivery, and Returns Expectations"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Currency, Pricing, and Foreign Exchange Management"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Trade Compliance, Sanctions, and Export Controls"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Tariff Scenario Planning and Sourcing Shifts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Inbound Flow, Sourcing, and Supplier Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supplier Segmentation and Relationship Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lead Time and Variability Management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Purchase Order Management and Open Order Visibility"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inbound Transportation Planning and Consolidation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Advance Ship Notices and Receiving Accuracy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vendor Compliance Programs and Chargebacks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dropship Vendor Onboarding and Performance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier Packaging and Labeling Specifications"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Contract Manufacturing and Made to Order Integration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nearshoring, Reshoring, and Supply Base Diversification"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Quality Assurance and Product Compliance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Port, Drayage, and Container Management for Inbound Flows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Predistribution and Cross Docking Models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Supplier Risk and Continuity Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Marketplace, Wholesale, and Channel Partner Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Marketplace Strategy: First Party Versus Third Party"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Marketplace Fulfillment Programs and Seller Requirements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Marketplace Performance Metrics and Account Health"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inventory Allocation Across Channels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multichannel Listing and Inventory Synchronization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Social Commerce and Live Shopping Fulfillment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Wholesale and B2B Channel Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Retailer Compliance Requirements and EDI"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pricing, Minimum Advertised Price, and Channel Governance"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Retail Media and Its Operational Implications"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Delivery Aggregator Integration"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Channel Profitability Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Third Party Logistics and Partnership Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Outsourcing Strategy and Make Versus Buy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Third Party and Fourth Party Logistics Models (3PL, 4PL)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lead Logistics Provider Roles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ecommerce Fulfillment Specialists and Fulfillment Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "3PL Selection Process and Request for Proposal Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pricing Models: Cost Plus, Transactional, Open Book, and Gainshare"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Contract Terms, Service Level Agreements, and Liability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Onboarding, Implementation, and Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Governance, Reviews, and Performance Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Multi 3PL and Hybrid Insourced Strategies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shared Warehousing and On Demand Capacity Platforms"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Co Packing and Postponement Partnerships"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Exit Planning and Transition Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Technology Architecture and Systems Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Omnichannel Technology Landscape: ERP, OMS, WMS, TMS, POS, CRM, and PIM"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Commerce Platform Architectures: Monolithic, Headless, and Composable"
+        },
+        {
+          "item_index": 3,
+          "item_title": "API First, Microservices, and MACH Principles"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integration Patterns: APIs, Webhooks, Message Queues, and EDI"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Event Driven Architecture for Order and Inventory Events"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Models for Orders, Inventory, Shipments, and Returns"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Inventory Service Design and Consistency Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Idempotency, Eventual Consistency, and Reconciliation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "EDI Transaction Sets for Logistics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Carrier and Marketplace API Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Middleware and Integration Platform as a Service"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Master Data Management and Governance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Scalability, Peak Load Testing, and Resilience Engineering"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Observability, Monitoring, and Incident Response"
+        },
+        {
+          "item_index": 15,
+          "item_title": "System Selection, Request for Proposal, and Total Cost of Ownership"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Migration, Cutover, and Legacy Modernization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Data, Analytics, and Performance Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Omnichannel KPI Frameworks and Metric Trees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Order Cycle Time and Perfect Order Measurement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "On Time In Full and Delivery Performance Metrics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fill Rate, Inventory Turns, and Gross Margin Return on Inventory"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost per Order, Cost per Unit, and Cost per Parcel"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Warehouse Productivity Metrics: Units per Hour, Accuracy, and Dock to Stock Time"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transportation Metrics: Cost per Mile, Utilization, and On Time Performance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Return Rate, Return Cost, and Recovery Rate"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Customer Experience Metrics: NPS, CSAT, and Effort Scores"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Contribution Margin and Profit per Order Analytics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Control Towers and Real Time Dashboards"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Root Cause Analysis and Corrective Action"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Data Warehouse and Lakehouse Design for Supply Chain"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Process Mining and Bottleneck Detection"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Experimentation and A/B Testing for Fulfillment Policies"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Benchmarking and Continuous Improvement Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Optimization, Simulation, and AI in Omnichannel Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear and Mixed Integer Optimization Foundations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network Design Optimization Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Order Sourcing and Allocation Optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inventory Optimization Algorithms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vehicle Routing Problem Variants and Heuristics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Discrete Event Simulation for Warehouses and Networks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Agent Based Simulation of Omnichannel Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Twins for Supply Chain Operations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Machine Learning for Delivery Time Prediction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Return Probability and Fraud Prediction Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Dynamic Pricing for Delivery and Capacity"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reinforcement Learning for Fulfillment Decisions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Anomaly Detection in Order and Shipment Flows"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Generative AI and LLM Agents in Supply Chain Operations"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Responsible AI, Explainability, and Model Governance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Customer Service, Exceptions, and Post Purchase Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Customer Service Operating Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contact Center and Order Operations Integration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Where Is My Order Inquiry Deflection"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Delivery Exception Handling and Service Recovery"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Compensation and Goodwill Policies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lost, Damaged, and Missing Item Resolution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Proactive Communication and Notification Strategy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Self Service and Chatbot Automation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Warranty, Repair, and Product Support Flows"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Customer Feedback Loops to Operations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reputation Management for Delivery Experience"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Service Quality Metrics and Staffing Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Sustainability and Circular Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Carbon Accounting Across Emission Scopes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Logistics Emissions Standards: GLEC Framework and ISO 14083"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network and Mode Choices for Emissions Reduction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electric and Alternative Fuel Fleets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Green Last Mile Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Delivery Consolidation and Slower Delivery Incentives"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainable Packaging and Waste Reduction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Returns Footprint Reduction"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Circular Commerce: Repair, Resale, Refurbishment, and Recycling"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sustainable Warehousing: Energy, Solar, and Building Standards"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Regulation and Reporting: CSRD, Packaging Laws, and Extended Producer Responsibility"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Social Sustainability: Labor Practices and Gig Worker Rights"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainability Tradeoffs in Cost and Service Design"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Customer Facing Emissions Transparency"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Risk, Resilience, Fraud, and Compliance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Risk Taxonomy and Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Disruption Scenarios: Weather, Labor, Cyber, Pandemic, and Geopolitical"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Continuity and Contingency Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Carrier and Capacity Risk Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supplier and Single Source Risk"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Order Fraud and Account Takeover Prevention"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Returns Fraud and Wardrobing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Package Theft, Cargo Theft, and Insider Theft Prevention"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cybersecurity for Logistics Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Privacy Regulations: GDPR, CCPA, and Related Laws"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Payment Security and PCI DSS Compliance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Product Safety, Recalls, and Traceability"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Consumer Protection and Delivery Promise Regulation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Labor Law and Worker Classification"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Dangerous Goods Shipping Regulations"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Insurance and Liability Management"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Accessibility Compliance in Commerce Experiences"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Peak Season and Event Readiness",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Peak Planning Calendar and Event Mapping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Peak Demand Forecasting and Scenario Planning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Capacity Planning for Space, Labor, and Transport"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Seasonal Labor Recruiting, Training, and Retention"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Carrier Capacity Commitments and Surcharge Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inventory Prepositioning and Allocation for Peak"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Order Cutoff and Holiday Shipping Policy Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Promotion Calendar Alignment with Operations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Peak Readiness and Load Testing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "War Rooms, Control Towers, and Escalation Protocols"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Dynamic Throttling and Demand Shaping"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Post Peak Returns Surge Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Post Peak Review and Lessons Learned"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Industry Vertical Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fashion and Apparel DTC"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Grocery and Fresh Food"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Consumer Electronics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Beauty and Personal Care"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Home, Furniture, and Big and Bulky Goods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Health, Pharmacy, and Medical Supplies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automotive Parts and Accessories"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Industrial MRO and B2B Ecommerce"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Meal Kits and Subscription Boxes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Alcohol and Age Restricted Goods"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Luxury and High Value Goods"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Pet Products and Consumables"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sporting Goods and Outdoor Equipment"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Consumer Packaged Goods Brands Going Direct"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Emerging Trends and Innovation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Agentic Commerce and AI Shopping Agents"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Generative AI in Planning and Operations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Autonomous Delivery at Scale"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Humanoid and Mobile Manipulation Robotics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unified Commerce Platforms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Retail Media Networks and Fulfillment Linkages"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Live Shopping and Creator Commerce Logistics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Predictive Replenishment and Subscription Automation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Product Passports and Traceability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Internet of Things and Smart Packaging"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hyperlocal and Neighborhood Logistics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tariff Volatility and Trade Policy Shifts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Regulatory Trends in Delivery and Labor"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Resale and Circular Commerce Growth"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Implementation, Change Management, and Applied Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transformation Roadmapping and Sequencing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pilot Design and Scale Up Strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Program Governance and Stakeholder Alignment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Change Management and Training"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Process Design and Standard Operating Procedures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vendor Management and Implementation Partners"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Risk and Dependency Management in Transformation Programs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Post Implementation Review and Value Realization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Case Study: Retailer Omnichannel Network Redesign"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Case Study: Digitally Native Brand Scaling Fulfillment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Case Study: Returns and Reverse Logistics Overhaul"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Case Study: Order Orchestration and Inventory Visibility Rollout"
+        }
+      ]
+    }
+  ]
+}

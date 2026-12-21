@@ -1,0 +1,2573 @@
+{
+  "topic": "Digital Maturity & Sustainability",
+  "topic_slug": "digital_maturity_sustainability",
+  "generated_at": "2026-10-01T00:18:47.188507",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Digital Maturity Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digitization, Digitalization and Digital Transformation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Definition and Scope of Digital Maturity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Readiness versus Digital Maturity"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Key Terminology and Conceptual Landscape"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Historical Evolution of Digital Business"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Drivers of Digital Disruption"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dimensions and Capability Areas of Digital Maturity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Maturity at Individual, Organizational, Sector and National Scale"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Leaders, Followers and Laggards"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Performance and Value Impact of Digital Maturity"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Maturity in Small, Medium and Large Organizations"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Common Myths and Failure Modes of Digital Transformation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Digital Maturity Models and Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Capability Maturity Model Concepts and Maturity Levels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CMMI and Process Maturity Heritage"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deloitte and TM Forum Digital Maturity Model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "MIT Sloan and MIT CISR Digital Research Frameworks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "McKinsey Digital Quotient"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Masters Framework (Digital Capability and Leadership Capability)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Analyst Maturity Models (Gartner, Forrester, IDC)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Industry 4.0 Maturity Models (acatech, SIRI, IMPULS)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Domain Specific Maturity Models Overview"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Public Sector and National Digital Maturity Indices (OECD, UN EGDI)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "EU Digital Decade Indicators and Digital Economy and Society Index"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Healthcare Digital Maturity Models (HIMSS EMRAM)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "SME Digital Maturity Assessment Tools"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Maturity Model Selection, Comparison and Tailoring"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Limitations, Criticisms and Pitfalls of Maturity Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Digital Strategy and Business Model Innovation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Vision and Ambition Setting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Alignment of Digital and Corporate Strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Strategy Tools (Wardley Mapping, Business Model Canvas, Three Horizons)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Business Model Patterns"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Platform and Marketplace Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Subscription, Servitization and Outcome Based Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Monetization and Information Based Offerings"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Innovation Management and Corporate Venturing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Design Thinking, Lean Startup and Experimentation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Open Innovation and Startup Collaboration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Competitive Advantage and Value Propositions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Scenario Planning and Technology Foresight"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Investment Prioritization and Portfolio Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Digital Leadership, Governance and Operating Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Leadership Roles and Executive Accountability"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Board Level Digital Oversight"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IT Governance Frameworks (COBIT, ISO/IEC 38500)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IT Service Management (ITIL, IT4IT)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Operating Model Design (Centralized, Federated, Hub and Spoke)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Product Operating Model and Value Streams"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Agile at Scale (SAFe, LeSS, Scrum, Kanban)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Team Topologies and Organizational Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Funding Models and Technology Financial Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Shadow IT and Citizen Development Governance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sourcing and Vendor Strategy"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Enterprise Portfolio and Program Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Policies and Standards Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Digital Culture, Skills and Change Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Culture Characteristics and Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Mindset and Growth Mindset"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Literacy and Competence Frameworks (DigComp, SFIA)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Workforce Skills Gap Analysis and Reskilling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Talent Attraction and Retention in Digital Roles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Organizational Change Models (Kotter, ADKAR, McKinsey 7S)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Adoption and User Enablement"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Workplace and Collaboration Tools"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Remote and Hybrid Work Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Employee Experience and Digital Wellbeing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Communities of Practice and Innovation Networks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Incentives and Performance Management for Transformation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Stakeholder Engagement and Resistance to Change"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Customer Experience and Digital Engagement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Customer Journey Mapping and Experience Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Omnichannel Engagement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Personalization and Customer Data Platforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Marketing and Commerce"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Customer Analytics and Voice of Customer"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Service Delivery and Self Service"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Conversational Interfaces and Virtual Assistants"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Experience Metrics (NPS, CSAT, CES)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Consent and Preference Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Citizen and Patient Experience in Public Services"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Process Digitalization and Intelligent Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Process Discovery, Modeling and Business Process Management"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Process Mining and Task Mining"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robotic Process Automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Low Code and No Code Platforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Intelligent Document Processing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hyperautomation and Workflow Orchestration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "AI Agents in Business Workflows"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Enterprise Resource Planning and Core Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Supply Chain and Logistics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Industry 4.0 and Smart Manufacturing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Internet of Things and Industrial IoT"
+        },
+        {
+          "item_index": 12,
+          "item_title": "IT and OT Convergence"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Twins of Operations"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Lean Operations and Operational Excellence"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Technology Architecture and Modernization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Enterprise Architecture Frameworks (TOGAF, ArchiMate, Zachman)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Business Capability Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cloud Service Models (IaaS, PaaS, SaaS, Serverless)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Adoption and Migration Strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hybrid and Multi Cloud Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "APIs, Integration and Event Driven Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Microservices and Composable Architecture"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Legacy Modernization and Technical Debt"
+        },
+        {
+          "item_index": 9,
+          "item_title": "DevOps, CI/CD and Platform Engineering"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Site Reliability Engineering and Observability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Infrastructure as Code and Automation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Edge Computing and Distributed Systems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Networks, Connectivity and Next Generation Wireless"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Open Standards, Open Source and Vendor Lock In"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Digital Sovereignty and Sovereign Cloud"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Technology Cost Management and FinOps"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Data Strategy, Governance and Analytics Maturity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Strategy and Data as an Asset"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Governance Operating Models and Roles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Quality Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Master and Reference Data Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Metadata, Data Catalogs and Lineage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Data Architecture (Warehouse, Lake, Lakehouse)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Mesh and Data Products"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Data Engineering and Pipelines"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Intelligence and Self Service Analytics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Advanced Analytics and Data Science"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Literacy and Data Culture"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Sharing, Data Spaces and Open Data"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Data Management Maturity Models (DAMA DMBOK, DCAM, CMMI DMM)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Analytics Value Realization"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Data Retention, Minimization and Lifecycle Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Artificial Intelligence Maturity and Responsible AI",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "AI Readiness and Adoption Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "AI Maturity Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AI Use Case Identification and Prioritization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Machine Learning Lifecycle and MLOps"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Generative AI and Large Language Model Adoption"
+        },
+        {
+          "item_index": 6,
+          "item_title": "AI Operating Models and Centers of Excellence"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Build, Buy or Partner Decisions for AI"
+        },
+        {
+          "item_index": 8,
+          "item_title": "AI Governance and Risk Management (NIST AI RMF, ISO/IEC 42001)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "EU AI Act and Global AI Regulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fairness, Transparency and Explainability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "AI Safety, Security and Model Risk"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Human Oversight and Human AI Collaboration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "AI Skills and Workforce Impact"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Cybersecurity, Privacy and Digital Trust",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cybersecurity Governance and Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Information Security Management (ISO/IEC 27001)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "NIST Cybersecurity Framework"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cybersecurity Maturity Models (C2M2, CMMC)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Zero Trust Architecture and Maturity"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Identity and Access Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Threat Landscape and Incident Response"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Secure Software Development and Software Supply Chain Security"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cloud and Operational Technology Security"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Privacy Regulation and Privacy Engineering (GDPR)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Privacy by Design and Data Protection Impact Assessment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Digital Identity and Trust Services"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cyber Resilience, Business Continuity and Disaster Recovery"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Security Awareness and Culture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Digital Risk, Compliance and Resilience",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Enterprise Risk Management for Digital Initiatives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Operational Resilience Act and NIS2 Directive"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EU Data Act and Data Governance Act"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Services Act and Digital Markets Act"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cyber Resilience Act and Product Security Regulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Third Party and Concentration Risk"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Technology Resilience and Operational Continuity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Compliance Automation and RegTech"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Internal Audit and Assurance of Digital Controls"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Intellectual Property and Software Licensing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cloud Contracts and Service Level Agreements"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Emerging Technology Risk and Horizon Scanning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Digital Ecosystems, Platforms and Partnerships",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ecosystem Strategy and Partner Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "API Economy and Developer Ecosystems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Platform Governance and Network Effects"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industry Consortia and Data Ecosystems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Open Banking and Open Data Initiatives"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier and Partner Digital Integration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Public Private Partnerships in Digital Infrastructure"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Public Infrastructure and Digital Public Goods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Assessing and Measuring Digital Maturity",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Assessment Scoping and Objective Setting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Assessment Design (Surveys, Interviews, Workshops, Evidence Review)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Maturity Scales and Scoring Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Capability Mapping"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Internal and External Benchmarking"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital KPIs and OKRs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Value Metrics and Return on Investment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Adoption and Digital Experience Metrics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software Delivery Performance Metrics (DevOps Research and Assessment)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Maturity Dashboards and Visualization (Radar Charts, Heatmaps)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gap Analysis and Target State Definition"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Assessment Bias, Validity and Governance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Reassessment Cycles and Longitudinal Tracking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Planning and Executing Digital Transformation Roadmaps",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Baseline, Target State and Transformation Themes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Roadmap Design and Sequencing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Case Development and Benefits Realization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Quick Wins, Pilots and Proofs of Concept"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scaling from Pilot to Production"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transformation Office and Program Governance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Stakeholder Management and Communications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dependency, Risk and Resource Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Mergers, Acquisitions and Digital Integration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Transformation Case Studies and Lessons Learned"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Sustaining Digital Transformation Over Time",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Institutionalization of Digital Capabilities"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Continuous Improvement and Adaptive Capability"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dynamic Capabilities and Organizational Agility"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Technical Debt and Lifecycle Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Knowledge Management and Documentation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Product Lifecycle and Sunset Strategy"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Financial Sustainability of Digital Investments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Transformation Fatigue and Change Saturation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Long Term Vendor Viability and Exit Strategy"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Maturity Plateaus and Renewal"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Sustainability Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Concept and History of Sustainable Development"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Brundtland Report and the Sustainable Development Goals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Triple Bottom Line and the Three Pillars"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Planetary Boundaries and Safe Operating Space"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Doughnut Economics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Strong versus Weak Sustainability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Systems Thinking and Causal Loop Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ecological Footprint and Overshoot"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Natural Capital and Ecosystem Services"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Growth, Degrowth and Post Growth Debates"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Intergenerational Equity and Sustainability Ethics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sustainability Science and Transdisciplinary Approaches"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Global Agreements (Paris Agreement, Kunming Montreal Global Biodiversity Framework)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Climate Science, Carbon and Environmental Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Greenhouse Effect and Greenhouse Gases"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Global Warming Potential and Carbon Dioxide Equivalents"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IPCC Assessments and Climate Scenarios"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Carbon Cycle and Carbon Budgets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Energy Systems and Energy Transition"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Electricity Grids and Grid Carbon Intensity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Renewable Energy Technologies and Storage"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Biodiversity and Ecosystem Loss"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Water Resources and Water Stress"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pollution, Air Quality and Toxic Substances"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Land Use, Food Systems and Deforestation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Materials, Minerals and Resource Extraction"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Life Cycle Thinking and Environmental Impact Categories"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Climate Impacts, Vulnerability and Adaptation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Social and Governance Dimensions of Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human Rights and Business (UN Guiding Principles)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Labor Standards and Decent Work"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Diversity, Equity and Inclusion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Health, Safety and Wellbeing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Community Engagement and Social License to Operate"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Just Transition"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Business Ethics, Anti Corruption and Transparency"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Corporate Governance and Board Accountability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Executive Remuneration and Sustainability Linkage"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Stakeholder Capitalism and Purpose Driven Organizations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Social Impact Measurement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Sustainability Standards, Frameworks and Regulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Global Reporting Initiative Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SASB Standards and Industry Materiality"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISSB Standards IFRS S1 and IFRS S2"
+        },
+        {
+          "item_index": 4,
+          "item_title": "TCFD Recommendations and TNFD Framework"
+        },
+        {
+          "item_index": 5,
+          "item_title": "CDP Disclosure and Scoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "EU Corporate Sustainability Reporting Directive and European Sustainability Reporting Standards"
+        },
+        {
+          "item_index": 7,
+          "item_title": "EU Taxonomy and Sustainable Finance Disclosure Regulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Corporate Sustainability Due Diligence Directive"
+        },
+        {
+          "item_index": 9,
+          "item_title": "US and Regional Climate Disclosure Regimes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ISO Environmental Standards (ISO 14001, ISO 14064, ISO 50001)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "ISO 26000 and Sustainable Procurement (ISO 20400)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "GHG Protocol Standards Suite"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Science Based Targets Initiative"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Sustainability Certifications and Labels (B Corp, EcoVadis)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Greenwashing, Green Claims and Consumer Protection"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Carbon Border Adjustment Mechanism and Trade Related Climate Measures"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Regulatory Change Monitoring and Horizon Scanning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Corporate Sustainability Strategy and Materiality",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainability Business Case and Value Creation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stakeholder Identification and Engagement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Materiality Assessment (Impact, Financial and Double Materiality)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability Vision, Policy and Strategy Development"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Goal and Target Setting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Net Zero Strategy and Transition Planning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nature Positive and Biodiversity Strategy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sustainability Governance Structures and Accountability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Integration of Sustainability into Enterprise Risk Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Integration of Sustainability into Business Functions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "ESG Ratings and Investor Expectations"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sustainability Communications and Brand"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainable Business Model Innovation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Carbon Accounting and Decarbonization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Organizational and Operational Boundaries"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Scope 1 Direct Emissions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scope 2 Location Based and Market Based Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scope 3 Value Chain Categories"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Emission Factors and Activity Data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Spend Based, Average Data and Supplier Specific Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Product Carbon Footprints and Life Cycle Assessment (ISO 14040, ISO 14044, ISO 14067)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Base Year, Recalculation and Uncertainty"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Emissions Intensity and Carbon Performance Metrics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Marginal Abatement Cost Curves and Decarbonization Levers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Renewable Energy Procurement Instruments (PPAs, RECs, Guarantees of Origin)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Carbon Removals, Offsets and Voluntary Carbon Markets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Internal Carbon Pricing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Avoided Emissions and Handprint Claims"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Energy Management and Efficiency Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Circular Economy and Resource Stewardship",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Circular Economy Principles and the Butterfly Diagram"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Design for Circularity and Ecodesign"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reuse, Repair, Refurbishment and Remanufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Recycling, Materials Recovery and Urban Mining"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Material Flow Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extended Producer Responsibility"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Product as a Service and Circular Business Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Waste Hierarchy and Zero Waste"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cradle to Cradle and Industrial Ecology"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Critical Raw Materials and Responsible Sourcing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Circularity Metrics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Sustainable Supply Chains and Procurement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Mapping and Traceability"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supplier Sustainability Assessment and Engagement"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sustainable and Green Procurement Practices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supply Chain Due Diligence and Human Rights"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Conflict Minerals and Responsible Minerals Sourcing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Logistics and Transport Decarbonization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Data Exchange and Product Carbon Footprint Standards (PACT)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Chain Resilience and Climate Risk"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainable Packaging"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Digital Product Passports and Product Transparency"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Sustainable Finance, Economics and Climate Risk",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Environmental Economics and Externalities"
+        },
+        {
+          "item_index": 2,
+          "item_title": "True Cost Accounting and Natural Capital Accounting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Carbon Pricing Mechanisms (Taxes, Emissions Trading Systems)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Green, Social and Sustainability Linked Financial Instruments"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ESG Investing and Impact Investing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Physical and Transition Climate Risk"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Climate Scenario Analysis and Stress Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Stranded Assets and Asset Valuation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Climate Related Financial Disclosure and Financial Materiality"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Return on Sustainability Investments"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Subsidies, Incentives and Green Industrial Policy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Sustainability Data, Metrics and Reporting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainability Performance Indicators"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ESG Data Collection and Management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Data Quality, Controls and Audit Trails"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability Assurance (ISAE 3000, ISAE 3410, ISSA 5000)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Reporting and Taxonomies (XBRL, ESEF)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Integrated Reporting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainability Reporting Process and Governance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Carbon Accounting and ESG Software Landscape"
+        },
+        {
+          "item_index": 9,
+          "item_title": "ERP and Finance System Integration for ESG Data"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Automation and AI in Sustainability Reporting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Internal Controls over Sustainability Reporting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Disclosure Narratives, Targets and Transition Plans"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Stakeholder Reporting and Dashboards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Sustainability Maturity Models and Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Corporate Sustainability Maturity Stages"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ESG Maturity Assessment Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Climate Action and Net Zero Readiness Assessments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability Capability Frameworks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sustainability Assessment Tools (CDP Scores, EcoVadis, B Impact Assessment, GRI Content Index)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sustainability Balanced Scorecard"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Benchmarking against Peers and Best Practice"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sustainability Roadmaps and Continuous Improvement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Environmental Management Systems and Plan Do Check Act"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Limitations of Sustainability Maturity Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "The Twin Transition and Digital Sustainability Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Twin Transition Concept and Policy Origins"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sustainability of Digital versus Sustainability through Digital"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Sustainability as a Discipline"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ICT for Sustainability Research (Life Cycle, Enabling and Systemic Effects)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rebound Effects and Jevons Paradox in Digital Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dematerialization, Decoupling and Digital Sufficiency"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Sobriety and Frugal Computing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Enabling Effects and Avoided Emissions in ICT"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Trade Offs and Synergies between Digital and Sustainability Goals"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Digital Sustainability Stakeholders and Initiatives"
+        },
+        {
+          "item_index": 11,
+          "item_title": "EU Green Deal and Digital Decade Alignment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Digital Technologies and the Sustainable Development Goals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "ICT Environmental Footprint and Green IT",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Global ICT Sector Energy and Emissions Trends"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Life Cycle Assessment of ICT Products and Services"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Embodied versus Operational Carbon"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Device Manufacturing Impacts and Material Footprints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "End User Devices and Peripherals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Infrastructure Energy Use"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Centers and Cloud Footprint Overview"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Water and Land Use of Digital Infrastructure"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scope 3 Emissions in ICT Organizations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ICT Sector Methodologies (ITU L.1410, ETSI, GHG Protocol ICT Guidance, SBTi ICT Guidance)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Green IT Strategy and Governance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Green IT Maturity Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainable IT Frameworks and Alliances"
+        },
+        {
+          "item_index": 14,
+          "item_title": "IT Carbon Footprint Estimation and Communication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Sustainable Data Centers and Cloud",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Center Design and Site Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Power Usage Effectiveness and Data Center Metrics (WUE, CUE, ERF)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cooling Technologies and Liquid Cooling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Power Infrastructure, Backup Power and Grid Interaction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Renewable Energy and Hourly Matched Carbon Free Energy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Waste Heat Reuse and Circular Data Centers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Center Water Stewardship"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Server Utilization, Consolidation and Virtualization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hardware Lifecycle and Refresh Strategies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hyperscale, Colocation and On Premises Trade Offs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cloud Provider Sustainability Reporting and Carbon Tools"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Region Selection and Workload Placement"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Right Sizing, Autoscaling and Serverless Efficiency"
+        },
+        {
+          "item_index": 14,
+          "item_title": "FinOps and GreenOps Integration"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Well Architected Sustainability Pillars"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Data Center Regulation (Energy Efficiency Directive, EU Code of Conduct)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Grid Impact and Community Considerations of Data Center Growth"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Edge and Distributed Infrastructure Efficiency"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Green Software Engineering and Sustainable Web",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Green Software Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Software Carbon Intensity Specification (ISO/IEC 21031)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Energy and Carbon Measurement Tools for Software"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Carbon Aware Computing (Time Shifting, Location Shifting, Demand Shaping)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Energy Efficient Programming Languages and Algorithms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Efficient Data Storage, Transfer and Retention"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainable Software Architecture Patterns"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Container, Kubernetes and Serverless Efficiency"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cloud Native Sustainability Practices"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Green DevOps and Sustainable CI/CD"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Efficient Mobile and Embedded Software"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Hardware Longevity and Software Bloat"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainable Web Design and Website Carbon Estimation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Web Sustainability Guidelines (W3C)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Front End Performance and Media Optimization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Sustainable User Experience and Design Patterns"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Ecodesign Reference Guides for Digital Services (RGESN, GR491)"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Software Ecolabels (Blue Angel)"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Green Software Practices in Agile Teams"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Software Sustainability Testing and Benchmarking"
+        },
+        {
+          "item_index": 21,
+          "item_title": "Green Software Foundation Standards and Community"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Sustainable AI and Green AI",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Energy and Carbon Footprint of AI Training"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Inference Footprint and Deployment at Scale"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Water and Materials Footprint of AI Infrastructure"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AI Hardware Efficiency (GPUs, TPUs, Accelerators)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Efficient Model Design (Pruning, Quantization, Distillation)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Small Language Models and Fit for Purpose Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Efficient Prompting, Caching and Retrieval Patterns"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Green AI versus Red AI"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Frugal AI Principles and Reference Frameworks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Measuring AI Energy Use (CodeCarbon, AI Energy Score, MLPerf Power)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sustainable MLOps and Data Efficiency"
+        },
+        {
+          "item_index": 12,
+          "item_title": "AI Data Center Power Demand and Grid Constraints"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Environmental Transparency and Governance for AI"
+        },
+        {
+          "item_index": 14,
+          "item_title": "AI for Climate and Sustainability Applications"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Rebound and Systemic Effects of AI"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Proportionality and Necessity Assessment for AI Use Cases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Digital Technologies Enabling Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Internet of Things and Sensor Networks for Environmental Monitoring"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Smart Grids, Demand Response and Virtual Power Plants"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Smart Buildings and Energy Management Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Smart Cities and Sustainable Mobility"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Twins for Sustainability Simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Earth Observation and Remote Sensing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Precision Agriculture and Food System Digitalization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Blockchain for Traceability and Environmental Markets"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Machine Learning for Climate Modeling and Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Predictive Maintenance and Asset Efficiency"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Monitoring, Reporting and Verification for Carbon Projects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Traceability Platforms and Value Chain Data Exchange"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Dematerialization through Virtual Collaboration and Digital Services"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Additive Manufacturing and Localized Production"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Robotics for Recycling and Sorting"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Citizen Science and Open Environmental Data"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Net Impact Assessment of Enabling Technologies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Sustainable Digital Operations, Devices and Electronic Waste",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Green Procurement of IT Equipment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ecolabels for Electronics (EPEAT, TCO Certified, Energy Star)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Device Lifespan Extension and Right to Repair"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IT Asset Management and Asset Disposition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electronic Waste Regulation and Global Flows"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Refurbishment, Reuse and Secondary Markets"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainable Workplace and Hybrid Work Footprint"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Waste, Data Hoarding and Storage Hygiene"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainable Communications and Virtual Meetings"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Energy Management for Endpoints and Networks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sustainable Managed Services and Outsourcing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sustainable Telecommunications Operations"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Employee Engagement for Green IT Behavior"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Corporate Digital Responsibility and Digital Ethics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Corporate Digital Responsibility Frameworks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Ethics Principles and Ethical Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human Centered and Value Sensitive Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Responsible Research and Innovation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Ethics and Responsible Data Use"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Algorithmic Fairness and Bias Mitigation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transparency, Accountability and Explainability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Wellbeing and the Attention Economy"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dark Patterns and Ethical Persuasion"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Misinformation and Platform Responsibility"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Children and Vulnerable Users Online"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Digital Rights, Surveillance and Civil Liberties"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ethical Impact Assessment and Ethics Governance"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Trust and Reputation in Digital Business"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Digital Inclusion, Accessibility and Social Impact",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Divide and Digital Equity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Skills and Lifelong Learning for All"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Accessibility Standards (WCAG, EN 301 549, European Accessibility Act)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inclusive and Universal Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Language and Cultural Inclusion in Digital Services"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Affordable Connectivity and Access"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Public Goods and Open Source for Social Impact"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gender, Age and Diversity in Technology"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Future of Work, Automation and Just Transition"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Digital Labor Conditions and Platform Work"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Health and Social Service Inclusion"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tech for Good and Social Innovation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Social Sustainability Measurement for Digital Products"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Integrated Digital and Sustainability Maturity Assessment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rationale for Integrated Maturity Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Sustainability Maturity Dimensions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sustainability Capabilities Embedded in Digital Maturity Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Capabilities Embedded in Sustainability Maturity Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Maturity and Sustainability Maturity Matrix"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Maturity of the Sustainability Function"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Empirical Evidence Linking Digital Maturity to Sustainability Performance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Assessment Instruments and Evidence Collection"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scoring, Weighting and Composite Indices"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Benchmarking against Digital Sustainability Leaders"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gap Analysis and Prioritization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Maturity Progression Pathways and Stage Gates"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Communicating Results to Executives and Boards"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Integrated Assessment Case Studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Sustainable Digital Strategy and Transformation Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainability Integration in Digital Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sustainable by Design Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sustainability Requirements in Solution Design and Procurement"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainability Gates in the Software Delivery Lifecycle"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Carbon Budgets for Digital Programs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sustainability Impact Assessment of Digital Projects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainable Business Case Development"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Business Models for Sustainability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sustainable Architecture Principles and Decision Records"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sustainability Governance for IT Portfolios"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sustainable Product Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sustainability Criteria in Vendor and Partner Selection"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Trade Off Management (Performance, Cost, Resilience, Carbon)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Roles and Responsibilities for Digital Sustainability"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Green Skills and Sustainability Competence Frameworks (GreenComp)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Sustainability Champions and Community Building"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Incentives, Culture and Behavior Change"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Communication and Engagement Strategy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Digital Sustainability Metrics, KPIs and Reporting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Baseline Measurement of IT Energy and Emissions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Software and Service Level Carbon Metrics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Product Footprint Labeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cloud Carbon Data Sources and Allocation Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Allocation of Shared Infrastructure Emissions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Green Digital KPI Dashboards"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Integration with Corporate Scope 1, 2 and 3 Reporting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ESRS Environmental Standards Relevant to ICT"
+        },
+        {
+          "item_index": 9,
+          "item_title": "CDP and ICT Sector Disclosures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Quality and Uncertainty in Digital Footprint Estimates"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Greenwashing Risks in Digital Sustainability Claims"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reporting of Digitally Enabled Emissions Reductions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Assurance and Verification of Digital Footprint Data"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Sector Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Energy and Utilities"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Manufacturing and Industrial Operations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agriculture and Food"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transport, Mobility and Logistics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Built Environment, Construction and Real Estate"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Financial Services"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Retail and Consumer Goods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Healthcare and Life Sciences"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Telecommunications and Media"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Public Sector and Smart Government"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Education and Research Institutions"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Technology and Software Companies"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Small and Medium Enterprises"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Nonprofits and Development Organizations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Policy, Global Governance and Industry Ecosystems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "EU Digital Decade Policy Programme"
+        },
+        {
+          "item_index": 2,
+          "item_title": "EU Green Deal and Circular Economy Action Plan"
+        },
+        {
+          "item_index": 3,
+          "item_title": "National Digital and Green Strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ecodesign for Sustainable Products Regulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Right to Repair and Electronics Regulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "UN Global Digital Compact and Digital Cooperation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ITU, UNEP and OECD Work on Digital Sustainability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "International Standards Bodies (ISO, IEC, IEEE, ETSI)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industry Alliances (Green Software Foundation, Climate Neutral Data Centre Pact, GeSI)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Public Procurement for Sustainable ICT"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Carbon Markets and Digital MRV Policy"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Digital Sovereignty and Technology Geopolitics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Geopolitics of Critical Minerals and Semiconductor Supply Chains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Emerging Trends and Future Directions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Next Generation Networks (5G and 6G) and Energy Efficiency"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quantum Computing and Sustainability Implications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Neuromorphic and Photonic Computing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Next Generation Storage Technologies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Edge AI and On Device Intelligence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Agentic AI and Autonomous Systems Impacts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nuclear, Small Modular Reactors and Firm Clean Power for Data Centers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Flexible Data Center Demand and Grid Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Space Based and Satellite Infrastructure Sustainability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Digital Twin of the Earth"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metaverse, Extended Reality and Immersive Technology Footprint"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Web3, Blockchain Consensus Efficiency and Tokenized Environmental Assets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Regenerative Design and Nature Positive Technology"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Climate Tech and Carbon Removal Digitalization"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Regulatory and Standards Convergence"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Scenario Planning for Digital Sustainability Futures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Tools, Methods and Professional Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Assessment Templates and Toolkits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Life Cycle Assessment Software and Databases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Carbon Footprint Calculators for Cloud, Web and Software"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Open Source Sustainability Tooling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stakeholder Workshop Facilitation Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Consulting and Advisory Practice for Digital Sustainability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Professional Certifications and Learning Pathways"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Career Roles in Digital Sustainability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Case Study Analysis Methodology"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capstone Project Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ethics and Professional Conduct in Sustainability Practice"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Personal Learning Roadmap Development"
+        }
+      ]
+    }
+  ]
+}

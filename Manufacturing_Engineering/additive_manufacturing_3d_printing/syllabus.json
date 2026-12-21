@@ -1,0 +1,3375 @@
+{
+  "topic": "Additive Manufacturing (3D Printing)",
+  "topic_slug": "additive_manufacturing_3d_printing",
+  "generated_at": "2026-09-28T12:47:44.114080",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition, Scope and Terminology of Additive Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "History and Timeline of 3D Printing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Additive versus Subtractive versus Formative Manufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "The Layer by Layer Manufacturing Principle"
+        },
+        {
+          "item_index": 5,
+          "item_title": "The Generic Additive Manufacturing Process Chain from Concept to Part"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Rapid Prototyping, Rapid Tooling and Rapid Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Advantages of Additive Manufacturing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Limitations and Trade Offs of Additive Manufacturing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Anisotropy and Layer Effects as Defining Characteristics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Industry Landscape, Market Segments and Key Players"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Open Source Movement and the RepRap Story"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Patent Expiry as a Driver of Industry Growth"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Skills Map and Career Paths in Additive Manufacturing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Additive Manufacturing Process Categories and Taxonomy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ISO/ASTM 52900 Process Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Material Extrusion Overview"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vat Photopolymerization Overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Powder Bed Fusion Overview"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Binder Jetting Overview"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Material Jetting Overview"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Directed Energy Deposition Overview"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sheet Lamination Overview"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hybrid Additive and Subtractive Overview"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Feedstock Forms Including Filament, Pellet, Resin, Powder, Wire, Sheet, Paste and Ink"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Energy Sources Including Thermal, Laser, Electron Beam, Light, Ultrasonic and Chemical"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Process Selection Matrix by Material, Accuracy, Speed, Size and Cost"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Machine Classes from Desktop to Industrial Production"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Engineering Science Fundamentals for Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Heat Transfer in Layerwise Processes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Solidification and Crystallization Kinetics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Polymer Melt Flow and Rheology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Viscoelasticity and the Glass Transition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Photochemistry and Light Matter Interaction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Laser Matter Interaction and Absorptivity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Melt Pool Physics and Marangoni Convection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Surface Tension, Wetting and Capillarity"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sintering Mechanisms and Densification Kinetics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Residual Stress Origins and Distortion Mechanics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shrinkage, Warpage and Thermal Expansion"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Powder Mechanics, Flowability and Packing Density"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Fluid Dynamics in Extrusion and Inkjet Systems"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Fracture Mechanics and Fatigue Basics for Additive Parts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Materials Science Primer for Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Polymer Structure Across Thermoplastics, Thermosets and Elastomers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Amorphous versus Semicrystalline Polymer Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metal Crystal Structure, Phases and Phase Diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Grain Growth, Texture and Columnar to Equiaxed Transition"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rapid Solidification Microstructures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ceramic Bonding, Sintering and Grain Coarsening"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Composite Reinforcement Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Strength, Stiffness, Toughness and Ductility Fundamentals"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Thermal, Electrical and Chemical Properties Relevant to Printing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Material Selection Methodology and Ashby Charts"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reading Material Datasheets Critically"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Biocompatibility and Regulatory Categories of Materials"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Digital Modeling and CAD for 3D Printing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coordinate Systems and Geometric Primitives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Parametric Solid Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Direct Modeling and Surface Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mesh Modeling and Digital Sculpting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Procedural and Algorithmic Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Scripted CAD and Programmatic Geometry"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Implicit Modeling and Field Based Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Assemblies, Clearances and Print in Place Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Threads, Snap Fits, Hinges and Living Hinges"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Text, Logos and Surface Texture Modeling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "CAD Tool Ecosystem and Selection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "3D Scanning and Reverse Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structured Light, Laser Triangulation and Photogrammetry"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Computed Tomography and Medical Imaging Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Point Cloud Processing and Registration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mesh Reconstruction and Surface Fitting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Feature Extraction and Parametric Reconstruction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Scan Accuracy, Calibration and Artifacts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Handheld and Industrial Scanner Selection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scan to Print Workflows"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Medical Segmentation from DICOM to Printable Model"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "File Formats and Data Preparation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "STL Structure and Limitations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OBJ, PLY and VRML Formats"
+        },
+        {
+          "item_index": 3,
+          "item_title": "3MF Package Structure and Advantages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AMF and Legacy Multimaterial Formats"
+        },
+        {
+          "item_index": 5,
+          "item_title": "STEP, IGES and Neutral CAD Exchange"
+        },
+        {
+          "item_index": 6,
+          "item_title": "G Code Dialects and Machine Control Languages"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Industrial Slice Formats and Vendor Specific Build Files"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tessellation, Chord Tolerance and Faceting Error"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Mesh Integrity Covering Manifold Geometry, Normals and Self Intersections"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Mesh Repair, Decimation and Remeshing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Scale, Units and Orientation Errors"
+        },
+        {
+          "item_index": 12,
+          "item_title": "File Versioning, Metadata and Data Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Slicing and Toolpath Generation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Slicing Fundamentals and Layer Height Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Perimeters, Skin and Infill Generation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Infill Patterns and Density Strategy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Support Generation Algorithms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Adaptive and Variable Layer Height"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Seam Placement and Layer Start Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Retraction, Coasting, Wiping and Pressure Advance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Speed, Acceleration, Jerk and Junction Deviation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cooling Strategy and Fan Control"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bridging, Overhangs and Small Feature Handling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ironing, Fuzzy Skin and Surface Effects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Nonplanar and Multi Axis Toolpaths"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Slicing for Vat, Powder Bed and Metal Systems"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Slicer Ecosystem and Post Processing Scripts"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Print Time, Material and Energy Estimation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Material Extrusion Machines and Motion Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cartesian, CoreXY, Delta, Polar and Belt Kinematics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Frame Design, Rigidity and Vibration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Linear Motion with Rods, Rails, Belts and Lead Screws"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stepper Motors, Drivers and Servo Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Extruder Types Including Direct Drive, Bowden and Dual Gear"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hotend Anatomy Including Heat Break, Heater Block and Nozzle"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nozzle Materials, Sizes and Wear Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Thermal Sensing, Thermistors, Thermocouples and PID Tuning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Heated Beds, Build Surfaces and Adhesion Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bed Leveling, Probing and Mesh Compensation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Enclosures and Active Chamber Heating"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Input Shaping and Resonance Compensation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multimaterial Systems Including Toolchangers, Multi Nozzle and Filament Changers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Firmware Platforms Including Marlin, Klipper and RepRapFirmware"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Electronics, Wiring, Power and Safety Circuits"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Sensors for Runout, Flow, Vibration and Vision"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Material Extrusion Materials and Print Tuning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLA and Its Variants"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PETG and Copolyesters"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ABS and ASA"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nylon Family Including PA6, PA66 and PA12"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Polycarbonate and Blends"
+        },
+        {
+          "item_index": 6,
+          "item_title": "TPU, TPE and Flexible Filaments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Polypropylene and Polyolefins"
+        },
+        {
+          "item_index": 8,
+          "item_title": "High Performance Polymers Including PEEK, PEKK, PEI, PPSU and PPS"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Filled and Composite Filaments"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Water Soluble and Breakaway Support Materials"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Moisture Absorption, Drying and Storage"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Temperature, Flow and Retraction Calibration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "First Layer Adhesion and Warping Control"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Interlayer Bonding and Anisotropy Control"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Dimensional Accuracy and Shrinkage Compensation"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Surface Defects Including Stringing, Ringing, Z Banding and Elephant Foot"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Failure Diagnosis and Troubleshooting Catalog"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Large Format, Pellet and Robotic Extrusion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fused Granulate Fabrication and Pellet Extruders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Big Area Additive Manufacturing Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gantry and Robotic Arm Deposition Platforms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Thermal Management at Large Scale"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reinforced Pellet Materials and Fiber Alignment"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Recycled Feedstock and Circular Extrusion"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Large Format Tooling, Molds and Furniture"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trimming and Machining of Large Printed Structures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Toolpath Planning for Large Parts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Paste, Ink and Specialty Extrusion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Direct Ink Writing Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rheology of Pastes, Gels and Inks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pneumatic, Piston and Screw Delivery Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Silicone and Thermoset Extrusion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ceramic and Clay Extrusion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Metal Filament and Bound Metal Extrusion with Debinding and Sintering"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Conductive Inks and Extruded Electronics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Coaxial and Embedded Printing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Support Bath and Suspended Printing Methods"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Curing Methods Including Thermal, UV and Solvent Evaporation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Vat Photopolymerization Processes and Hardware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Radical and Cationic Photopolymerization Chemistry"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Photoinitiators, Absorbers and Cure Depth"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Working Curve and Exposure Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stereolithography Laser Scanning Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Light Processing Projection Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "LCD and Masked Stereolithography Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Continuous Liquid Interface Production and Oxygen Inhibition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Volumetric and Tomographic Printing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Two Photon Polymerization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Top Down versus Bottom Up Configurations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vats, Release Films, Peel Forces and Recoating"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Light Sources, Optics and Uniformity Correction"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Pixel Resolution, Anti Aliasing and XY Accuracy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Hot Lithography and High Viscosity Resin Systems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Multimaterial and Multi Wavelength Vat Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Photopolymer Resins and Vat Print Workflow",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Resin Formulation with Monomers, Oligomers, Diluents and Additives"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Standard, Tough, Flexible and High Temperature Resins"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Castable, Dental and Biocompatible Resins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Elastomeric and Dual Cure Resins"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ceramic and Metal Filled Resins"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Exposure Calibration and Burn In Layers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Orientation, Supports and Drain Holes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hollowing, Escape Holes and Trapped Volumes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Washing Solvents and Cleaning Protocols"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Post Curing with Light, Heat and Controlled Atmosphere"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shrinkage, Warpage and Accuracy Compensation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Resin Handling, Skin Sensitization and Waste Disposal"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Troubleshooting Delamination, Overcure and Failed Prints"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Aging, UV Stability and Long Term Property Change"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Polymer Powder Bed Fusion",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Selective Laser Sintering Process Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Multi Jet Fusion and Other Inkjet Fusion Processes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "High Speed Sintering and Selective Absorption Fusion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Polymer Powder Materials Including PA12, PA11, TPU, PP and PEEK"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Powder Aging, Refresh Rates and Reuse"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sintering Window and Thermal Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Part Nesting and Packing Density in Polymer Builds"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Depowdering and Media Blasting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Finishing Routes for Powder Bed Polymers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Accuracy, Shrinkage and Compensation Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mechanical Properties and Anisotropy of Powder Bed Polymers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Powder Handling Safety and Dust Explosion Hazards"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Production Economics and Batch Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Metal Powder Bed Fusion Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Laser Powder Bed Fusion Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Electron Beam Powder Bed Fusion Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vacuum Systems, Electron Optics and Sintered Powder Cake"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Machine Architecture Including Optics, Scanners, Recoaters and Gas Flow"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multi Laser Systems and Stitching Zones"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inert Atmosphere, Gas Flow and Spatter Removal"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Build Plates, Preheating and Substrate Preparation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Recoater Types and Powder Spreading Mechanics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Powder Characterization Covering Size Distribution, Morphology, Flowability and Chemistry"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Powder Reuse, Sieving, Blending and Lot Traceability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Powder Storage and Handling in the Production Environment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reactive and Combustible Powder Safety Basics"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Machine Startup, Job Setup and Shutdown Procedures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Metal Powder Bed Fusion Process Development and Defects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Process Parameters Including Power, Speed, Hatch and Layer Thickness"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Volumetric Energy Density and Its Limits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scan Strategies Including Stripes, Islands, Rotations and Contours"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Melt Pool Regimes Including Conduction, Transition and Keyhole"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lack of Fusion, Keyhole Porosity and Balling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cracking Mechanisms Including Solidification, Liquation and Strain Age"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spatter, Denudation and Recoater Interference"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Distortion, Warping and Stress Compensation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Support Design for Metal Including Thermal, Anchoring and Removability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Overhangs, Downskin and Upskin Parameter Sets"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Thin Walls, Small Features and Contour Optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Design of Experiments for Parameter Development"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Process Windows and Process Maps"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Parameter Transfer Across Machines and Powder Lots"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Binder Jetting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Binder Jetting Process Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Printhead Technology and Binder Chemistry"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Powder Requirements and Packing Density"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Metal Binder Jetting Workflow"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Powder Metallurgy Sintering Fundamentals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Depowdering, Curing and Debinding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sintering Furnace Cycles and Atmospheres"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Shrinkage Prediction and Setter Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Infiltration and Densification Methods"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sand Binder Jetting for Casting Molds and Cores"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ceramic and Full Color Binder Jetting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Single Pass Jetting and Production Scale Workflows"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Material Jetting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Photopolymer Jetting Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Drop on Demand Jetting Physics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Piezoelectric and Thermal Printhead Technology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Jetting Waveforms, Satellite Drops and Reliability"
+        },
+        {
+          "item_index": 5,
+          "item_title": "UV Curable Inks and Support Materials"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Full Color and Digital Material Blending"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Voxel Level Multimaterial Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Nanoparticle Jetting and Metal Drop Jetting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Wax Jetting for Investment Casting Patterns"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Accuracy, Surface Finish and Post Processing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Anatomical Models, Prototyping and Tooling Use Cases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Directed Energy Deposition",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Laser Powder Directed Energy Deposition"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Laser Wire Directed Energy Deposition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Electron Beam Wire Directed Energy Deposition"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wire Arc Additive Manufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Plasma Arc and Gas Tungsten Arc Deposition"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cold Spray Additive Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Nozzle Design, Shielding Gas and Powder Delivery"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Deposition Path Planning and Multi Axis Kinematics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bead Geometry Modeling, Overlap and Layer Height"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Heat Accumulation and Interpass Temperature Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Repair, Cladding and Remanufacturing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Large Scale Metal Structures and Build Envelope Considerations"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Robotic Cell Integration and Fixturing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Process Monitoring and Closed Loop Control in Deposition"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Sheet Lamination and Solid State Processes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Laminated Object Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ultrasonic Additive Manufacturing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Composite Lamination and Prepreg Based Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Selective Deposition Lamination"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Friction Stir Additive Manufacturing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Additive Friction Stir Deposition"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Diffusion Bonding and Brazed Lamination"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Embedding Sensors and Fibers in Solid State Builds"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Applications, Limitations and Process Selection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Ceramic and Glass Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ceramic Feedstock Systems Including Slurries, Pastes and Powders"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lithography Based Ceramic Manufacturing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Binder Jetting and Extrusion of Ceramics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Selective Laser Sintering and Melting of Ceramics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Debinding Strategies and Thermal Cycles"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sintering, Densification and Shrinkage Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Technical Ceramics Including Alumina, Zirconia, Silicon Carbide and Silicon Nitride"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bioceramics and Calcium Phosphates"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Polymer Derived Ceramics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Glass Printing and Optical Components"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ceramic Cores and Molds for Casting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Defects Including Cracking, Delamination and Warping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Composite and Continuous Fiber Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Short Fiber Reinforced Printing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Continuous Fiber Reinforcement Approaches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "In Nozzle Impregnation and Prepreg Filaments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fiber Path Planning and Load Aligned Reinforcement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fiber Matrix Adhesion and Void Formation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Laminate Theory for Printed Composites"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thermoset and Continuous Carbon Fiber Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Compaction and Consolidation Methods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Metal Matrix and Ceramic Matrix Composites"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nanocomposites and Nanoparticle Reinforcement"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Testing and Qualification of Printed Composites"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Design for Fiber Reinforced Additive Parts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Multimaterial and Functionally Graded Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multimaterial Strategies Across Process Categories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Material Interfaces and Adhesion Mechanisms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Functionally Graded Materials and Composition Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Graded Lattices and Property Gradients"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multimaterial Design Representation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Embedded Electronics, Sensors and Components"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pause and Insert Manufacturing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Dissimilar Metal Joining in Additive Processes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Stimuli Responsive and Smart Materials"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Simulation and Qualification Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Micro and Nano Scale Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Projection Microstereolithography"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Two Photon Polymerization for Microstructures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Electrohydrodynamic Jet Printing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Melt Electrowriting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Aerosol Jet Printing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Laser Induced Forward Transfer"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Focused Electron Beam Induced Deposition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electrochemical and Meniscus Confined Deposition"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Micro Metal Printing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Applications in MEMS, Photonics and Microfluidics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metrology at Micro and Nano Scales"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Emerging and Frontier Processes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Volumetric Additive Manufacturing and Xolography"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Acoustic, Magnetic and Field Assisted Assembly"
+        },
+        {
+          "item_index": 3,
+          "item_title": "4D Printing and Shape Memory Structures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Programmable Matter and Self Assembly"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Liquid Metal Printing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bioinspired and Multiscale Structure Fabrication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ultrafast Laser Processing in Additive Contexts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Autonomous and Swarm Robot Printing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Technology Readiness Assessment for Emerging Processes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Hybrid Manufacturing and Process Chain Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Additive Preforms Combined with CNC Machining"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Near Net Shape Strategy and Machining Allowance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Datum Transfer and Fixturing for Additive Parts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Investment Casting with Printed Patterns"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sand Casting with Printed Molds and Cores"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Forging and Casting Preforms with Additive Features"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Additive Features on Conventional Substrates"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hybrid Machines Combining Deposition and Milling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Process Chain Planning and Cost Trade Offs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Design for Additive Manufacturing Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Opportunistic, Restrictive and Compensatory Design Approaches"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Complexity, Hierarchy and Shape Freedom"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Wall Thickness, Feature Size and Resolution Limits"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Overhang Angles and Self Supporting Geometry"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Orientation Effects on Strength, Finish and Cost"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Holes, Channels and Internal Cavities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Powder and Resin Evacuation Features"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tolerances, Fits and Dimensional Compensation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Design for Post Processing and Finishing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Design for Inspection and Testability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "DfAM Checklists and Design Reviews"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Design for Sustainability in Additive Manufacturing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Design Rules by Process",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Material Extrusion Design Rules"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Vat Photopolymerization Design Rules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Polymer Powder Bed Fusion Design Rules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Metal Powder Bed Fusion Design Rules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Binder Jetting Design Rules"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Material Jetting Design Rules"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Directed Energy Deposition Design Rules"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sheet Lamination Design Rules"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ceramic Additive Manufacturing Design Rules"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Artifacts and Benchmark Geometries for Rule Validation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Topology Optimization and Generative Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structural Optimization Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Density Based and Level Set Topology Optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Manufacturing Constraints in Optimization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Overhang and Support Aware Optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stress, Buckling and Fatigue Constraints"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi Objective and Multiphysics Optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Generative Design Workflows and Tools"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Interpreting and Reconstructing Optimized Geometry"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Shape and Size Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Design Validation and Iteration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Bioinspired and Evolutionary Design Approaches"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Lattice Structures and Cellular Materials",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Strut, Surface and Triply Periodic Minimal Surface Unit Cells"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stretching versus Bending Dominated Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Relative Density and Property Scaling Laws"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Conformal and Graded Lattices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lattice Modeling and Meshing Software"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stochastic Foams and Voronoi Structures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mechanical Metamaterials and Auxetics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Energy Absorption and Impact Applications"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Thermal Management with Lattices and Heat Exchangers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Acoustic and Vibration Metamaterials"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Osseointegration and Implant Porosity Design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lattice Manufacturability, Powder Removal and Inspection"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Homogenization and Lattice Simulation Methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Part Consolidation and Functional Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Part Count Reduction Methodology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Integrated Fluid Channels and Manifolds"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Conformal Cooling Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Compliant Mechanisms and Flexures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Print in Place Mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Embedded Fasteners, Inserts and Threads"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensor and Electronics Integration Cavities"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Heat Exchanger and Thermal System Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lightweighting Strategies and Case Studies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Business Case for Consolidation and Requalification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Build Preparation, Orientation and Support Strategy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Build Orientation Decision Framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Support Strategy Trade Offs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nesting and Build Plate Utilization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Build Time and Cost Estimation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scan and Print Order Planning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Witness Coupons and Test Specimens in Builds"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Build File Validation and Preprint Checks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Batch Planning and Production Scheduling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Build Preparation Software Overview"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Feedstock Production and Quality Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Filament Extrusion Lines and Diameter Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Polymer Compounding and Masterbatch Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pellet Production and Drying Requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Polymer Powder Production by Cryogenic Grinding and Precipitation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Metal Powder Atomization Routes Including Gas, Plasma and Rotating Electrode"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Powder Spheroidization and Satellite Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Wire Feedstock Manufacturing and Spooling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Resin Manufacturing and Batch Consistency"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Feedstock Certification and Lot Testing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Recycled and Reclaimed Feedstock Streams"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shelf Life and Storage Stability of Feedstocks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Metal Alloys for Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Titanium Alloys Including Ti6Al4V and Beta Alloys"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nickel Superalloys Including Inconel 718, Inconel 625 and Haynes 282"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Aluminum Alloys Including AlSi10Mg and Scalmalloy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "High Strength Aluminum Alloy Development"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Austenitic and Precipitation Hardening Stainless Steels"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tool Steels and Maraging Steels"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Low Alloy and Carbon Steels"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cobalt Chrome Alloys"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Copper and Copper Alloys"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Refractory Metals Including Tungsten, Tantalum, Niobium and Molybdenum"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Precious Metals and Jewelry Alloys"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Magnesium and Zinc Alloys"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Biodegradable Metals"
+        },
+        {
+          "item_index": 14,
+          "item_title": "High Entropy Alloys and Compositionally Complex Alloys"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Bulk Metallic Glasses"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Alloy Design for Printability and Crack Resistance"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Weldability and Printability Assessment"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Metallurgy of Additively Manufactured Metals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microstructure Evolution During Rapid Solidification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Grain Texture and Anisotropy Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Phase Transformations and Precipitation Behavior"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Intrinsic Heat Treatment Effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Residual Stress Measurement Techniques"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Effect of Porosity and Defects on Properties"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Corrosion and Oxidation Behavior"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fatigue Behavior and Surface Roughness Effects"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Fracture Toughness and Crack Growth"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Creep and High Temperature Performance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hydrogen and Environmental Effects"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Metallography and Microstructure Characterization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Post Processing of Polymer Parts",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Support Removal Techniques"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sanding, Filing and Manual Finishing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Media Blasting and Tumbling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chemical Vapor Smoothing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Solvent Welding and Adhesive Bonding"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Priming, Painting and Coating"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dyeing and Coloring"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electroplating and Metallization of Plastics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Annealing and Property Stabilization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Machining and Drilling of Printed Polymers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Threaded Inserts and Heat Set Fasteners"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sealing and Infiltration for Watertight Parts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sterilization Compatible Finishing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Automated Post Processing Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Post Processing of Metal Parts",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Powder Removal and Depowdering"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Stress Relief Heat Treatment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Build Plate Removal with Wire EDM and Band Saw"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Support Removal and Rough Machining"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hot Isostatic Pressing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Solution Treatment and Aging Cycles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "CNC Finish Machining Strategy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Blasting, Tumbling and Vibratory Finishing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Chemical and Electrochemical Polishing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Abrasive Flow and Internal Channel Finishing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Laser Polishing and Shot Peening"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Coatings Including Anodizing, Plating, PVD and Thermal Barriers"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Welding and Brazing of Additive Parts"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Internal Passage Cleaning and Cleanliness Verification"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Finishing Method Selection by Geometry and Material"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Mechanical Properties and Materials Testing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tensile, Compression and Flexural Testing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Impact, Fracture and Hardness Testing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fatigue Testing and Data Interpretation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Creep and Stress Relaxation Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Build Orientation and Location Effects on Properties"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Specimen Design and Machining Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Statistical Allowables and Design Values"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Thermal Analysis with DSC, TGA and DMA"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Chemical and Composition Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Density Measurement and Porosity Quantification"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Property Databases and Datasheet Validation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Nondestructive Evaluation and Inspection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Visual and Dimensional Inspection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "X Ray Computed Tomography"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Radiography"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ultrasonic Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Eddy Current and Dye Penetrant Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Acoustic Emission and Resonance Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Internal Defect Classification and Acceptance Criteria"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inspection of Internal Channels and Lattice Structures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nondestructive Testing Strategy for Critical Parts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sampling Plans and Inspection Planning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reference Standards and Calibration Artifacts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Metrology and Dimensional Accuracy",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coordinate Measuring Machines and Contact Probing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Optical and Laser Scanning Metrology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Computed Tomography Metrology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Surface Roughness Metrics Including Ra, Sa and Rz"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Areal Surface Measurement Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Geometric Dimensioning and Tolerancing for Additive Parts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Measurement Uncertainty and Traceability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Test Artifacts for Machine Capability"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Geometric Compensation and Predistortion Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Statistical Process Control for Dimensional Quality"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "In Situ Monitoring and Closed Loop Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Modalities Including Optical, Thermal, Acoustic and Coaxial"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Melt Pool Monitoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Layerwise Imaging and Powder Bed Monitoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Thermal Imaging and Pyrometry"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Acoustic and Vibration Signal Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extrusion Monitoring of Flow, Pressure and Vision"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Anomaly Detection and Defect Prediction"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Feedback Control Architectures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Acquisition, Synchronization and Storage"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Correlating In Situ Data with Post Build Inspection"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Certification and Part Passports"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Process Simulation and Computational Modeling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Finite Element Fundamentals for Additive Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Thermal Modeling from Melt Pool to Part Scale"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inherent Strain Method and Distortion Prediction"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Powder Scale and Discrete Element Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Computational Fluid Dynamics of Melt Pools"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Microstructure Simulation with Phase Field and Cellular Automata"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Polymer Extrusion and Curing Simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sintering Simulation for Binder Jetting and Ceramics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Layer Lumping and Multiscale Strategies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Calibration and Validation of Simulation Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Simulation Software Landscape"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Integrated Computational Materials Engineering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Data, Software and Digital Thread",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Additive Manufacturing Software Stack Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Manufacturing Execution Systems for Additive Production"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Lifecycle Management Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Thread and Digital Twin Concepts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Formats and Interoperability Standards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Machine Connectivity and Industrial Communication Protocols"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cybersecurity and Intellectual Property Protection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cloud Platforms and Remote Monitoring"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Traceability Data Models and Part Genealogy"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Automation APIs and Workflow Scripting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Artificial Intelligence and Machine Learning in Additive Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Machine Learning Foundations for Manufacturing Data"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Driven Process Parameter Optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Defect Detection with Computer Vision"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Surrogate Modeling and Physics Informed Learning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Generative AI for Geometry and Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Predictive Maintenance for Printers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Reinforcement Learning for Path Planning and Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bayesian Optimization and Active Learning for Experiments"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Explainability, Validation and Certification of Learned Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Dataset Curation and Benchmarking"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Standards, Qualification and Certification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standards Bodies Including ASTM F42, ISO TC 261, SAE, ASME and DIN"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISO/ASTM Standards Series Overview"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Material and Powder Specifications"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Installation, Operational and Performance Qualification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Machine and Operator Qualification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Part Qualification and First Article Inspection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Building Block Approach to Certification"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Aerospace Certification Pathways"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Medical Device Regulatory Pathways"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Automotive and Rail Qualification Requirements"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Oil, Gas, Maritime and Nuclear Qualification Requirements"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Qualified Supplier Programs and Audit Readiness"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Quality Management, Traceability and Risk",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quality Management Systems Including ISO 9001, AS9100 and ISO 13485"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Failure Mode and Effects Analysis for Additive Processes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Control Plans and Process Documentation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lot Traceability and Serialization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Nonconformance and Corrective Action"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Calibration and Preventive Maintenance Programs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Management and Powder Certification"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Records Retention and Audit Trails"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Risk Assessment for Critical and Noncritical Parts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Aerospace and Defense Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rocket Engine Components and Propulsion Hardware"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Turbine, Combustor and Fuel System Components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Airframe Brackets and Structural Parts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Satellite, Antenna and Spacecraft Hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unmanned Aerial System Manufacturing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Defense Sustainment and Point of Need Production"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spare Parts and Obsolescence Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lightweighting and Buy to Fly Ratio Reduction"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hypersonic and High Temperature Components"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Aerospace Certification Case Studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Medical and Dental Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Anatomical Models and Surgical Planning"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Patient Specific Surgical Guides and Instruments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Orthopedic Implants and Porous Structures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cranial and Maxillofacial Implants"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dental Restorations, Aligners and Dentures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Prosthetics and Orthotics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hearing Aids and Custom Wearables"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Point of Care Manufacturing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cleaning, Sterilization and Biocompatibility Testing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Case Studies of Regulated Printed Devices"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Medical Imaging Data Workflow from Scan to Device"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Bioprinting and Tissue Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bioprinting Modalities Including Extrusion, Inkjet, Laser Assisted and Light Based"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bioinks and Hydrogel Chemistry"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cell Viability and Shear Stress Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scaffold Design for Tissue Engineering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vascularization Strategies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Organoids and Organ on Chip Fabrication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Crosslinking and Maturation Methods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bioreactors and Post Print Culture"
+        },
+        {
+          "item_index": 9,
+          "item_title": "In Situ Bioprinting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regulation and Clinical Translation of Bioprinted Products"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Automotive and Motorsport Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Prototyping and Design Validation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Jigs, Fixtures and Assembly Aids"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Low Volume and Bespoke Production"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lightweight Structural Components"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Thermal Management and Cooling Hardware"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Motorsport Rapid Development Cycles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spare Parts and Classic Vehicle Restoration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electric Vehicle Applications"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Series Production Feasibility and Cycle Time Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Energy, Marine and Industrial Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Gas Turbine Components and Repair"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Oil and Gas Downhole and Subsea Components"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nuclear Components and Radiation Compatibility"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Heat Exchangers and Fluid Handling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Renewable Energy Hardware"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Marine Propellers and Ship Parts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hydrogen and Fuel Cell Components"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Robotics End Effectors and Grippers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Spare Parts on Demand"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "Tooling, Molds and Manufacturing Aids",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rapid Tooling Concepts and Categories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Injection Molds with Conformal Cooling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Thermoforming and Vacuum Forming Tools"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Composite Layup Tooling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Die Casting and Forging Die Inserts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Soft Tooling and Silicone Molding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gauges and Inspection Fixtures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tool Life, Repair and Refurbishment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Case for Additive Tooling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Construction and Architecture Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Extrusion Based Concrete Printing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Powder Based and Binder Jetted Construction Elements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Robotic Arm and Gantry Construction Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cementitious Materials and Admixtures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Reinforcement Strategies in Printed Structures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Earth, Clay and Geopolymer Printing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Structural Design and Building Codes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "On Site versus Off Site Printing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Architectural Models and Facade Elements"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sustainability and Embodied Carbon in Construction Printing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Consumer Goods, Fashion, Jewelry and Art",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Footwear and Wearable Products"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Eyewear and Accessories"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Jewelry Casting and Direct Metal Printing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fashion and Textile Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sports Equipment and Personalization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Toys, Collectibles and Miniatures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sculpture and Digital Art"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Furniture and Interior Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Mass Customization Business Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cultural Heritage Restoration and Replication"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Electronics, Photonics and Sensors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Printed Electronics Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Conductive Materials and Inks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Embedded Circuits and Structural Electronics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Antennas and RF Components"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Printed Sensors and Actuators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Optical Components and Waveguides"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Microfluidic Devices and Lab on Chip"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Battery and Energy Storage Printing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Soft Robotics and Wearable Electronics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Space Manufacturing and Extreme Environments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Additive Manufacturing in Microgravity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "In Orbit Manufacturing and Assembly"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lunar and Martian Regolith Printing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Radiation and Thermal Vacuum Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Space Qualification Requirements"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cryogenic Applications"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Extreme Environment Materials"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Autonomous Printing and Resource Utilization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Food and Pharmaceutical Printing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Food Printing Technologies and Hardware"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Food Inks and Rheology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Chocolate, Sugar and Confectionery Printing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Personalized Nutrition and Texture Modified Foods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Food Safety, Hygiene and Regulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pharmaceutical Dosage Form Printing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Personalized Dosing and Drug Release Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regulatory Considerations for Printed Drugs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "Economics, Cost Modeling and Business Cases",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cost Structure of Additive Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Machine Hourly Rate and Utilization Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Material Cost, Waste and Powder Reuse Economics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Labor, Post Processing and Inspection Costs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Break Even Analysis versus Conventional Manufacturing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Total Cost of Ownership"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quoting and Pricing Additive Parts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Value Based Design and Lifecycle Cost"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Return on Investment and Business Case Development"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Buy, Lease or Outsource Decisions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Supply Chain, Distributed Manufacturing and Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Service Bureaus versus In House Production"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Inventory and On Demand Spare Parts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Distributed Manufacturing Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Production Scaling and Cell Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Facility Requirements for Power, Gas, Ventilation and Floor Loading"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Workflow Automation and Lights Out Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Powder and Consumable Logistics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lead Time and Capacity Planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Additive Manufacturing Readiness Assessment"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Workforce Training and Change Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Makerspace and Fab Lab Operations"
+        }
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "chapter_title": "Environment, Health, Safety and Sustainability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Polymer Printing Emissions Including VOCs and Ultrafine Particles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resin and Chemical Safety"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metal Powder Explosion, Inhalation and Reactivity Hazards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Laser, Electron Beam and Electrical Safety"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ventilation, Filtration and Exposure Monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Personal Protective Equipment and Safe Work Practices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fire Prevention and Emergency Response"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regulatory Compliance Including OSHA, NFPA and ATEX"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Life Cycle Assessment of Additive Manufacturing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Energy Consumption and Carbon Footprint"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Waste Streams, Recycling and Circular Economy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "chapter_title": "Intellectual Property, Legal and Ethical Considerations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Patents, Copyrights and Design Rights in Digital Manufacturing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Licensing of Digital Files"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Liability for Printed Parts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Counterfeiting and Regulatory Enforcement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Firearms and Controlled Items Regulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Export Controls and Dual Use Technology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Ownership and Privacy in Medical Printing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ethics of Bioprinting and Human Enhancement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Open Hardware Licensing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regulatory Landscape by Jurisdiction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 63,
+      "chapter_title": "Machine Operation, Maintenance and Troubleshooting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Printer Commissioning and Acceptance Testing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Preventive Maintenance Schedules"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Nozzle, Hotend and Extruder Maintenance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Laser, Optics and Scanner Maintenance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Recoater, Blade and Filter Maintenance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Printhead Cleaning and Replacement"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Resin Tank and Release Film Replacement"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Calibration Procedures Across Process Types"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Root Cause Analysis of Print Failures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Spare Parts and Consumables Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safety Interlocks and Emergency Procedures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Environmental Conditions Including Humidity, Temperature and Vibration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 64,
+      "chapter_title": "Building and Modifying 3D Printers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Selecting a Printer Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mechanical Assembly and Squaring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Wiring and Electronics Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Firmware Configuration and Tuning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Upgrades and Retrofits"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Designing Custom Toolheads"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Building a Resin Printer"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Building a Pellet Extruder"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Open Source Hardware Ecosystem"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Prints and Calibration Suites"
+        }
+      ]
+    },
+    {
+      "chapter_index": 65,
+      "chapter_title": "Research Methods and Frontier Literature",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reading and Critiquing Additive Manufacturing Research"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Experimental Design for Additive Studies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Statistical Analysis of Process and Property Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reproducibility and Round Robin Studies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Key Journals, Conferences and Standards Committees"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Patent Landscape Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Open Research Problems in Additive Manufacturing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Technology Roadmaps"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Funding and Collaboration Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 66,
+      "chapter_title": "Capstone Projects and Portfolio Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Prototype to Production Path Project"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DfAM Redesign of an Existing Part"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metal Part Qualification Study"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Process Parameter Development Project"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost and Sustainability Analysis Project"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multimaterial Product Development Project"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Portfolio Documentation and Technical Reporting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Presenting Technical Results and Design Reviews"
+        }
+      ]
+    }
+  ]
+}
