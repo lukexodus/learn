@@ -1,0 +1,4821 @@
+{
+  "topic": "Cyber-Physical Systems (CPS) & Industry 4.0",
+  "topic_slug": "cyberphysical_systems_cps_industry_40",
+  "generated_at": "2026-09-28T20:09:46.931265",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Introduction to Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition, Scope, and Characteristics of CPS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Evolution from Embedded Systems, Mechatronics, and Control Theory to CPS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CPS versus IoT, Embedded Systems, and Systems of Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sense, Compute, Communicate, and Actuate Feedback Loops"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Layered CPS Architectures and the 5C Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Physical Dynamics, Timing, and Uncertainty in CPS"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Heterogeneity, Concurrency, and Scale Challenges"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Autonomy, Adaptivity, and Human in the Loop Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Grand Challenges and Research Agenda for CPS"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Canonical CPS Case Studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Industry 4.0 Concepts and Vision",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial Revolutions from Industry 1.0 to Industry 5.0"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Origins of Industry 4.0 and Global Initiatives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "National Programs: Plattform Industrie 4.0, Industrial Internet Consortium, Made in China 2025, and Society 5.0"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nine Technology Pillars of Industry 4.0"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Design Principles of Industry 4.0"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Smart Factory, Smart Product, and Smart Service Concepts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Horizontal, Vertical, and End to End Engineering Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cyber-Physical Production Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industry 4.0 Maturity and Readiness Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Benefits, Barriers, and Risks of Adoption"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Industry 4.0 for Small and Medium Enterprises"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Mathematical Foundations for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear Algebra for Systems and Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Calculus and Multivariable Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Ordinary Differential Equations and Dynamical Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Laplace, Fourier, and Z Transforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Probability Theory and Random Processes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Statistics and Estimation Fundamentals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Numerical Methods and ODE Solvers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Optimization Fundamentals: Linear, Convex, and Nonlinear Programming"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Graph Theory and Network Science"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Boolean Algebra, Propositional Logic, and Predicate Logic"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Automata Theory and Formal Languages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Electrical, Electronics, and Mechanical Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "DC and AC Circuit Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Analog Electronics: Diodes, Transistors, and Operational Amplifiers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Electronics and Logic Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electromagnetism and Electromechanical Energy Conversion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Statics, Dynamics, and Kinematics of Mechanical Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Machine Elements and Mechanical Design Basics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Thermodynamics and Heat Transfer Basics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fluid Mechanics and Fluid Power Basics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Materials Science for Engineers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Engineering Drawing, CAD, and Tolerancing Basics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Units, Dimensional Analysis, and Engineering Modeling Practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Computing and Programming Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Programming Fundamentals in Python and C"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Structures and Algorithms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Object-Oriented and Functional Programming Concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Operating Systems and Linux Fundamentals"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Shell Scripting and Command Line Tools"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Computer Networking Fundamentals: TCP/IP, Routing, and DNS"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Relational and NoSQL Databases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Version Control with Git"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Concurrency, Threads, and Asynchronous Programming"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Scientific Computing with NumPy, SciPy, and MATLAB"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Software Testing Basics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Systems Engineering for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Systems Thinking and System Boundaries"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Systems Engineering Lifecycle and V-Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "VDI 2206 Mechatronic Design Methodology"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stakeholder Needs and Requirements Engineering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Functional and Non-Functional Requirements for CPS"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Requirements Traceability and Change Impact Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Architecture Frameworks and Viewpoints"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trade-Off Analysis and Design Space Exploration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Interface Definition and Integration Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Systems of Systems Engineering"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Configuration and Change Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Verification and Validation Planning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Agile Practices for Hardware and Software Products"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Modeling Languages and Model-Based Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Model-Based Systems Engineering Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SysML v1 and SysML v2"
+        },
+        {
+          "item_index": 3,
+          "item_title": "UML and MARTE for Real-Time Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AADL for Embedded Architecture Modeling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modelica and Acausal Physical Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulink and Stateflow Modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Statecharts and Finite State Machines"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Petri Nets and Timed Automata"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Synchronous Languages: Lustre, Esterel, and SCADE"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Models of Computation: Dataflow, Discrete Event, and Synchronous Reactive"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Actor Oriented Modeling and Ptolemy II"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Domain Specific Languages and Automatic Code Generation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "CPS Architecture and Design Patterns",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Architectural Styles: Layered, Event-Driven, Service-Oriented, and Microservices"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Time-Triggered and Event-Triggered Architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Publish Subscribe and Data-Centric Architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Component Based Design and Interface Contracts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Platform Based Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fault Containment Regions and Partitioning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety and Security Design Patterns"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mixed Criticality Architectures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Design for Testability and Diagnosability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Design for Manufacturing, Assembly, and Maintenance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Modularity and Product Family Variability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Architecture Evaluation Methods"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Sensors and Transducers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Measurement Fundamentals: Accuracy, Precision, Resolution, and Range"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Static and Dynamic Sensor Characteristics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Position, Displacement, and Proximity Sensors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Encoders, Resolvers, and LVDTs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Temperature Sensors: Thermocouples, RTDs, Thermistors, and Infrared"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pressure, Flow, and Level Sensors"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Force, Torque, Strain, and Load Cells"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Inertial Sensors: Accelerometers, Gyroscopes, and IMUs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Vibration and Acoustic Emission Sensors"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Optical, Laser, LiDAR, and Radar Sensors"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Chemical, Gas, and Environmental Sensors"
+        },
+        {
+          "item_index": 12,
+          "item_title": "MEMS and Smart Sensor Technology"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Smart Transducer Standards: IEEE 1451 and IO-Link"
+        },
+        {
+          "item_index": 14,
+          "item_title": "RFID, NFC, and Barcode Identification"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Sensor Selection, Placement, and Redundancy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Signal Conditioning and Data Acquisition",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Analog Front-End Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Amplifiers, Filters, and Instrumentation Circuits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analog to Digital and Digital to Analog Conversion"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sampling Theory, Aliasing, and the Nyquist Criterion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quantization and Resolution Effects"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Noise Sources, Grounding, and Shielding"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Electromagnetic Compatibility"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Filtering: FIR and IIR Filters"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Signal Standards: Current Loops, Voltage Signals, and HART"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Acquisition Systems and Synchronization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sensor Calibration and Measurement Uncertainty"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Actuators and Electromechanical Drives",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Actuator Classification and Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DC Motors and Brushless DC Motors"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AC Induction and Synchronous Motors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stepper and Servo Motors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Linear Motors and Voice Coil Actuators"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hydraulic Actuation Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pneumatic Actuation Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Solenoids, Relays, Contactors, and Valves"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Piezoelectric, Shape Memory Alloy, and Soft Actuators"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Gearboxes, Transmissions, and Drive Trains"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Actuator Dynamics, Saturation, and Backlash"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Power Electronics and Motor Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Power Semiconductor Devices: MOSFET, IGBT, SiC, and GaN"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DC to DC Converters and Power Supply Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inverters and PWM Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Variable Frequency Drives"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Field Oriented Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Direct Torque Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sensorless Motor Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Servo Drive Architecture and Tuning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Motion Profiles and Trajectory Generation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regenerative Drives and Energy Recovery"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Battery Systems and Battery Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Power Protection, Isolation, and Thermal Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Embedded Systems Hardware",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Computer Architecture for Embedded Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Microcontroller Families: ARM Cortex-M, RISC-V, and AVR"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Application Processors and Systems on Chip"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Memory Technologies: Flash, SRAM, DRAM, and EEPROM"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Peripherals: GPIO, Timers, ADC, DMA, and PWM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Serial Interfaces: UART, SPI, I2C, and CAN"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interrupts and Exception Handling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "FPGAs and Hardware Description Languages"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hardware Accelerators: GPU, NPU, and DSP"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Low Power Design and Energy Harvesting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "PCB Design and Hardware Bring-Up"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Safety Microcontrollers and Lockstep Cores"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Single Board Computers and Industrial PCs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Embedded Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Embedded C and C++ Programming"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rust for Embedded Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Memory Management under Resource Constraints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Device Drivers and Hardware Abstraction Layers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bootloaders and Firmware Update Mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Coding Standards: MISRA C and CERT C"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Static Analysis and Code Quality"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Debugging with JTAG, SWD, Trace, and Logic Analyzers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Embedded Linux, Buildroot, and Yocto"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Firmware Architecture Patterns"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Power Management Software"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Python and MicroPython for Rapid Prototyping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Real-Time Operating Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hard, Firm, and Soft Real-Time Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tasks, Threads, and Processes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kernel Architectures: Monolithic, Microkernel, and Hypervisor"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inter-Task Communication: Queues, Semaphores, Mutexes, and Events"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Priority Inversion and Priority Inheritance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Interrupt Latency and Jitter"
+        },
+        {
+          "item_index": 7,
+          "item_title": "FreeRTOS, Zephyr, and VxWorks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "QNX and Real-Time Linux with PREEMPT RT"
+        },
+        {
+          "item_index": 9,
+          "item_title": "OSEK OS and AUTOSAR OS"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ARINC 653 Partitioning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mixed Criticality Systems and Embedded Virtualization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Real-Time Scheduling and Timing Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Periodic, Sporadic, and Aperiodic Task Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rate Monotonic and Deadline Monotonic Scheduling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Earliest Deadline First Scheduling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Schedulability and Response Time Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Resource Sharing Protocols"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multiprocessor and Multicore Scheduling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Worst-Case Execution Time Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cache, Pipeline, and Memory Effects on Timing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Logical Execution Time Paradigm"
+        },
+        {
+          "item_index": 10,
+          "item_title": "End to End Latency and Cause Effect Chains"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Clock Synchronization: NTP and IEEE 1588 PTP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Classical Control Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Feedback and Feedforward Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mathematical Modeling of Physical Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Transfer Functions and Block Diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Domain Response and Performance Specifications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stability Analysis and the Routh-Hurwitz Criterion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Root Locus Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Frequency Response: Bode and Nyquist Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Gain and Phase Margins"
+        },
+        {
+          "item_index": 9,
+          "item_title": "PID Control Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "PID Tuning: Ziegler-Nichols, Cohen-Coon, and Relay Autotuning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lead, Lag, and Lead-Lag Compensation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Anti-Windup and Practical PID Implementation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cascade, Ratio, and Feedforward Control"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Dead Time Compensation and the Smith Predictor"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "State-Space and Modern Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "State-Space Modeling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Controllability and Observability"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pole Placement and State Feedback"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Luenberger Observers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Linear Quadratic Regulator"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Kalman Filter Theory"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Linear Quadratic Gaussian Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Extended and Unscented Kalman Filters"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Particle Filters"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lyapunov Stability Theory"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multivariable Control and Decoupling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "System Identification Methods"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Model Order Reduction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Digital and Sampled-Data Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Discretization Methods: Zero-Order Hold, Tustin, and Matched Pole Zero"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Z Domain Analysis and Discrete Stability"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital PID Implementation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sampling Rate Selection and Delay Effects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fixed-Point and Floating-Point Implementation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Quantization and Finite Word Length Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Deadbeat Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multirate Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Control Implementation on Microcontrollers and PLCs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Timing Jitter and Its Effect on Control Performance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Advanced Control Strategies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Model Predictive Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Nonlinear Model Predictive Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "H Infinity Robust Control and Mu Synthesis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Adaptive Control: MRAC and Self-Tuning Regulators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sliding Mode Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Feedback Linearization and Backstepping"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gain Scheduling and Linear Parameter Varying Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fuzzy Logic Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Neural Network Based Control"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Iterative Learning and Repetitive Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fault-Tolerant Control"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Event-Triggered and Self-Triggered Control"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Control Barrier Functions and Safety Filters"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Optimal Control and Dynamic Programming"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Data-Driven Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Networked and Distributed Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Networked Control System Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network Induced Delay, Jitter, and Packet Loss"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stability of Networked Control Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Control and Communication Co-Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Consensus and Cooperative Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Distributed Model Predictive Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Formation Control and Swarm Coordination"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Distributed Estimation and Sensor Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cloud Based and Edge Based Control"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Control over 5G and Wireless Networks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Resource Aware Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Hybrid Systems and Discrete Event Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hybrid Automata and Hybrid System Semantics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Switching Stability and Zeno Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reachability Analysis for Hybrid Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discrete Event System Theory"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supervisory Control Theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Petri Net Analysis and Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Timed and Stochastic Discrete Event Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Queueing Theory for Manufacturing Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "GRAFCET and Sequential Control Semantics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Simulation and Co-Simulation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical System Modeling: Mechanical, Electrical, Thermal, and Hydraulic"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bond Graph Modeling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multibody Dynamics Simulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Finite Element and Computational Fluid Dynamics Basics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Discrete Event Simulation for Manufacturing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Agent Based and System Dynamics Simulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Co-Simulation Methods and Master Algorithms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Functional Mock-up Interface and System Structure and Parameterization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "High Level Architecture for Distributed Simulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reduced Order and Surrogate Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Simulation Verification, Validation, and Credibility"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Robotics and Physics Simulators: Gazebo, Isaac Sim, and MuJoCo"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Industrial Automation Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automation Pyramid and Functional Hierarchy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Discrete, Batch, and Continuous Process Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Piping and Instrumentation Diagrams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Electrical Schematics and Control Panel Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Instrumentation Loops and Field Devices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Safety Interlocks and Emergency Stop Circuits"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Motion Control in Machines"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Packaging, Assembly, and Material Handling Automation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hazardous Area Classification and ATEX"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Automation Project Lifecycle and Documentation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Commissioning, Factory Acceptance Test, and Site Acceptance Test"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "PLCs and IEC 61131-3",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PLC Hardware Architecture and Scan Cycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ladder Diagram Programming"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Function Block Diagram Programming"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Structured Text Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sequential Function Chart Programming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Instruction List and Legacy Code Concepts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Types, Variables, and Memory Addressing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Function Blocks, Libraries, and Object Oriented PLC Programming"
+        },
+        {
+          "item_index": 9,
+          "item_title": "PLCopen Motion Control"
+        },
+        {
+          "item_index": 10,
+          "item_title": "IEC 61499 and Eclipse 4diac"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vendor Platforms: TIA Portal, Studio 5000, CODESYS, and TwinCAT"
+        },
+        {
+          "item_index": 12,
+          "item_title": "State Machine and Sequencer Design Patterns"
+        },
+        {
+          "item_index": 13,
+          "item_title": "PLC Testing, Diagnostics, and Troubleshooting"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Soft PLCs and Virtual PLCs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "DCS, SCADA, and HMI Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SCADA Architecture and Components"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distributed Control System Architecture"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Remote Terminal Units and Telemetry"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Alarm Management and ISA 18.2"
+        },
+        {
+          "item_index": 5,
+          "item_title": "HMI Design Principles and ISA 101"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Historians and Trend Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Recipe and Batch Management Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Web Based and Mobile SCADA"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Redundancy and High Availability Architectures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Advanced Process Control and Loop Optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Common SCADA and DCS Platforms"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Industrial Fieldbus and Communication Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "OSI Model and Industrial Network Requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Serial Communication: RS-232, RS-485, and Modbus RTU"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modbus TCP"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PROFIBUS and PROFINET"
+        },
+        {
+          "item_index": 5,
+          "item_title": "EtherNet/IP and CIP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "EtherCAT"
+        },
+        {
+          "item_index": 7,
+          "item_title": "POWERLINK, SERCOS III, and CC-Link IE"
+        },
+        {
+          "item_index": 8,
+          "item_title": "CAN, CANopen, and J1939"
+        },
+        {
+          "item_index": 9,
+          "item_title": "DeviceNet and ControlNet"
+        },
+        {
+          "item_index": 10,
+          "item_title": "HART, Foundation Fieldbus, and PROFIBUS PA"
+        },
+        {
+          "item_index": 11,
+          "item_title": "IO-Link Master and Device Integration"
+        },
+        {
+          "item_index": 12,
+          "item_title": "AS-Interface and Actuator Sensor Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Single Pair Ethernet and Ethernet APL"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Network Topologies, Cabling, and Installation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Industrial Ethernet and Time-Sensitive Networking",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ethernet Fundamentals and Switching"
+        },
+        {
+          "item_index": 2,
+          "item_title": "VLANs, Quality of Service, and Traffic Shaping"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEEE 802.1 TSN Standards Overview"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Synchronization with IEEE 802.1AS"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Scheduled Traffic with IEEE 802.1Qbv"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Frame Preemption with 802.1Qbu and 802.3br"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Frame Replication and Elimination with 802.1CB"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Stream Reservation and TSN Configuration Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "IEC/IEEE 60802 Industrial Automation TSN Profile"
+        },
+        {
+          "item_index": 10,
+          "item_title": "OPC UA over TSN"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Deterministic Networking"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Network Redundancy: PRP, HSR, RSTP, and MRP"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network Calculus and Latency Analysis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Automotive Ethernet and In-Vehicle Networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Wireless Communication for Industrial Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Wireless Propagation and Channel Characteristics in Factories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEEE 802.15.4, Zigbee, and 6LoWPAN"
+        },
+        {
+          "item_index": 3,
+          "item_title": "WirelessHART and ISA100.11a"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bluetooth Low Energy and Mesh Networking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Wi-Fi 6, 6E, and 7 in Industry"
+        },
+        {
+          "item_index": 6,
+          "item_title": "LoRa, LoRaWAN, and Low Power Wide Area Networks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "NB-IoT and LTE-M"
+        },
+        {
+          "item_index": 8,
+          "item_title": "5G Service Classes: URLLC, eMBB, and mMTC"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Private 5G Networks and Network Slicing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "5G and TSN Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "6G Vision for Industrial Applications"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Wireless Sensor Networks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ultra-Wideband and Indoor Localization"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Spectrum Management and Wireless Coexistence"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "OT and IT Network Architecture and Convergence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purdue Enterprise Reference Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IT versus OT Priorities and Culture"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Network Segmentation and Demilitarized Zone Design"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial Firewalls and Gateways"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Zero Trust in Industrial Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Network Monitoring and Asset Discovery"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Secure Remote Access and VPN"
+        },
+        {
+          "item_index": 8,
+          "item_title": "IPv6 and Addressing in Industrial Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software Defined Networking in Industry"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network Management and Observability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cloud Connectivity Patterns for OT Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "OPC UA and Semantic Interoperability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Classic OPC versus OPC UA"
+        },
+        {
+          "item_index": 2,
+          "item_title": "OPC UA Information Modeling and Address Space"
+        },
+        {
+          "item_index": 3,
+          "item_title": "OPC UA Services: Read, Write, Subscribe, Method Call, and History"
+        },
+        {
+          "item_index": 4,
+          "item_title": "OPC UA Security Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "OPC UA PubSub"
+        },
+        {
+          "item_index": 6,
+          "item_title": "OPC UA FX Field Level Communication"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Companion Specifications: PackML, Euromap, Robotics, and Machine Vision"
+        },
+        {
+          "item_index": 8,
+          "item_title": "MTConnect and umati for Machine Tools"
+        },
+        {
+          "item_index": 9,
+          "item_title": "OPC UA Server and Client Development"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Semantic Interoperability Layers and Data Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gateways and Protocol Translation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Industrial IoT Architecture and Platforms",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IoT Reference Architectures and Layers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Internet Reference Architecture"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Device Identity, Provisioning, and Lifecycle Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Gateway Design and Protocol Bridging"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cloud IIoT Platforms and Managed Services"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Open Source Stacks: Node-RED, ThingsBoard, EdgeX Foundry, and Eclipse Ditto"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Retrofitting Legacy Equipment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Brownfield versus Greenfield Deployment Strategies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "IIoT Use Cases: Asset Tracking, Condition Monitoring, and Remote Operations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "IIoT Business Value and Total Cost of Ownership"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "IoT Messaging and Application Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "MQTT and MQTT 5 Features"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sparkplug B"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AMQP and Message Brokers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CoAP and LwM2M"
+        },
+        {
+          "item_index": 5,
+          "item_title": "HTTP, REST, and WebSockets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "gRPC and Protocol Buffers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Distribution Service"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Apache Kafka and Event Streaming"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Serialization Formats: JSON, CBOR, Avro, and Protobuf"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Publish Subscribe versus Request Response Patterns"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Quality of Service, Delivery Guarantees, and Backpressure"
+        },
+        {
+          "item_index": 12,
+          "item_title": "W3C Web of Things and Thing Descriptions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Zenoh and Data-Centric Messaging"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Edge, Fog, and Cloud Computing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Cloud Computing Service Models for Industry"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Edge Computing Architectures and Use Cases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fog Computing and Hierarchical Processing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Computation Offloading and Workload Placement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Containers and Docker on Edge Devices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Kubernetes, K3s, and Edge Orchestration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Serverless and Event-Driven Architectures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Multi-Access Edge Computing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Edge AI and TinyML"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Federated Learning at the Edge"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Latency, Bandwidth, and Cost Trade-Offs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Cloud-Native Design for Industrial Applications"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hybrid and Multi-Cloud Strategies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Industrial Data Management and Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industrial Data Sources and Data Types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Time-Series Databases and Data Historians"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stream Processing with Flink, Spark Streaming, and Kafka Streams"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Data Lakes, Warehouses, and Lakehouses"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unified Namespace Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "ETL and ELT Pipelines"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Quality, Cleansing, and Validation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Metadata Management and Data Catalogs"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Master Data Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Governance and Ownership"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Contextualization and Semantic Layers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Dashboards and Visualization with Grafana and Power BI"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Big Data Technologies: Hadoop, Spark, and NoSQL"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Machine Learning for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Machine Learning Workflow and Problem Framing"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Feature Engineering for Sensor and Signal Data"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Time Series Analysis and Forecasting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supervised Learning: Regression and Classification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unsupervised Learning: Clustering and Dimensionality Reduction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ensemble Methods: Random Forests and Gradient Boosting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Support Vector Machines and Kernel Methods"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bayesian Methods and Gaussian Processes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Model Evaluation, Cross-Validation, and Metrics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Imbalanced Data, Data Scarcity, and Data Augmentation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transfer Learning and Domain Adaptation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Physics-Informed Machine Learning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Explainable AI for Industrial Decisions"
+        },
+        {
+          "item_index": 14,
+          "item_title": "MLOps: Deployment, Monitoring, and Drift Detection"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Deep Learning for Industrial Applications",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Neural Network Fundamentals and Backpropagation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Convolutional Neural Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Recurrent Networks, LSTM, and GRU"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Transformers and Attention for Time Series"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Autoencoders and Variational Autoencoders"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Generative Adversarial Networks and Synthetic Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Graph Neural Networks for Industrial Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Object Detection and Segmentation Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Self-Supervised and Foundation Models for Time Series"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Model Compression: Quantization, Pruning, and Distillation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Deployment on Edge Accelerators"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Uncertainty Quantification in Deep Learning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Robustness and Adversarial Examples"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Condition Monitoring and Predictive Maintenance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Maintenance Strategies: Reactive, Preventive, Predictive, and Prescriptive"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Condition Monitoring Techniques"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Vibration Analysis and Spectral Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Vibration Severity Standards and Machine Health Assessment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Thermography, Oil Analysis, and Acoustic Monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Motor Current Signature Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Health Indicators and Degradation Modeling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Remaining Useful Life Estimation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Physics-Based and Data-Driven Prognostics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Survival Analysis and Reliability Statistics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Maintenance Optimization and Spare Parts Planning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CMMS and Enterprise Asset Management Integration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "ISO 13374 and ISO 17359 Condition Monitoring Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Fault Detection, Diagnosis, and Anomaly Detection",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fault Types and Failure Modes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model-Based Fault Detection and Residual Generation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Parity Space and Observer Based Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Signal-Based Fault Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Statistical Process Monitoring: PCA and PLS"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Anomaly Detection: Isolation Forest, One-Class SVM, and Autoencoders"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Change Point and Concept Drift Detection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Root Cause Analysis Methods"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Causal Inference and Causal Discovery"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Knowledge-Based and Rule-Based Diagnosis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Diagnosability and Sensor Placement"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Alarm Flood Reduction"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Quality Prediction and Zero-Defect Manufacturing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Reinforcement Learning and Learning-Enabled Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Markov Decision Processes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dynamic Programming and Value Iteration"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Q-Learning and Deep Q-Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Policy Gradient and Actor-Critic Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PPO, SAC, and TD3"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model-Based Reinforcement Learning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Offline Reinforcement Learning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safe and Constrained Reinforcement Learning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Sim-to-Real Transfer and Domain Randomization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Multi-Agent Reinforcement Learning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Imitation Learning and Learning from Demonstration"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reinforcement Learning for Process Control and Scheduling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Verification of Learning-Enabled Components"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Generative AI and Agentic AI in Industry",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Large Language Model Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prompt Engineering and Context Management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Retrieval Augmented Generation for Technical Knowledge"
+        },
+        {
+          "item_index": 4,
+          "item_title": "LLMs for PLC Code Generation and Industrial Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Natural Language Interfaces for Operators and Engineers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industrial Copilots and Assistants"
+        },
+        {
+          "item_index": 7,
+          "item_title": "AI Agents and Tool Use"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Agent Interoperability Protocols such as MCP and A2A"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi-Agent LLM Systems for Manufacturing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Vision Language Models and Multimodal AI"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Foundation Models for Robotics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Synthetic Data Generation with Generative Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Guardrails, Hallucination Risk, and AI Safety in OT"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Evaluation and Governance of Generative AI Systems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "On-Premise and Small Language Models for Industrial Use"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Semantic Technologies and Knowledge Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Knowledge Representation Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RDF, RDFS, and OWL"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SPARQL and SHACL"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ontology Design and Engineering Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Industrial Ontologies: SOSA, SSN, SAREF, BFO, and IOF"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Knowledge Graphs for Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Graph Databases and Property Graphs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capability, Skill, and Service Modeling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "AutomationML and Engineering Data Exchange"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ECLASS and IEC Common Data Dictionary"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reasoning and Rule Engines"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Linking LLMs with Knowledge Graphs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Multi-Agent Systems and Decentralized Intelligence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Agent Concepts and Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Belief Desire Intention Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agent Communication Languages and FIPA Standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Coordination Mechanisms: Contract Net, Auctions, and Negotiation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Holonic Manufacturing Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Plug and Produce and Reconfigurable Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Self-Organizing and Self-Adaptive Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Swarm Intelligence and Bio-Inspired Algorithms"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Game Theory for Distributed Decision Making"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Agent Platforms and Frameworks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Autonomic Computing and the MAPE-K Loop"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Skill-Based Engineering and Capability-Based Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Optimization, Scheduling, and Planning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linear and Mixed-Integer Programming"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Constraint Programming and SAT and SMT Solvers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metaheuristics: Genetic Algorithms, Simulated Annealing, and Particle Swarm"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi-Objective Optimization and Pareto Fronts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stochastic and Robust Optimization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Job Shop and Flow Shop Scheduling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dynamic and Real-Time Scheduling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Production Planning and Master Scheduling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Advanced Planning and Scheduling Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lot Sizing and Inventory Optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Automated Planning with PDDL"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Line Balancing and Layout Optimization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Energy-Aware Scheduling"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Bayesian Optimization and Design of Experiments"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Digital Twin Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Twin Definitions and Taxonomy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Digital Model, Digital Shadow, and Digital Twin Distinctions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Digital Twin Maturity Levels"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO 23247 Digital Twin Framework for Manufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Twin Consortium Reference Architecture"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Product, Process, and Production System Twins"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Thread and Lifecycle Data Continuity"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fidelity, Synchronization, and Update Rates"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Twin Use Cases across the Lifecycle"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Digital Twin Business Value and Metrics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Digital Twin Interoperability Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Digital Twin Engineering and Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Twin Requirements and Scope Definition"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Ingestion and Real-Time Synchronization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "3D Modeling, CAD Integration, and Scene Formats such as USD and glTF"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Physics-Based, Data-Driven, and Hybrid Twin Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Twin Calibration, Validation, and Uncertainty"
+        },
+        {
+          "item_index": 6,
+          "item_title": "State Estimation and Data Assimilation in Twins"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Commercial and Open Source Digital Twin Platforms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Twin Networks and Twin Federation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Digital Twins for Virtual Commissioning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "What-If Simulation and Predictive Analysis with Twins"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Closed-Loop and Autonomous Twins"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Twin Lifecycle Management, Versioning, and Governance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Twin Security and Trust"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cognitive Twins and Generative AI Twins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Reference Architectures and Industry 4.0 Standards",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reference Architecture Model Industrie 4.0 and IEC PAS 63088"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industry 4.0 Component Concept"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial Internet Reference Architecture Viewpoints"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISA-95 and IEC 62264 Enterprise Control Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ISA-88 and IEC 61512 Batch Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "IEC 62890 Lifecycle Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "NIST Smart Manufacturing Ecosystem"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Intelligent Manufacturing System Architecture from China"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Value Chain Reference Architecture from Japan"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ISO/IEC 30141 IoT Reference Architecture"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Standards Landscape and Roadmaps"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Mapping Standards to Reference Architecture Layers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Asset Administration Shell and Industrial Data Spaces",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Asset Administration Shell Concepts and Metamodel"
+        },
+        {
+          "item_index": 2,
+          "item_title": "AAS Submodels and Semantic Identifiers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AAS Types, Serialization, and Exchange Formats"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AAS APIs and Registry Services"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Eclipse BaSyx and AAS Open Source Tools"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Nameplate, Technical Data, and Carbon Footprint Submodels"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Product Passport"
+        },
+        {
+          "item_index": 8,
+          "item_title": "International Data Spaces and the Dataspace Protocol"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gaia-X, Catena-X, and Manufacturing-X"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Eclipse Dataspace Components and Connectors"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Sovereignty and Usage Control"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Marketplaces and Data Monetization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Manufacturing Processes and Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing System Types: Job Shop, Flow Line, Cellular, and Flexible"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Machining Processes: Turning, Milling, Drilling, and Grinding"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CNC Machine Tools and G-Code"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CAD, CAM, and CAE Workflows"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Casting, Forging, and Forming Processes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Welding, Joining, and Assembly Processes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Injection Molding and Plastics Processing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sheet Metal Processing and Laser Cutting"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Semiconductor and Electronics Manufacturing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Surface Treatment and Coating"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Metrology and Coordinate Measuring Machines"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Geometric Dimensioning and Tolerancing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Process Monitoring in Machining and Forming"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Flexible and Reconfigurable Manufacturing Systems"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Process Manufacturing: Chemicals, Pharmaceuticals, and Food"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Additive Manufacturing and Advanced Fabrication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Additive Processes: FDM, SLA, SLS, DMLS, and Binder Jetting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Design for Additive Manufacturing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Materials for Additive Manufacturing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "In Situ Monitoring and Closed-Loop Additive Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Topology Optimization and Generative Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hybrid Additive and Subtractive Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Distributed and On-Demand Manufacturing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mass Customization and Batch Size One Production"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Micro and Nano Manufacturing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Smart Materials and 4D Printing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Post-Processing Automation and Part Certification"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Manufacturing Execution and Enterprise Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing Operations Management Functions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "MES Architecture and the MESA Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Production Tracking, Traceability, and Genealogy"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ERP Systems and Manufacturing Modules"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Product Lifecycle Management and Product Data Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Bill of Materials and Bill of Process"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Warehouse Management Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Quality Management Systems and LIMS"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Computerized Maintenance Management Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Integration Patterns between ERP, MES, and Shop Floor"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Composable and Modular MES Architectures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Low-Code Manufacturing Applications"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Work Instructions and Workforce Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Industrial Energy Management Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Smart Factory Design and Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Smart Factory Architecture and Layout Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Factory Planning and Material Flow Design"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modular and Reconfigurable Production Lines"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Matrix Production and Flexible Manufacturing Concepts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Autonomous Intralogistics in Factories"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real-Time Production Monitoring and Control Towers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Production KPIs: OEE, TEEP, Throughput, and Cycle Time"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Process Mining for Manufacturing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Closed-Loop Quality Control"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Shop Floor Digitalization Methods"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lights-Out Manufacturing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Factory Simulation and Virtual Commissioning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Smart Factory Roadmap Development"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Lighthouse Factory Case Studies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "Lean, Quality, and Operational Excellence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lean Manufacturing Principles and Toolset"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Toyota Production System and Just in Time"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kanban, Heijunka, and Pull Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Value Stream Mapping and Digital Value Streams"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Single Minute Exchange of Die"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Six Sigma, DMAIC, and DFSS"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Statistical Process Control and Process Capability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Total Productive Maintenance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Quality 4.0 Concepts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Failure Mode and Effects Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Poka-Yoke and Error Proofing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Theory of Constraints"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Lean Automation and Industry 4.0 Synergies"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Design of Experiments"
+        },
+        {
+          "item_index": 15,
+          "item_title": "ISO 9001 and IATF 16949 Quality Standards"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Continuous Improvement Culture and Kaizen"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Smart Supply Chain and Logistics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Management Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply Chain 4.0 Concepts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Demand Forecasting with Machine Learning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Inventory Management and Replenishment Policies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Warehouse Automation: AS/RS, Sortation, and Goods to Person"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automated Guided Vehicles and Autonomous Mobile Robots in Logistics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Track and Trace Technologies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supply Chain Visibility and Control Towers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Supply Chain Digital Twins"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supply Chain Risk and Resilience"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Transportation Management and Route Optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Drone and Autonomous Delivery"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Reverse Logistics and Circular Supply Chains"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Collaborative and Networked Supply Chains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Robotics Kinematics and Dynamics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Robot Types and Configurations"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rigid Body Transformations and Rotation Representations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Denavit Hartenberg Convention"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Forward Kinematics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Inverse Kinematics: Analytical and Numerical Methods"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Jacobians, Singularities, and Manipulability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Velocity and Static Force Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lagrangian and Newton Euler Dynamics"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Trajectory Planning in Joint and Cartesian Space"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Redundant Manipulators and Null Space Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Parallel and Cable Driven Robots"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Mobile Robot Kinematics: Differential, Ackermann, and Omnidirectional"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Screw Theory and Lie Group Methods"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Robot Calibration and Accuracy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Robot Control and Programming",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Joint Space and Task Space Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Impedance and Admittance Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Force and Hybrid Position Force Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Visual Servoing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Programming Methods: Teach Pendant, Offline, and Lead-Through"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vendor Robot Languages: KRL, RAPID, and URScript"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ROS 2 Architecture and Middleware"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ROS 2 Nodes, Topics, Services, Actions, and Lifecycle"
+        },
+        {
+          "item_index": 9,
+          "item_title": "MoveIt and Manipulation Frameworks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Offline Programming and Robot Simulation Tools"
+        },
+        {
+          "item_index": 11,
+          "item_title": "PLC and Robot Cell Integration"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Robot Cell Design and Layout"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Grasping, Grippers, and End Effectors"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Robotic Applications: Welding, Painting, Assembly, and Palletizing"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Robot Skill Learning and Programming"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Collaborative and Mobile Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Collaborative Robot Design Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Human Robot Collaboration Modes and Safety Standards"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Power and Force Limiting and Speed and Separation Monitoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mobile Manipulators"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Automated Guided Vehicles versus Autonomous Mobile Robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fleet Management and Traffic Coordination"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robot Interoperability Standards including VDA 5050"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Humanoid and Legged Robots"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Exoskeletons and Wearable Robotics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cloud Robotics and Robot as a Service"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Swarm Robotics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Soft Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Machine Vision and Industrial Perception",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Image Formation, Optics, and Lighting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Industrial Cameras and Interfaces: GigE Vision, USB3 Vision, and CoaXPress"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Image Processing Fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Feature Detection and Matching"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Camera Calibration and Stereo Vision"
+        },
+        {
+          "item_index": 6,
+          "item_title": "3D Vision: Structured Light, Time of Flight, and Point Clouds"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Point Cloud Processing with PCL and Open3D"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Deep Learning for Visual Inspection"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Optical Character Recognition and Code Reading"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hyperspectral and Thermal Imaging"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Robot Guidance and Bin Picking"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Defect Detection and Surface Inspection"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Real-Time Vision Pipelines and Hardware Acceleration"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Vision System Integration in Production Lines"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "Sensor Fusion, Localization, and Navigation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Fusion Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bayesian Filtering for Fusion"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Inertial Navigation and GNSS Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Simultaneous Localization and Mapping"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Visual and LiDAR Odometry"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Occupancy Grids and Map Representations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Graph Search Planners, RRT, and PRM"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Trajectory Optimization and Collision Avoidance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Behavior Trees and Task Planning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "ROS 2 Navigation Stack"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Semantic Mapping and Scene Understanding"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Multi-Robot Path Finding"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Extended Reality and Human-Machine Interaction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Human-Computer Interaction Principles for Industrial Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Augmented Reality for Maintenance and Assembly"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Virtual Reality for Training and Design Review"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mixed Reality Devices and Platforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Spatial Computing and Digital Twin Visualization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Wearables and Smart Glasses"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Gesture, Voice, and Multimodal Interfaces"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Teleoperation and Telepresence"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Haptics and Force Feedback"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Operator Assistance and Decision Support Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Cognitive Load and Situation Awareness"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Usability Testing and User Experience Evaluation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "chapter_title": "Human-Centric Industry 5.0",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Industry 5.0 Vision: Human-Centricity, Sustainability, and Resilience"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Operator 4.0 and Operator 5.0 Typologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human Digital Twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ergonomics and Human Factors in Automated Workplaces"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Human-Machine Teaming and Shared Autonomy"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trust in Automation and Levels of Automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Adaptive Automation and Adaptive Workstations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Worker Wellbeing and Occupational Safety"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inclusive Design and Accessibility on the Shop Floor"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Society 5.0 and Human-Centered Innovation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Labor Market and Social Impact of Automation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "chapter_title": "Functional Safety Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Risk, Hazard, and Safety Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Safety Lifecycle and IEC 61508"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Safety Integrity Levels and Failure Probability Metrics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety Instrumented Systems and IEC 61511"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Machinery Safety: ISO 13849 and IEC 62061"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Automotive Functional Safety: ISO 26262"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety of the Intended Functionality: ISO 21448"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Avionics Safety: DO-178C, DO-254, and ARP4754A"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Railway Safety: EN 50126, EN 50128, and EN 50129"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Medical Device Software: IEC 62304"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safety PLCs and Safety Fieldbuses: PROFIsafe, CIP Safety, and FSoE"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Safety Architectures: Redundancy, Diversity, and Voting"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Safety Cases and Assurance Arguments"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Safety Assurance of AI-Enabled Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 63,
+      "chapter_title": "Hazard and Safety Analysis Methods",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Preliminary Hazard Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "HAZOP and Process Hazard Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "FMEA and FMEDA"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fault Tree Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Event Tree and Bow Tie Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Layer of Protection Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Systems Theoretic Process Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reliability Block Diagrams and Markov Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Common Cause Failure Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Human Reliability Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safety and Security Co-Engineering"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Quantitative Risk Assessment"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Model-Based Safety Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 64,
+      "chapter_title": "Cybersecurity Foundations for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Security Goals: Confidentiality, Integrity, Availability, and Safety"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CPS Security versus IT Security"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cryptography Fundamentals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Public Key Infrastructure and Certificates"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Authentication, Authorization, and Access Control"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Secure Boot, Trusted Execution, and Hardware Roots of Trust"
+        },
+        {
+          "item_index": 7,
+          "item_title": "TPM, HSM, and Secure Elements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Secure Protocols: TLS, DTLS, IPsec, and MACsec"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Secure Software Development Lifecycle"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Vulnerability Management and CVE Processes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Software Bill of Materials and Supply Chain Security"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Lightweight Cryptography for Constrained Devices"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Post-Quantum Cryptography Migration"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Security Logging and Monitoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 65,
+      "chapter_title": "Industrial Control System Security",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEC 62443 Standards Series"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Security Levels, Zones, and Conduits"
+        },
+        {
+          "item_index": 3,
+          "item_title": "NIST SP 800-82 and the NIST Cybersecurity Framework"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO/IEC 27001 and Security Control Catalogs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Asset Inventory and Risk Assessment for OT"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Secure Architecture Design for Control Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Patch Management in OT Environments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Intrusion Detection Systems for ICS"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Security Operations Centers for OT"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Incident Response and Recovery in OT"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Secure Remote Maintenance"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Security of PLCs, RTUs, and Engineering Workstations"
+        },
+        {
+          "item_index": 13,
+          "item_title": "IEC 62443 Secure Product Development Lifecycle and Component Requirements"
+        },
+        {
+          "item_index": 14,
+          "item_title": "MITRE ATT&CK for ICS"
+        }
+      ]
+    },
+    {
+      "chapter_index": 66,
+      "chapter_title": "CPS Threat Modeling, Attacks, and Defenses",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Threat Modeling Methods: STRIDE, PASTA, and Attack Trees"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Attack Surface Analysis of CPS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sensor Spoofing and Actuator Attacks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "False Data Injection Attacks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Replay, Denial of Service, and Man in the Middle Attacks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Historical ICS Attacks: Stuxnet, Triton, and Industroyer"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Ransomware in Industrial Environments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Attack Detection Using Physics-Based Invariants"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Moving Target Defense and Deception Technologies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Resilient Estimation and Control under Attack"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Security Testbeds and Cyber Ranges"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Penetration Testing for Industrial Systems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Adversarial Machine Learning in CPS"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Digital Forensics for ICS"
+        }
+      ]
+    },
+    {
+      "chapter_index": 67,
+      "chapter_title": "Dependability, Reliability, and Resilience",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Dependability Attributes and Taxonomy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reliability Modeling and Prediction"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reliability, Availability, Maintainability, and Safety Metrics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fault Tolerance Techniques and Redundancy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Byzantine Fault Tolerance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Graceful Degradation and Fail-Operational Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Self-Healing and Self-Repairing Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Resilience Engineering and Recovery Strategies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Accelerated Life Testing and Weibull Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Physics of Failure"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Software Reliability and Software Aging"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Resilience Metrics for CPS"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Chaos Engineering for Cyber-Physical Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 68,
+      "chapter_title": "Formal Methods and Verification",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Formal Specification and Requirement Languages"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Temporal Logics: LTL, CTL, and Signal Temporal Logic"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Model Checking and State Space Exploration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Timed Automata Verification with UPPAAL"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Probabilistic Model Checking with PRISM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Interactive Theorem Proving with Coq, Isabelle, and Lean"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Deductive Verification with Frama-C and SPARK Ada"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hybrid Systems Verification and Differential Dynamic Logic"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reachability Tools such as SpaceEx and CORA"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Runtime Verification and Monitoring"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Falsification and Search-Based Testing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Contract-Based Design and Assume Guarantee Reasoning"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Abstract Interpretation and Static Analysis"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Formal Verification of Neural Networks"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Formal Verification of PLC Programs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Correct-by-Construction Controller Synthesis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 69,
+      "chapter_title": "Testing, Validation, and Simulation-Based Assurance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Testing Strategies for CPS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Model in the Loop, Software in the Loop, and Processor in the Loop"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hardware in the Loop Testing and Test Benches"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Virtual Commissioning and Virtual Validation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Test Case Generation and Coverage Criteria"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Scenario-Based Testing for Autonomous Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fault Injection and Robustness Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Regression and Continuous Testing for Embedded Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Property-Based and Metamorphic Testing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Automation Frameworks for Industrial Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Field Testing, Shadow Mode, and Canary Deployment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Testbeds and Living Labs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Certification and Homologation Processes"
+        },
+        {
+          "item_index": 14,
+          "item_title": "ISO/IEC 29119 Software Testing Standard"
+        }
+      ]
+    },
+    {
+      "chapter_index": 70,
+      "chapter_title": "Software Engineering and DevOps for CPS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Architecture for CPS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Agile Methods for Embedded and Automation Projects"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Version Control and Configuration Management for Hybrid Artifacts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Continuous Integration and Continuous Delivery for Embedded Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "DevOps and DevSecOps for OT"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Infrastructure as Code"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Containerization of Control Applications"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Software Product Lines and Variability Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Legacy System Modernization and Technical Debt"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Observability, Logging, and Tracing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Over the Air Update Architecture and Rollback"
+        },
+        {
+          "item_index": 12,
+          "item_title": "API Design and Microservices for Industrial Applications"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Software Quality Metrics and Code Review"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Open Source Governance and Licensing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 71,
+      "chapter_title": "Software-Defined Manufacturing and Virtualized Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software-Defined Automation Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Virtual PLCs and Virtualized Control"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real-Time Containers and Hypervisors for Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Open Process Automation Standard"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Universal Automation and IEC 61499 Ecosystems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hardware Abstraction in Automation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automation Application Stores"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Plug and Produce with Skills and Capabilities"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Model-Driven Engineering of Automation Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Orchestration of Cloud Controlled Machines"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Manufacturing as a Service and Cloud Manufacturing"
+        }
+      ]
+    },
+    {
+      "chapter_index": 72,
+      "chapter_title": "Automotive Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vehicle Architecture: ECUs, Domains, and Zonal Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "AUTOSAR Classic and Adaptive Platforms"
+        },
+        {
+          "item_index": 3,
+          "item_title": "In-Vehicle Networks: CAN FD, LIN, FlexRay, and Automotive Ethernet"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Advanced Driver Assistance Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Levels of Driving Automation: SAE J3016"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Perception, Prediction, and Planning for Autonomous Driving"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vehicle Dynamics and Chassis Control"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Electric Vehicle Powertrain and Battery Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software-Defined Vehicles"
+        },
+        {
+          "item_index": 10,
+          "item_title": "V2X Communication: DSRC and C-V2X"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Automotive Cybersecurity: ISO/SAE 21434 and UNECE R155"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Over the Air Updates: UNECE R156"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Automotive SPICE and Development Processes"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Autonomous Driving Simulation and Validation"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Automotive Manufacturing Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 73,
+      "chapter_title": "Aerospace and Avionics Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Flight Dynamics and Control Basics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Flight Control Systems and Fly by Wire"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Integrated Modular Avionics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Avionics Buses: ARINC 429, AFDX, and MIL-STD-1553"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Aircraft Navigation: INS, GNSS, and Sensor Fusion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Air Traffic Management and Modernization Programs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Spacecraft and Satellite Control Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Certification Practices: DO-178C, DO-254, and DO-326A"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Prognostics and Health Management in Aerospace"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Urban Air Mobility and eVTOL"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Space Robotics and Autonomy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 74,
+      "chapter_title": "Smart Grid and Energy Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Power System Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Smart Grid Architecture Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Substation Automation and IEC 61850"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Energy Management Systems and Power System SCADA"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Phasor Measurement Units and Wide Area Monitoring"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Advanced Metering Infrastructure and Smart Meters"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Demand Response and Demand Side Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Microgrids and Distributed Energy Resources"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Renewable Energy Integration: Solar, Wind, and Storage"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Virtual Power Plants"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Grid Stability, Frequency, and Voltage Control"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Electric Vehicle Charging Infrastructure: OCPP and ISO 15118"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Smart Grid Cybersecurity"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Energy Markets and Transactive Energy"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Hydrogen and Power to X Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 75,
+      "chapter_title": "Medical and Healthcare Cyber-Physical Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Medical Device Classes and Regulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pacemakers and Implantable Devices"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Insulin Pumps and Closed-Loop Glucose Control"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Patient Monitoring and Wearable Health Sensors"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Surgical and Medical Robotics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Medical Device Interoperability: IEEE 11073, HL7, and FHIR"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Medical Device Cybersecurity and Regulatory Guidance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hospital Automation and Smart Hospitals"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software as a Medical Device"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Physiological Modeling for CPS"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Telemedicine and Remote Patient Monitoring"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Pharmaceutical Manufacturing and GMP Compliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 76,
+      "chapter_title": "Smart Buildings, Cities, and Infrastructure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Building Automation Systems: BACnet, KNX, and LonWorks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "HVAC Control and Energy Optimization"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Building Information Modeling and Building Digital Twins"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Smart Lighting and Occupancy Sensing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Smart City Platforms and Urban Data"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Intelligent Transportation Systems and Traffic Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Smart Water and Wastewater Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Structural Health Monitoring of Infrastructure"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Smart Waste Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Public Safety and Emergency Response Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Smart Home Systems: Matter, Thread, and Zigbee"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Urban Air Quality and Environmental Monitoring"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Smart City Governance, Privacy, and Citizen Engagement"
+        }
+      ]
+    },
+    {
+      "chapter_index": 77,
+      "chapter_title": "Process Industries, Agriculture, and Resource Sectors",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Process Control in Oil, Gas, and Petrochemicals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Chemical Plant Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Pharmaceutical and Food Process Automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Precision Agriculture and Smart Farming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agricultural Robotics and Autonomous Tractors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Controlled Environment Agriculture and Vertical Farming"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Smart Mining and Autonomous Haulage"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Water Treatment Automation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Steel, Cement, and Heavy Industry Digitalization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Textile and Consumer Goods Manufacturing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Semiconductor Fab Automation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Nuclear Facility Instrumentation and Control"
+        }
+      ]
+    },
+    {
+      "chapter_index": 78,
+      "chapter_title": "Rail, Maritime, and Unmanned Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Railway Signaling: ETCS, CBTC, and Positive Train Control"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Autonomous Ships and Maritime Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Port Automation and Container Terminals"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Unmanned Aerial Vehicle Design and Control"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Drone Swarms and Cooperative UAV Missions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Unmanned Ground and Underwater Vehicles"
+        },
+        {
+          "item_index": 7,
+          "item_title": "UAV Traffic Management and Airspace Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mission Planning and Autonomous Decision Making"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Communications for Unmanned Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Regulatory Frameworks for Unmanned Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 79,
+      "chapter_title": "Sustainable and Green Manufacturing",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainability Concepts and the Triple Bottom Line"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Energy Efficiency in Manufacturing Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial Energy Management and ISO 50001"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Carbon Footprint Measurement and Product Carbon Footprints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Life Cycle Assessment and Eco-Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Circular Economy and Remanufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Product Passports and Traceability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Industrial Decarbonization Strategies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Waste Reduction and Resource Efficiency"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Factory Demand Flexibility and Grid Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sustainable AI and Green Computing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "ESG Reporting and Regulatory Compliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 80,
+      "chapter_title": "Standards, Regulation, Compliance, and Ethics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standards Bodies: ISO, IEC, IEEE, ITU, ETSI, and CEN/CENELEC"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Conformity Assessment and CE Marking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "EU Machinery Regulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "EU Cyber Resilience Act and NIS2 Directive"
+        },
+        {
+          "item_index": 5,
+          "item_title": "EU AI Act and High-Risk AI Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "EU Data Act and Data Governance Act"
+        },
+        {
+          "item_index": 7,
+          "item_title": "GDPR and Privacy in CPS"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Product Liability and Legal Responsibility for Autonomous Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Intellectual Property and Data Ownership"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Export Controls and Dual Use Technology"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ethics of Automation and Autonomous Systems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Responsible AI and Algorithmic Fairness"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Regulatory Sandboxes and Compliance by Design"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Regional Regulatory Landscapes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 81,
+      "chapter_title": "Privacy, Trust, and Distributed Ledger Technologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Blockchain Fundamentals and Consensus Mechanisms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Smart Contracts for Industrial Automation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Permissioned Ledgers and Hyperledger Fabric"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Blockchain for Supply Chain Provenance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Decentralized Identity and Verifiable Credentials"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Machine to Machine Payments and Micropayments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Asset Tokenization and the Machine Economy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scalability, Energy Cost, and Integration Challenges"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Trusted Data Sharing and Auditability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Confidential Computing and Trusted Execution Environments"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Homomorphic Encryption and Secure Multiparty Computation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Differential Privacy and Privacy-Preserving Analytics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 82,
+      "chapter_title": "Business Strategy and Digital Transformation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Digital Transformation Strategy and Roadmapping"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Business Case Development and Return on Investment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Servitization and Product as a Service"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Platform Business Models and Ecosystems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data-Driven Business Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Innovation Management and Open Innovation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Maturity Assessment: acatech Index and Smart Industry Readiness Index"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vendor Selection and Technology Procurement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Project and Program Management for Digital Initiatives"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Pilot Design, Proof of Concept, and Scaling"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Risk Management and Business Continuity"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Total Cost of Ownership and Lifecycle Costing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Key Performance Indicators and Balanced Scorecards"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Change Management and Organizational Culture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 83,
+      "chapter_title": "Workforce, Skills, and Organizational Change",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Skills Frameworks for the Industry 4.0 Workforce"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reskilling and Upskilling Programs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Learning Factories and Teaching Factories"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Apprenticeships and Vocational Training in Digital Manufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Interdisciplinary Teams: OT, IT, Data, and Process Experts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Digital Literacy and Data Literacy"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Knowledge Capture from Experienced Workers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Job Design and Role Evolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Remote Operations Centers and Remote Work"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Diversity and Inclusion in Technical Workforces"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Professional Certification Paths in Systems Engineering, Functional Safety, and Cybersecurity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 84,
+      "chapter_title": "Emerging Technologies and Future Directions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quantum Computing and Quantum Sensing for CPS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Neuromorphic Computing and Event-Based Sensing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analog and In-Memory Computing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "6G and Integrated Sensing and Communication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Autonomous and Self-Organizing Factories"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industrial Metaverse"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Embodied AI and General-Purpose Robots"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Biohybrid and Biomanufacturing Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Space Manufacturing and In-Orbit Assembly"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Self-Driving Laboratories and Autonomous Experimentation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Trustworthy and Verifiable AI Systems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Open Research Challenges in Next Generation CPS"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Technology Roadmapping and Horizon Scanning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 85,
+      "chapter_title": "Capstone Projects and Practical Laboratories",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor to Cloud Pipeline with an Edge Gateway"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PID Controlled Servo or Thermal Process"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PLC Line Simulation with SCADA Visualization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "OPC UA and MQTT Deployment in a Mini Factory Testbed"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Digital Twin of a Robotic Cell"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Predictive Maintenance Pipeline from Vibration Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ROS 2 Mobile Robot Navigation Project"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hardware in the Loop Testbed Development"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Secure Architecture Design and Penetration Testing Lab"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Safety Case Development for a Collaborative Robot Cell"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Smart Factory Case Study and Business Case"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Research Paper Review and Technical Report Writing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Open Source Contribution and Portfolio Development"
+        }
+      ]
+    }
+  ]
+}

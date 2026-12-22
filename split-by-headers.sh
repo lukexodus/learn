@@ -1,1 +1,1 @@
-/home/lukexodus/Documents/vaults/Luke's Dev/split-by-headers.sh
+/home/lukexodus/Documents/Knowledge/Vaults/Computing/split-by-headers.sh

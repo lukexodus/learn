@@ -1,0 +1,1 @@
+Understood. Ready for topics.

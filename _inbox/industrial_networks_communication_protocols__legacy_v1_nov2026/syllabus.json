@@ -1,0 +1,1145 @@
+{
+  "topic": "Industrial Networks & Communication Protocols",
+  "topic_slug": "industrial_networks_communication_protocols",
+  "generated_at": "2026-10-25T12:50:39.840863",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Industrial Automation Landscape and Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automation Pyramid and Functional Levels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ISA-95 Enterprise Control Integration Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Purdue Enterprise Reference Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PLC, DCS, SCADA, RTU, and HMI Roles"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sensors, Actuators, Drives, and Field Devices"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Discrete, Process, Batch, and Hybrid Manufacturing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Control Loops, Scan Cycles, and Timing Domains"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Real-Time Classes: Hard, Firm, and Soft"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industry 4.0 and the Industrial Internet of Things"
+        },
+        {
+          "item_index": 10,
+          "item_title": "IT and OT Convergence"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Evolution from Point to Point Wiring to Fieldbus to Industrial Ethernet"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Industrial vs Enterprise Network Requirements"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Standards Bodies and Consortia: IEC, ISO, IEEE, ISA, IETF, PI, ODVA, ETG, OPC Foundation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Electrical and Signal Fundamentals for Communication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Voltage, Current, Resistance, and Impedance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Differential vs Single Ended Signaling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Decibels, Gain, and Attenuation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Frequency, Bandwidth, and Fourier Analysis Basics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transmission Line Theory and Characteristic Impedance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reflections, Termination, and Impedance Matching"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Noise Sources: Thermal, Crosstalk, EMI, and RFI"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Common Mode and Differential Mode Noise"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ground Loops and Potential Equalization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Galvanic Isolation and Optocouplers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Surge, ESD, and Lightning Protection"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Shielding Principles and Shield Termination"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multimeter and Oscilloscope Fundamentals"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Data Communication Principles",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bits, Bytes, Baud, and Symbol Rate"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Throughput, Goodput, Latency, and Jitter"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Line Coding: NRZ, NRZI, Manchester, MLT-3, 4B5B, 8B10B"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modulation Basics: ASK, FSK, PSK, QAM"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Multiplexing: TDM, FDM, CDM"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Synchronous vs Asynchronous Transmission"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Simplex, Half Duplex, and Full Duplex Operation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Error Detection: Parity, Checksum, LRC, CRC"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Error Correction: FEC and ARQ"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Framing and Delimiting Techniques"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Media Access Methods: CSMA/CD, CSMA/CA, Token Passing, Polling, TDMA"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Communication Models: Master/Slave, Client/Server, Producer/Consumer, Publish/Subscribe"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cyclic, Acyclic, Polled, and Event Driven Exchange"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Network Topologies: Bus, Star, Ring, Tree, Mesh, Daisy Chain"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Endianness and Data Representation"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Data Types, Scaling, and Engineering Units"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Network Models and Protocol Concepts",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "OSI Seven Layer Model"
+        },
+        {
+          "item_index": 2,
+          "item_title": "TCP/IP Model"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Reduced Three Layer Fieldbus Model"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Encapsulation, Headers, and Protocol Data Units"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Mapping Industrial Protocols to Layers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Services, Primitives, and Service Access Points"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Connection Oriented vs Connectionless Communication"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Segmentation, Fragmentation, and Reassembly"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Addressing Schemes: MAC, IP, Node, and Station Addresses"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Timeouts, Retries, and Watchdogs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reading Protocol Specifications and Timing Diagrams"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Industrial Physical Media and Cabling",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Twisted Pair Construction: UTP, FTP, STP, SF/UTP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Cable Categories: Cat5e, Cat6, Cat6A, Cat7, Cat8"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Industrial Cable Classes: Fixed, Flexible, Drag Chain, Torsion, Robot"
+        },
+        {
+          "item_index": 4,
+          "item_title": "PROFINET Cable Types A, B, and C"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Coaxial and Twinaxial Cable"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fiber Optic Fundamentals: Multimode and Single Mode"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fiber Grades OM1 to OM5, OS1, and OS2"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Polymer Optical Fiber and Hard Clad Silica"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Fiber Connectors: LC, SC, ST, SC-RJ, MPO"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Copper Connectors: RJ45, M12 A, D, and X Coded, M8, 7/8 Inch, D-Sub"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Push Pull and IP67 Connector Systems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Attenuation, NEXT, FEXT, Return Loss, and Propagation Delay"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Link Length Limits and Channel Models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Environmental Ratings: IP, NEMA, Temperature, Vibration, Chemical, UV"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Hazardous Location Classifications: ATEX, IECEx, Class and Division, Zones"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Cabling Standards: ISO/IEC 11801, ISO/IEC 24702, TIA-568, TIA-1005, IEC 61918"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Hybrid Cables, Power over Ethernet, and Combined Power and Data"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Media Converters and SFP Transceivers"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Cable Routing, Segregation, and Bend Radius"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Cable Marking and Labeling Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Analog Signaling, Discrete I/O, and HART",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Current Loop Signaling: 4 to 20 mA"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Voltage Signals: 0 to 10 V and Variants"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Two Wire, Three Wire, and Four Wire Transmitters"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discrete I/O: Sinking, Sourcing, NPN, and PNP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Relay and Solid State Outputs"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Thermocouple and RTD Signal Conditioning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pulse, Frequency, and PWM Signals"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Analog to Digital Conversion and Resolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Signal Isolators and Intrinsically Safe Barriers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "HART Protocol Fundamentals"
+        },
+        {
+          "item_index": 11,
+          "item_title": "HART FSK Physical Layer"
+        },
+        {
+          "item_index": 12,
+          "item_title": "HART Point to Point and Multidrop Modes"
+        },
+        {
+          "item_index": 13,
+          "item_title": "HART Command Structure: Universal, Common Practice, Device Specific"
+        },
+        {
+          "item_index": 14,
+          "item_title": "HART Device Descriptions and DTMs"
+        },
+        {
+          "item_index": 15,
+          "item_title": "HART-IP"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Serial Communication Standards and Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "RS-232 Electrical and Mechanical Specification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RS-422 Differential Signaling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "RS-485 Multidrop Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "20 mA Current Loop Communication"
+        },
+        {
+          "item_index": 5,
+          "item_title": "UART Frame Format: Start, Data, Parity, and Stop Bits"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Baud Rate Selection and Cable Length Tradeoffs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "DTE, DCE, and Null Modem Wiring"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hardware and Software Flow Control: RTS/CTS, DTR/DSR, XON/XOFF"
+        },
+        {
+          "item_index": 9,
+          "item_title": "RS-485 Termination, Biasing, and Fail Safe Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "RS-485 Grounding and Isolation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "RS-485 Topology Rules, Stubs, and Node Limits"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Repeaters, Line Drivers, and Converters"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Serial to Ethernet Device Servers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Virtual Serial Ports and COM Port Redirection"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Serial Line Analyzers and Breakout Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Fieldbus Concepts, Standards, and Device Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fieldbus Motivation and Benefits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 61158 Fieldbus Standard Structure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEC 61784 Communication Profile Families"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fieldbus Physical Layer Types"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Data Link Layer Services and Bus Arbitration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Application Layer Services"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cyclic vs Acyclic Fieldbus Services"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Device Profiles and Application Profiles"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Device Description Files: GSD, GSDML, EDS, ESI, IODD, CDD"
+        },
+        {
+          "item_index": 10,
+          "item_title": "FDT and DTM Technology"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Electronic Device Description Language"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Field Device Integration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Engineering Tools and Configuration Workflows"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Fieldbus Selection Criteria"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Fieldbus Market History and Consolidation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Modbus Protocol Family",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Modbus History and Specification Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Modbus Data Model: Coils, Discrete Inputs, Input Registers, Holding Registers"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modbus Addressing Conventions and Register Maps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Modbus RTU Framing, CRC, and Timing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modbus ASCII Framing and LRC"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Modbus TCP Frame and MBAP Header"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Modbus Function Codes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modbus Exception Responses"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi Register Data Types, Byte Order, and Word Order"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Modbus Diagnostic Functions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Modbus RTU to TCP Gateways"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Modbus over UDP and Other Transports"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Modbus Plus Overview"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Modbus TCP Security Protocol with TLS"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Polling Strategies and Performance Optimization"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Multi Client Considerations in Modbus TCP"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Modbus Device Profiles for Meters, Drives, and Sensors"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Modbus Simulators and Troubleshooting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "PROFIBUS",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PROFIBUS Architecture and Variants: DP, PA, FMS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RS-485 Physical Layer, Connectors, and Cabling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Transmission Speeds and Segment Lengths"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Token Passing and Master/Slave Bus Access"
+        },
+        {
+          "item_index": 5,
+          "item_title": "PROFIBUS Telegram Formats"
+        },
+        {
+          "item_index": 6,
+          "item_title": "DP-V0 Cyclic Data Exchange"
+        },
+        {
+          "item_index": 7,
+          "item_title": "DP-V1 Acyclic Services and Alarms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "DP-V2 Isochronous Mode and Slave to Slave Communication"
+        },
+        {
+          "item_index": 9,
+          "item_title": "GSD Files and Configuration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bus Parameters: Slot Time, Target Rotation Time, Station Delay"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Address Assignment and Slave State Machine"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Bus Termination, Repeaters, and Segment Design"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Fiber Optic PROFIBUS and Optical Links"
+        },
+        {
+          "item_index": 14,
+          "item_title": "PROFIBUS Diagnostics: Standard, Extended, and Channel"
+        },
+        {
+          "item_index": 15,
+          "item_title": "PROFIBUS Profiles: PROFIsafe, PROFIdrive, Encoder, Ident"
+        },
+        {
+          "item_index": 16,
+          "item_title": "PROFIBUS Installation Guidelines and Commissioning"
+        },
+        {
+          "item_index": 17,
+          "item_title": "PROFIBUS Testers, Analyzers, and Signal Quality Measurement"
+        },
+        {
+          "item_index": 18,
+          "item_title": "PROFIBUS to PROFINET Migration and Proxy Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Process Automation Fieldbuses and Hazardous Area Communication",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "PROFIBUS PA and MBP Transmission"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PROFIBUS PA Profile for Process Instruments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "FOUNDATION Fieldbus H1 Physical Layer"
+        },
+        {
+          "item_index": 4,
+          "item_title": "FOUNDATION Fieldbus Link Active Scheduler and Link Master"
+        },
+        {
+          "item_index": 5,
+          "item_title": "FOUNDATION Fieldbus Function Blocks and Control in the Field"
+        },
+        {
+          "item_index": 6,
+          "item_title": "FOUNDATION Fieldbus Device Descriptions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "FOUNDATION Fieldbus HSE"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Fieldbus Segment Design: Trunk, Spur, Power, and Voltage Drop"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Segment Couplers, Terminators, and Surge Protection"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Intrinsic Safety Fundamentals and the Entity Concept"
+        },
+        {
+          "item_index": 11,
+          "item_title": "FISCO and FNICO Models"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Hazardous Area Protection Methods: Intrinsic Safety, Flameproof, Increased Safety, Pressurization"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Remote I/O in Hazardous Areas"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Fieldbus Physical Layer Diagnostics and Segment Checkers"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Device Health and NAMUR NE107 Diagnostics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "CAN Bus and CAN Based Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CAN History and ISO 11898"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CAN Physical Layer: High Speed, Low Speed, and Fault Tolerant"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CAN Bit Timing, Sample Point, and Synchronization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CAN Frame Types: Data, Remote, Error, Overload"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Identifiers, Arbitration, and Message Priority"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CAN Error Detection, Fault Confinement, and Bus Off Recovery"
+        },
+        {
+          "item_index": 7,
+          "item_title": "CAN FD"
+        },
+        {
+          "item_index": 8,
+          "item_title": "CAN XL"
+        },
+        {
+          "item_index": 9,
+          "item_title": "CAN Cabling, Termination, and Topology"
+        },
+        {
+          "item_index": 10,
+          "item_title": "CANopen Architecture and Object Dictionary"
+        },
+        {
+          "item_index": 11,
+          "item_title": "CANopen Communication Objects: NMT, SYNC, EMCY, PDO, SDO"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CANopen Heartbeat and Node Guarding"
+        },
+        {
+          "item_index": 13,
+          "item_title": "CANopen Device Profiles: CiA 401 and CiA 402"
+        },
+        {
+          "item_index": 14,
+          "item_title": "CANopen EDS and DCF Files"
+        },
+        {
+          "item_index": 15,
+          "item_title": "DeviceNet Architecture, Power, and Media"
+        },
+        {
+          "item_index": 16,
+          "item_title": "SAE J1939"
+        },
+        {
+          "item_index": 17,
+          "item_title": "CAN Analyzers and Troubleshooting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Sensor and Actuator Level Networks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor and Actuator Network Requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "AS-Interface Architecture and Topology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "AS-Interface Profiles, Addressing, and Data Exchange"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AS-Interface Safety at Work"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IO-Link Architecture: Master, Device, and Port Classes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "IO-Link Process Data, On Request Data, and Events"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IO-Link Device Description IODD"
+        },
+        {
+          "item_index": 8,
+          "item_title": "IO-Link Parameterization and Data Storage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "IO-Link Safety"
+        },
+        {
+          "item_index": 10,
+          "item_title": "IO-Link Integration with Fieldbus, PLC, and OPC UA"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Encoder Interfaces: SSI, BiSS, EnDat, HIPERFACE"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Resolver and Sin/Cos Interfaces"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Smart Sensors and Sensor Hubs"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Industrial Identification Interfaces: RFID Readers and Code Readers"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Machine Vision Interfaces: GigE Vision, GenICam, USB3 Vision, Camera Link, CoaXPress"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Legacy and Proprietary Industrial Protocols",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Allen-Bradley DF1, Data Highway Plus, and Remote I/O"
+        },
+        {
+          "item_index": 2,
+          "item_title": "ControlNet Architecture"
+        },
+        {
+          "item_index": 3,
+          "item_title": "INTERBUS Ring Architecture"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CC-Link Classic Fieldbus"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Siemens MPI, PPI, and S7 Communication"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Omron Host Link"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mitsubishi MELSEC MC Protocol"
+        },
+        {
+          "item_index": 8,
+          "item_title": "GE SNP"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Schneider Uni-Telway and Legacy Telemecanique Protocols"
+        },
+        {
+          "item_index": 10,
+          "item_title": "DCS Proprietary Networks: Honeywell, Yokogawa, Emerson, ABB"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reverse Engineering of Undocumented Protocols"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Legacy Network Migration and Obsolescence Planning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Ethernet Fundamentals for Industrial Use",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IEEE 802.3 Standard Family Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ethernet Frame Format and EtherTypes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MAC Addressing and OUIs"
+        },
+        {
+          "item_index": 4,
+          "item_title": "CSMA/CD and Collision Domains"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Full Duplex Operation and Auto Negotiation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ethernet Media Variants: 10BASE-T, 100BASE-TX, 1000BASE-T, 100BASE-FX, 1000BASE-SX, 1000BASE-LX"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multi Gigabit Ethernet: 2.5G, 5G, 10G, and Higher"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ethernet Flow Control and Pause Frames"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Energy Efficient Ethernet Considerations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hubs, Bridges, and Switches"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Unicast, Multicast, and Broadcast Traffic"
+        },
+        {
+          "item_index": 12,
+          "item_title": "MTU and Jumbo Frames"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Ethernet Error Types: CRC, Runts, Giants, Late Collisions"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Ethernet OAM and Link Fault Signaling"
+        },
+        {
+          "item_index": 15,
+          "item_title": "LLDP Neighbor Discovery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Switching, VLANs, and Layer 2 Services",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Switch Forwarding: MAC Learning, Aging, and Flooding"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Store and Forward vs Cut Through Switching"
+        },
+        {
+          "item_index": 3,
+          "item_title": "VLANs and 802.1Q Tagging"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Access, Trunk, and Hybrid Ports"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Priority Code Point and 802.1p Class of Service"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Spanning Tree Family: STP, RSTP, MSTP"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Root Bridge Selection, Edge Ports, and BPDU Guard"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Link Aggregation: LACP and IEEE 802.1AX"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Port Mirroring and SPAN"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Storm Control and Rate Limiting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "IGMP Snooping and Multicast Filtering"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Port Security and MAC Filtering"
+        },
+        {
+          "item_index": 13,
+          "item_title": "IEEE 802.1X Port Based Access Control"
+        },
+        {
+          "item_index": 14,
+          "item_title": "DHCP Snooping and Dynamic ARP Inspection"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Layer 2 Queuing and Scheduling"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Switch Management: CLI, Web, SNMP, NETCONF"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Switch Configuration Backup and Templates"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Forwarding Latency and Switch Performance Metrics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "IP Networking for Industrial Environments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IPv4 Addressing, Subnetting, and CIDR"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Private Addressing and Plant IP Plans"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IPv6 Fundamentals and Industrial Adoption"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ARP and Neighbor Discovery"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ICMP and Diagnostic Tools"
+        },
+        {
+          "item_index": 6,
+          "item_title": "TCP Operation: Handshake, Windowing, Retransmission"
+        },
+        {
+          "item_index": 7,
+          "item_title": "UDP Operation and Use Cases"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ports, Sockets, and Well Known Industrial Port Numbers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Routing Fundamentals: Static Routes, OSPF, and Routing Basics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Gateway Redundancy: VRRP and HSRP"
+        },
+        {
+          "item_index": 11,
+          "item_title": "NAT, PAT, and One to One NAT for Machine Builders"
+        },
+        {
+          "item_index": 12,
+          "item_title": "DHCP, BOOTP, and DHCP Option 82"
+        },
+        {
+          "item_index": 13,
+          "item_title": "DNS and Name"
+        }
+      ]
+    }
+  ]
+}

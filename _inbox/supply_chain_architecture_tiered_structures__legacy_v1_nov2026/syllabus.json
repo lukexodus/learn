@@ -1,0 +1,2585 @@
+{
+  "topic": "Supply Chain Architecture & Tiered Structures",
+  "topic_slug": "supply_chain_architecture_tiered_structures",
+  "generated_at": "2026-10-25T12:35:43.860170",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations of Supply Chain Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition and Scope of Supply Chain Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply Chain Versus Value Chain Versus Value Network"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Architecture Versus Design Versus Strategy Versus Operations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Evolution of Supply Chain Thinking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Material, Information, Financial, Knowledge and Reverse Flows"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Actors, Roles and Stakeholders in Supply Networks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Core Objectives and Structural Trade Offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Systems Thinking and Complex Adaptive Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Core Vocabulary and Mapping Notation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Layers, Views and Principles of Supply Chain Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Physical Network Layer"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Organizational and Contractual Layer"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Process and Capability Layer"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Information and Technology Layer"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Financial and Incentive Layer"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Governance and Policy Layer"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Architecture Principles, Patterns and Antipatterns"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Reference Architectures and Enterprise Architecture Frameworks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Capability Mapping and Design Structure Matrices"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Architecture Trade Off Evaluation and Review Boards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Supply Network Topology and Structural Dimensions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Nodes, Links and Network Graphs"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Serial, Convergent, Divergent and Hybrid Structures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "VAT Plant Analysis of Network Shapes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Horizontal Structure and Number of Tiers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Vertical Structure and Suppliers per Tier"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Focal Firm Position and Upstream, Midstream and Downstream Segments"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Pyramid, Diamond and Hourglass Tier Shapes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Network Density, Centrality and Connectivity"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hubs, Bottlenecks and Scale Free Properties"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Network Boundaries and Structural Complexity Metrics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Anatomy of Tiered Supply Structures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tier Concept and Definitions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Focal Firm and OEM Positioning"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tier One Suppliers and System Integrators"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tier Two Suppliers and Component Makers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tier Three Suppliers and Subcomponent Makers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Tier N and Raw Material Origins"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Direct Versus Indirect Suppliers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Tier Numbering Conventions Across Industries"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Customer Side Tiers and Downstream Echelons"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lateral and Shared Sub Tier Dependencies"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supplier Classification Tiers Versus Structural Tiers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tier Depth, Breadth and Concentration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Tier Dynamics and Structural Transformation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tier Compression and Flattening"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tier Elongation and Layering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Disintermediation and Reintermediation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Directed Buy and Nominated Supplier Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tier Skipping and Direct Engagement with Sub Tiers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Consolidation, Mergers and Rationalization Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Power Shifts Between Tiers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Rise of Mega Suppliers and Platform Suppliers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Technology Driven Tier Disruption"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Tier Collapse During Crises and Network Rebuilding"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Supply Chain Strategy and Structural Alignment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional Versus Innovative Products"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Efficient Versus Responsive Supply Chains"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lean, Agile and Leagile Strategies"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Triple A Supply Chain Framework"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Demand and Supply Uncertainty Matrix"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Strategic Fit and Strategic Scope"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Competitive Priorities and Order Winners"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Business Model and Supply Chain Alignment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Value Chain and Value System Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supply Chain Segmentation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Strategy Cascade Across Tiers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Theoretical Lenses for Supply Chain Structure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transaction Cost Economics"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Resource Based View"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Resource Dependence Theory"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Relational View"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agency Theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Institutional Theory"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dynamic Capabilities"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Contingency Theory"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Network Theory"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Game Theory for Supply Chain Interactions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Vertical Integration and Make Versus Buy Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Make Versus Buy Decision Frameworks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Core Competency and Strategic Capability Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Degrees of Vertical Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Backward and Forward Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Quasi Integration and Hybrid Arrangements"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Outsourcing Models and Scope"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Insourcing, Backshoring and Reshoring Decisions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Captive Suppliers and Internal Supply Units"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Outsourcing Risks and Capability Hollowing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Make Versus Buy for Critical Materials and Technologies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Product Architecture and the Supply Chain Interface",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Integral Versus Modular Product Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Platform and Product Family Strategy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modularity and Supplier Responsibility"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Black Box, Gray Box and White Box Supplier Involvement"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Build to Print Versus Build to Specification"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Early Supplier Involvement and Codevelopment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Design for Supply Chain"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bill of Materials Structure and Depth"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Product Variety and Complexity Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Engineering Change and Configuration Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Product Lifecycle and Obsolescence Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Intellectual Property Across Tiers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Sourcing and Supplier Base Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Strategic Sourcing Process"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Spend Analysis and Category Management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Kraljic Portfolio Matrix and Extensions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single, Dual and Multiple Sourcing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Global, Regional and Local Sourcing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier Base Optimization"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Qualification and Selection"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Supplier Onboarding and Exit"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Supplier Development Programs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supplier Segmentation and Preferred Supplier Programs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supplier Parks and Colocation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Total Cost of Ownership and Should Cost Modeling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Negotiation and Contracting Strategy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Sourcing Agents, Brokers and Trading Companies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Manufacturing Network Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Manufacturing Footprint Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Plant Roles and Focused Factories"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Contract Manufacturing, EMS and ODM Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Toll Manufacturing and Comanufacturing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Make to Stock, Assemble to Order, Make to Order and Engineer to Order"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Customer Order Decoupling Point"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Postponement and Late Stage Customization"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mass Customization Architecture"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Flexible and Reconfigurable Manufacturing"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Just in Time and Just in Sequence Supply"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Kanban, Milk Runs and Inbound Consolidation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacity Architecture and Surge Capacity"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Distribution and Fulfillment Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Distribution Network Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Direct Shipment, Distribution Center and Hub Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Multiechelon Distribution and Stocking Tiers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Primary, Secondary and Tertiary Distribution"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distributor, Wholesaler, Agent and Retailer Tiers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Stockist and Sub Distributor Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cross Docking and Flow Through Networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Omnichannel Fulfillment Architecture"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Direct to Consumer and Marketplace Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Dark Stores and Micro Fulfillment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Last Mile Delivery Architecture"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Drop Shipping and Vendor Direct Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Service Parts and Aftermarket Networks"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Customer Segmentation and Tiered Service Levels"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Channel Strategy and Channel Conflict"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Logistics and Transportation Network Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Transport Modes and Mode Selection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Intermodal and Multimodal Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hub and Spoke Versus Point to Point Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Asset Based Versus Asset Light Carriers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Third Party Logistics Providers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fourth Party and Lead Logistics Providers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Freight Forwarders, NVOCCs and Customs Brokers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Ports, Terminals and Inland Logistics Nodes"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Free Trade Zones and Bonded Logistics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Trade Lanes and Logistics Corridors"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Warehouse Network and Facility Roles"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Incoterms and Responsibility Transfer"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Transportation Procurement and Rate Structures"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Logistics Control Towers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Global Geography and Trade Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Globalization and Its Reversals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Location Decision Criteria"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Offshoring, Nearshoring, Reshoring and Friendshoring"
+        },
+        {
+          "item_index": 4,
+          "item_title": "China Plus One and Diversification Strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Regional Blocs and Trade Agreements"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Special Economic Zones and Industrial Parks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maritime Chokepoints and Strategic Corridors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Country Risk and Political Stability Assessment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Industrial Policy and Subsidy Regimes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Strategic Autonomy and Economic Security"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Trade in Value Added and Input Output Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Tariff Strategy and Trade Conflict Adaptation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Governance and Relationship Structures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Market, Hybrid and Hierarchy Governance"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Asset Specificity and Switching Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Power and Dependence in Supply Relationships"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trust and Relational Governance"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transactional Versus Collaborative Relationships"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Strategic Alliances and Joint Ventures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Long Term Agreements and Partnership Contracts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Contract Design and Incentive Alignment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Revenue Sharing, Buyback and Quantity Flexibility Contracts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Channel Coordination and Double Marginalization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Opportunism, Hold Up and Moral Hazard"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Supplier Relationship Management Programs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Dispute Resolution and Escalation Tiers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Sub Tier Management and Cascading Control",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Contractual Privity and Its Limits"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Requirement Flow Down Clauses"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Tier One Accountability for Sub Tier Performance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Delegated Sub Tier Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Direct Sub Tier Engagement Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sub Tier Approval and Change Notification Rights"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sub Tier Audit and Assurance Programs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sub Tier Capability Building"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Resale and Buy Sell Arrangements"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Aggregated Purchasing Across Tiers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sub Tier Incentive Alignment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Platforms for Multitier Collaboration"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multitier Engagement Maturity Model"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Network Orchestration and Collaboration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Focal Firm as Network Orchestrator"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Market, Modular, Relational, Captive and Hierarchical Governance"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buyer Driven Versus Producer Driven Chains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Industrial Upgrading and Smile Curve Value Capture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Structural Holes and Social Network Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier Clusters and Industrial Districts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Keiretsu, Chaebol and Business Group Structures"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Business Ecosystems and Platform Governance"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Consortia, Alliances and Industry Collaboratives"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Levels of Supply Chain Integration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Collaborative Planning, Forecasting and Replenishment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Joint Business Planning and Shared Savings Programs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Coopetition and Collaboration Barriers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Network Design and Optimization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Network Design Problem Formulation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Facility Location Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Center of Gravity and Median Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Linear and Mixed Integer Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Total Landed Cost Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Service Level and Cost Trade Offs"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Network Design Under Uncertainty"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Robust and Stochastic Optimization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario Planning and Sensitivity Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Greenfield and Brownfield Analysis"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multiobjective Optimization"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Transportation, Assignment and Network Flow Models"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Heuristics and Metaheuristics"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Data Collection and Model Validation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Inventory Positioning and Multiechelon Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inventory Roles and Cost Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Economic Order Quantity and Lot Sizing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Newsvendor and Perishable Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reorder Point and Periodic Review Policies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safety Stock and Service Level Theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Pooling and Centralization Effects"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Multiechelon Inventory Theory"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Guaranteed Service Model"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Safety Stock Placement Across Tiers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Vendor Managed Inventory and Consignment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Inventory Segmentation and ABC XYZ Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Strategic Reserves and Stockpiling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Planning Architecture and Demand Signal Flow",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Planning Hierarchy and Horizons"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Demand Planning and Forecasting"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supply Planning and Master Scheduling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Materials Requirements Planning and Multilevel BOM Explosion"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Distribution Requirements Planning"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Demand Driven Planning and Buffer Positioning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sales and Operations Planning"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Integrated Business Planning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bullwhip Effect Causes and Countermeasures"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Demand Signal Propagation Through Tiers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Lead Time Variability and Pipeline Dynamics"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Capacity Planning and Constraint Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Order Promising and Allocation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Supplier Forecast Sharing and Commitment Mechanisms"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Beer Game and System Dynamics of Ordering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Modeling, Simulation and Decision Analytics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sources of Supply Chain Complexity"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Static and Dynamic Complexity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "System Dynamics Modeling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discrete Event Simulation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Agent Based Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Monte Carlo Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Queueing Theory for Supply Chains"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Network Percolation and Robustness Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Descriptive, Predictive and Prescriptive Analytics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Graph Analytics and Knowledge Graphs"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multicriteria Decision Methods"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Model Governance and Explainability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Multitier Visibility and Supply Chain Mapping",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Visibility Concepts and Maturity Levels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply Chain Mapping Methodologies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bill of Materials Driven Mapping"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supplier Self Assessment and Declaration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Third Party Data and Trade Data Analytics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Customs Records and Bill of Lading Mining"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Geospatial and Satellite Mapping"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Sub Tier Discovery Techniques"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Supplier Master Data Quality and Entity Resolution"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Legal Entity Hierarchies and Ownership Structures"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Concentration and Hidden Dependency Detection"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Commercial and Legal Barriers to Disclosure"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Incentives for Supplier Transparency"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Visibility Platforms and Map Maintenance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Information and Data Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Enterprise Systems Landscape for Supply Chains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Enterprise Resource Planning, Source to Pay and Supplier Relationship Management Systems"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Warehouse, Transportation, Order and Manufacturing Execution Systems"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Advanced Planning and Optimization Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Master Data Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Item, Supplier, Location and Bill of Materials Data Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Electronic Data Interchange, APIs and Event Driven Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Business to Business Integration and Supplier Portals"
+        },
+        {
+          "item_index": 9,
+          "item_title": "GS1 Identifiers and Data Standards"
+        },
+        {
+          "item_index": 10,
+          "item_title": "EPCIS and Traceability Event Data"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Governance and Data Ownership"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Federated Data Ecosystems and Data Sharing Agreements"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Product Passports and Data Spaces"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Cloud, SaaS and Hybrid Architectures"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Security Architecture and Access Control for Shared Data"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Interoperability and Open Standards"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Digital Technologies in Supply Networks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Internet of Things and Sensor Networks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "RFID, Barcodes and Automatic Identification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real Time Location and Telematics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Blockchain and Distributed Ledgers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Smart Contracts and Automated Settlement"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Artificial Intelligence and Machine Learning"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Generative and Agentic AI in Supply Chain Operations"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Digital Twins of Supply Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Process Mining and Robotic Process Automation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Warehouse Automation and Robotics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Autonomous Vehicles and Drones"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Additive Manufacturing and Distributed Production"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Maturity and Technology Roadmapping"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Risk Architecture in Tiered Networks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Risk Taxonomy and Categories"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Risk Identification and Assessment Methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Failure Mode and Effects Analysis for Supply Chains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Single Points of Failure"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Network Vulnerability and Criticality Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Time to Recover and Time to Survive Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Risk Propagation and Ripple Effects"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cascading Failures in Multitier Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Concentration Risk by Geography, Supplier and Material"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Supplier Financial Distress and Insolvency Risk"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Geopolitical, Sanctions and Trade Policy Risk"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Natural Hazard, Climate and Pandemic Risk"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cyber and Third Party Technology Risk"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Counterfeit, Diversion, Theft and Gray Market Risk"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Third Party Risk Management Programs"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Risk Appetite and Risk Governance"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Early Warning and Risk Monitoring Systems"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Insurance and Risk Transfer"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Resilience and Business Continuity Design",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Resilience, Robustness and Antifragility Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Redundancy, Flexibility and Buffering Strategies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dual Sourcing and Prequalified Alternates"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Strategic Inventory and Capacity Reservation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Geographic Diversification and Regionalization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Resilient Topology Design and Reconfigurability"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Resilience Assessment"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Resilience Metrics and Stress Testing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario Planning and War Gaming"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Business Continuity and Disaster Recovery Planning"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Crisis Management, Incident Command and Recovery Playbooks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Efficiency Versus Resilience Trade Offs and Business Case"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Post Disruption Reviews and Organizational Learning"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Public Private Resilience Partnerships"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Environmental Sustainability Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainable Supply Chain Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Greenhouse Gas Accounting and Scope Three Emissions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Upstream Tier Emissions and Hotspot Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Product Carbon Footprint and Life Cycle Assessment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supplier Engagement on Decarbonization"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Science Based Targets and Net Zero Pathways"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Renewable Energy and Green Logistics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Water, Biodiversity and Land Use Impacts"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Packaging and Waste Reduction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Environmental Certifications and Chain of Custody Models"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Deforestation Free and Nature Positive Sourcing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Carbon Pricing and Border Carbon Adjustments"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Sustainability Data Collection from Sub Tiers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Sustainability Reporting and Assurance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Social Responsibility and Human Rights in Tiered Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Responsible Sourcing Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supplier Codes of Conduct"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Human Rights Due Diligence"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Forced Labor and Modern Slavery"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Child Labor and Working Conditions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Conflict Minerals and High Risk Mineral Supply Chains"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Worker Voice and Grievance Mechanisms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Social Audits and Their Limitations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Certification Schemes and Multistakeholder Initiatives"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Unauthorized Subcontracting and Hidden Tiers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Living Wage and Responsible Purchasing Practices"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Supplier Diversity and Inclusive Procurement"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Remediation, Corrective Action and Responsible Exit"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Ethics and Anticorruption in Supply Chains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Circular and Reverse Supply Chain Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reverse Logistics Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Returns Management Processes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Product Recovery Options"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Remanufacturing and Refurbishment Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Recycling and Material Recovery Chains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Closed Loop Supply Chain Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Take Back Schemes and Extended Producer Responsibility"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Servitization and Product as a Service"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Resale and Secondary Markets"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reverse Network Design and Economics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Material Traceability for Circular Flows"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Legal, Regulatory and Compliance Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "International Trade Law Fundamentals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Customs, Tariffs and Harmonized System Classification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Rules of Origin and Free Trade Agreements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Customs Valuation and Duty Optimization"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Export Controls and Sanctions Compliance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Forced Labor Import Bans and Traceability Mandates"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mandatory Supply Chain Due Diligence Legislation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Corporate Sustainability Reporting Requirements"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Anticorruption Laws and Third Party Liability"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Product Safety and Regulatory Conformity"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Trusted Trader and Supply Chain Security Programs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Contract Law, Liability Allocation and Force Majeure"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Intellectual Property and Trade Secret Protection"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Data Protection and Privacy Law"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Antitrust and Competition Law in Collaboration"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Compliance Program Design and Regulatory Change Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Financial Architecture of Supply Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Cost Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Working Capital and Cash Conversion Cycle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Payment Terms Across Tiers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Supply Chain Finance and Reverse Factoring"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Dynamic Discounting and Inventory Financing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extending Finance to Sub Tier Suppliers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Financial Health Monitoring"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Cost Plus, Index Linked and Open Book Pricing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Target Costing and Value Engineering"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Commodity and Currency Risk Hedging"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Pass Through and Escalation Clauses"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Gain Share and Risk Share Arrangements"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Capital Investment and Network Business Cases"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Activity Based Costing and Cost to Serve"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Transfer Pricing, Principal Structures and Tax Efficient Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Performance Management and Metrics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Performance Measurement Frameworks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "SCOR Model Processes and Metrics"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Balanced Scorecards for Supply Chains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Delivery and Service Metrics"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cost and Productivity Metrics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Inventory and Asset Metrics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Scorecards and Performance Reviews"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Metric Alignment Across Tiers"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Benchmarking and Maturity Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Root Cause Analysis and Corrective Action"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Continuous Improvement Programs"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Dashboards, Reporting and Performance Linked Incentives"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Quality Management Across Tiers",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Quality Management System Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Sector Quality Standards"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Advanced Product Quality Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Production Part Approval Process"
+        },
+        {
+          "item_index": 5,
+          "item_title": "First Article Inspection"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Statistical Process Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Supplier Audits and Process Assessments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Incoming Inspection and Sampling Plans"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Nonconformance and Corrective Action Systems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lot Traceability and Recall Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Supplier Quality Engineering and Resident Engineers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Counterfeit Prevention and Authenticity Assurance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Warranty and Field Failure Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Lean and Six Sigma Quality Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Automotive Tiered Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "OEM and Tier One Relationship Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Japanese Supplier Pyramids and Supplier Associations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modular Consortium and Industrial Condominium Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Platform and Module Strategies in Vehicle Programs"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Electrification and Traction Battery Supply Chains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Software Defined Vehicles and Semiconductor Dependency"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Raw Material and Commodity Exposure"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Automotive Aftermarket and Parts Distribution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Automotive Quality and Compliance Regime"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Aerospace and Defense Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Prime Contractors and Risk Sharing Partners"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Tier Structure in Commercial Aerospace"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Long Cycle Programs and Lead Times"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Specialty Materials and Single Source Constraints"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Defense Industrial Base and Sovereign Sourcing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Offset and Industrial Participation Obligations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Defense Export Control Regimes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Maintenance, Repair and Overhaul Networks"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Spare Parts and Obsolescence in Long Life Platforms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Airworthiness Certification and Supplier Approval"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Electronics and Semiconductor Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Brand Owner, ODM and EMS Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Semiconductor Value Chain from Design to Test"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fabless and Integrated Device Manufacturer Models"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Equipment, Materials and Specialty Chemical Layers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Component Distribution and Broker Markets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Geographic Concentration and Chokepoints"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Allocation and Shortage Dynamics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Capacity Cycles and Investment Lead Times"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Electronic Waste and Circularity"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Compute and Data Center Hardware Supply Chains"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Consumer Goods, Retail and Apparel Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Brand Owner and Retailer Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Private Label and Retailer Sourcing Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Buying Offices and Apparel Sourcing Intermediaries"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Apparel Tiers from Brand to Fiber"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fast Fashion and Quick Response Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Seasonal Planning and Markdown Dynamics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fast Moving Consumer Goods Distribution Tiers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Retail Replenishment Models"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ecommerce and Marketplace Seller Ecosystems"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Compliance and Audit Regimes in Apparel"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Food, Agriculture and Cold Chain Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Farm to Fork Tier Structure"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Smallholder Farmers, Cooperatives and Aggregators"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Commodity Traders and Processors"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Food Manufacturing and Ingredient Networks"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cold Chain Infrastructure and Controls"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Food Safety Systems and Standards"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Traceability and Recall Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Perishability and Shelf Life Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Food Loss and Waste Reduction"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Climate Exposure and Yield Variability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Certified and Fair Trade Sourcing Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Healthcare and Life Sciences Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Pharmaceutical Tier Structure from Starting Materials to Patient"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contract Manufacturing and Development Organizations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Active Ingredient Concentration Risk"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Good Manufacturing and Distribution Practice"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Serialization and Track and Trace Mandates"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Temperature Controlled Pharmaceutical Logistics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Wholesalers, Group Purchasing Organizations and Pharmacies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Medical Device Supply Chains"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Drug Shortage Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Clinical Trial and Cell Therapy Logistics"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Hospital and Provider Supply Chains"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Public Health Emergency Stockpiles"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Energy, Resources and Heavy Industry Architecture",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Oil and Gas Upstream, Midstream and Downstream"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Power Generation and Grid Equipment Supply Chains"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Renewable Energy Equipment Supply Chains"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Stationary Energy Storage Supply Chains"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hydrogen and Emerging Energy Value Chains"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Mining, Metals and Critical Minerals"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Chemicals and Feedstock Networks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Steel, Cement and Construction Materials"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Construction and Infrastructure Project Supply Chains"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Capital Equipment and Engineer to Order Supply Chains"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shipbuilding and Marine Supply Networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Services, Public Sector and Humanitarian Supply Chains",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Service Supply Chain Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Public Procurement and Tendering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Government Supply Chain Governance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Humanitarian Logistics Architecture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Disaster Response Supply Networks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Vaccine and Essential Medicine Distribution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Last Mile Delivery in Fragile Contexts"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Donor Funded and Nonprofit Procurement"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software Supply Chains and Software Bills of Materials"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cloud and Data Infrastructure Supply Chains"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Platform and Gig Economy Supply Networks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Supply Chain Operating Model and Organization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Supply Chain Organizational Structures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Centralized, Decentralized and Federated Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shared Services and Centers of Excellence"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chief Supply Chain Officer and Executive Alignment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Target Operating Model Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Talent Strategy and Capability Building"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Governance Councils and Decision Rights"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Managed Services and Outsourced Operating Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Architecture Transformation and Change Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Current State Assessment"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Target Architecture Definition"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Gap Analysis and Roadmapping"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Business Case and Benefits Tracking"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Transformation Program Governance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Supplier Transition and Network Migration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mergers, Acquisitions and Divestiture Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pilot Design and Scaling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Change Management and Stakeholder Engagement"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Technology Selection and Vendor Evaluation"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Continuous Architecture Governance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Frontier Topics and Future Architectures",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Autonomous and Self Healing Supply Chains"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physical Internet and Open Logistics Networks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Microfactories and Localized Production Networks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Digital Sovereignty and Sovereign Supply Chains"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Tokenization and Programmable Supply Chain Assets"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Synthetic Biology and Biomanufacturing Supply Chains"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Strategic Technology and AI Hardware Supply Chain Competition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Climate Adaptation and Network Redesign"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Geoeconomic Fragmentation Scenarios"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Human Machine Collaboration in Supply Chain Decisions"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Emerging Regulation and Standards Landscape"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Case Studies in Architecture Success and Failure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Toyota Aisin Fire and Supplier Network Response"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Ericsson and Nokia Chip Fire Divergence"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Japan Earthquake and Thailand Flood Disruptions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Boeing 787 Outsourcing and Integration Challenges"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Apple Supply Network and Supplier Leverage"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Zara Quick Response Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dell Build to Order Model and Its Evolution"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Walmart and Procter and Gamble Collaboration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Tesla Vertical Integration Strategy"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Volkswagen Resende Modular Consortium"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Rana Plaza Collapse and Industry Accords"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Takata Airbag Recall and Tier One Liability"
+        },
+        {
+          "item_index": 13,
+          "item_title": "European Horsemeat Scandal and Food Chain Opacity"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Maersk NotPetya Cyberattack"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Suez Canal Blockage and Red Sea Disruptions"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Pandemic Supply Chain Shock"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Semiconductor Shortage Response"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Cobalt Supply Chain and Artisanal Mining"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Applied Practice Labs and Capstone Projects",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multitier Mapping of a Complex Product"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Network Design Optimization Project"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Supplier Segmentation and Sourcing Strategy Workshop"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk and Resilience Stress Test Project"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sustainability Hotspot and Due Diligence Project"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Control Tower Design Workshop"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Architecture Review Board Simulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Beer Game and Supply Chain Simulation Sessions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Contract and Incentive Design Exercise"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Executive Recommendation and Capstone Defense"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Professional Standards, Certifications and Career Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Professional Bodies and Communities of Practice"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supply Chain Certifications"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISO Standards for Supply Chain Security, Risk and Continuity"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sustainable Procurement and Responsible Business Standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Supply Chain Research Literature and Journals"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Industry Reports and Benchmark Sources"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Career Paths in Supply Chain Architecture"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Continuous Learning Strategy"
+        }
+      ]
+    }
+  ]
+}

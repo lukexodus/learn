@@ -1,0 +1,3283 @@
+{
+  "topic": "Software Engineering Practices (Robotics & Automation Context)",
+  "topic_slug": "software_engineering_practices_robotics_automation_context",
+  "generated_at": "2026-09-28T19:54:57.514805",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Foundations and Domain Context of Robotics and Automation Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Characteristics of Cyber Physical Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robotics Software Versus Enterprise and Web Software"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sense Plan Act Software Perspective"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Software Layers in a Robotic Product"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Product Lifecycle from Prototype to Deployed Fleet"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Research Code Versus Production Code"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quality Attributes and Engineering Trade Offs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Technical Debt in Hardware Coupled Projects"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Roles in Robotics Software Teams and Cross Discipline Interfaces"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Robot Types, Sensors, and Actuators from a Software View"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Coordinate Frames, Kinematics, and Control Overview"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Units, Dimensions, and Numerical Conventions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Industrial Automation Components (PLCs, Drives, Sensors, HMIs)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Robotics Vocabulary and Terminology Standards (ISO 8373)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Software Development Process Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Lifecycle Process Standards (ISO/IEC/IEEE 12207)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Waterfall and V Model Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agile Principles and Values"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Scrum Adapted to Hardware Coupled Teams"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Kanban and Flow Based Delivery"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Extreme Programming Engineering Practices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scaled Agile Frameworks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hybrid Agile and Stage Gate Approaches"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Lean Startup and Minimum Viable Product for Robotics"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Process Tailoring for Safety Critical Projects"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Definition of Ready and Definition of Done"
+        },
+        {
+          "item_index": 12,
+          "item_title": "DevOps Principles and Culture"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Requirements Engineering for Robotic and Automation Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Stakeholder Identification and Analysis"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Concept of Operations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Operational Design Domain Specification"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Requirements Elicitation Techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Functional Requirements for Physical Behaviors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Nonfunctional Requirements (Latency, Throughput, Accuracy, Reliability)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety and Security Requirements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Environmental and Physical Constraints"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Writing High Quality Requirements (EARS, Templates)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Use Cases, User Stories, and Scenarios"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mission and Task Specification"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Acceptance Criteria for Physical Tasks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Requirements Traceability and Change Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Systems Modeling and Model Based Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Purpose of Modeling and Levels of Abstraction"
+        },
+        {
+          "item_index": 2,
+          "item_title": "UML Structural and Behavioral Diagrams"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SysML and SysML v2"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Architecture Analysis and Design Language (AADL)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "State Machines and Statecharts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Petri Nets and Workflow Modeling"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Domain Specific Languages for Robotics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Metamodeling and Model Transformations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Automatic Code Generation from Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Model Based Systems Engineering Methods (Arcadia, Capella)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Simulink and Stateflow Workflows"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Digital Twin Modeling Concepts"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Robotics Model Driven Ecosystems (RobMoSys, BRICS)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Software Architecture Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Architectural Drivers and Quality Attribute Scenarios"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Architectural Views and Documentation (C4 Model, 4+1 Views)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Layered and Hexagonal Architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Component Based Architecture"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Event Driven and Publish Subscribe Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Client Server and Service Oriented Architectures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Microservices and Modular Monoliths"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Modularity, Coupling, and Cohesion"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Interface Definition and Component Contracts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Architecture Decision Records"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Architecture Trade Off Analysis Method (ATAM)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Evolutionary Architecture and Fitness Functions"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Robot Software Architecture Patterns",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Reactive, Deliberative, and Hybrid Control Architectures"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Subsumption and Behavior Based Architectures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Three Layer Architectures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Separation of Concerns (Communication, Computation, Coordination, Configuration, Composition)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Hardware Abstraction Layers for Robots"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Driver and Adapter Layer Design"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Plugin Architectures for Planners and Controllers"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Skill Based and Capability Based Architectures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Middleware Selection Criteria"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reference Architectures for Mobile Robots, Manipulators, and Autonomous Vehicles"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multi Robot and Fleet Architectures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Edge, Fog, and Cloud Robotics Architectures"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Automation Architectures (ISA 95, Automation Pyramid, RAMI 4.0)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Software Defined Automation and Virtual Controllers"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Software Design Principles and Patterns",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SOLID Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Information Hiding and Abstraction"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Composition Over Inheritance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Creational and Structural Patterns"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Behavioral Patterns (Strategy, Observer, Command, State, Mediator)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Dependency Injection and Inversion of Control"
+        },
+        {
+          "item_index": 7,
+          "item_title": "API and SDK Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "API Versioning and Deprecation Policies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Design by Contract"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Domain Driven Design for Automation Systems"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Entity Component System and Data Oriented Design"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Error Handling Patterns"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Real Time Design Patterns"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Anti Patterns in Robotics Software"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Version Control and Collaboration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Git Fundamentals and Internals"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Branching Strategies (Git Flow, GitHub Flow, Trunk Based Development)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Monorepo Versus Polyrepo"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Multi Repository Workspace Tools (vcstool, west, repo, Submodules)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Managing Large Binary Assets (Git LFS, DVC)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Pull Request Workflows and Code Review"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Commit Conventions and Changelog Automation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Conflict Resolution and History Management"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Semantic Versioning and Release Tagging"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Code Ownership and Access Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Git Hooks and Pre Commit Frameworks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Managing Forks and Upstream Contributions"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Version Control for PLC Projects and Model Based Artifacts"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Linux and Operating System Foundations for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Linux Command Line and Shell Proficiency"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Processes, Threads, and Scheduling"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Memory Management and Virtual Memory"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Filesystems and Storage Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Device Files, udev, and Peripheral Access"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Linux Networking Stack and Tools"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Systemd Service Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Kernel Configuration and Modules"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Device Tree and Board Support"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Boot Process and Boot Time Optimization"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Read Only Root Filesystems and Overlay Filesystems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Timekeeping and Clock Sources"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Cross Platform Considerations (Windows, macOS, RTOS)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Modern C++ for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Language Evolution from C++11 to C++23"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Object Lifetime, RAII, and Ownership"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Smart Pointers and Move Semantics"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Templates, Concepts, and Generic Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Standard Library Containers and Algorithms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Compile Time Programming with constexpr"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Exceptions Versus Error Codes and Expected Types"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Concurrency Primitives and the C++ Memory Model"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Undefined Behavior and Common Pitfalls"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Coding Standards (C++ Core Guidelines, MISRA C++, AUTOSAR C++14, CERT C++)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Linear Algebra with Eigen"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Python Bindings with pybind11 and nanobind"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Allocation Control and Performance Aware C++"
+        },
+        {
+          "item_index": 14,
+          "item_title": "ABI Stability and Library Boundaries"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Python for Robotics and Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Python Language Essentials for Engineers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Type Hints and Static Type Checking"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Dataclasses, Protocols, and Modern Idioms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Packaging and Environment Management (pyproject, venv, uv, Conda)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Asynchronous Programming with asyncio"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Threading, Multiprocessing, and the Global Interpreter Lock"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Scientific Computing with NumPy, SciPy, and Pandas"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scripting for Engineering and Automation Workflows"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Testing with pytest"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Linting and Formatting (Ruff, Black, mypy)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Performance Techniques (Vectorization, Numba, Cython)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Python in ROS 2 with rclpy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Additional Languages for Robotics and Automation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Rust Ownership, Borrowing, and Lifetimes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rust for Embedded and Systems Programming"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Async Rust and Safe Concurrency"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rust in ROS 2 and Robotics Libraries"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Qualified Rust Toolchains for Safety Critical Use"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ada and SPARK for High Integrity Software"
+        },
+        {
+          "item_index": 7,
+          "item_title": "C Language for Embedded Systems"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Go for Fleet and Cloud Services"
+        },
+        {
+          "item_index": 9,
+          "item_title": "MATLAB for Prototyping and Analysis"
+        },
+        {
+          "item_index": 10,
+          "item_title": "TypeScript and Web Technologies for Robot Interfaces"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Shell Scripting and Build Automation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Language Selection Criteria and Polyglot Systems"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Foreign Function Interfaces and Language Interoperability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Build Systems and Dependency Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Compilation, Linking, and Toolchain Concepts"
+        },
+        {
+          "item_index": 2,
+          "item_title": "CMake Fundamentals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Modern CMake Target Based Practices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ninja and Meson Build Tools"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Bazel and Hermetic Builds"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Ament and Colcon Build Workflow"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cross Compilation and Toolchain Files"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Package Managers (apt, pip, Conan, vcpkg, Cargo, Nix, Conda)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Dependency Resolution and Version Pinning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Reproducible Builds"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Build Caching (ccache, sccache, Remote Caches)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Compiler Warnings, Hardening Flags, and Sanitizers"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Packaging and Distribution (deb, Wheels, Snap, Flatpak)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "ROS Release Infrastructure and Bloom"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Software Bill of Materials Generation"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Yocto and Buildroot Image Builds"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Code Quality, Maintainability, and Documentation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Coding Standards and Style Guides"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Naming, Readability, and Clean Code Principles"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Automated Formatting and Linting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Code Smells and Refactoring Techniques"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Legacy Code Modernization and Migration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Code Metrics (Cyclomatic Complexity, Coupling, Cohesion)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Technical Debt Measurement and Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Code Review Practices and Checklists"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Defensive Programming and Assertions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Working with Third Party and Open Source Code"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Documentation Types and Audiences"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Docs as Code Workflows"
+        },
+        {
+          "item_index": 13,
+          "item_title": "API Documentation Tools (Doxygen, Sphinx, MkDocs, rosdoc2)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Design Documents and Requests for Comments"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Diagrams as Code (PlantUML, Mermaid)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Runbooks, Onboarding Guides, and Integrator Manuals"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Technical Writing and Knowledge Transfer"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Embedded Systems Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Microcontroller Architecture and Memory Organization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Startup Code, Linker Scripts, and Memory Maps"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Interrupts and Exception Handling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "GPIO, Timers, PWM, ADC, and DMA Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Serial and Fieldbus Interfaces (UART, SPI, I2C, CAN, CAN FD, RS485)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hardware Abstraction Layers and Board Support Packages"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Peripheral Driver Development"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Firmware Architecture Patterns (Super Loop, Event Driven, RTOS Based)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Bootloaders and Firmware Update Mechanisms"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Fixed Point Arithmetic and Numerical Considerations"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Low Power Design Techniques"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Embedded Debugging (JTAG, SWD, Trace)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Host Based Unit Testing for Firmware"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Embedded Frameworks (Zephyr, STM32Cube, ESP IDF, Arduino)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "micro ROS for Microcontrollers"
+        },
+        {
+          "item_index": 16,
+          "item_title": "FPGA and System on Chip Basics for Robotics"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Real Time Systems Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Real Time Concepts and Timing Requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hard, Firm, and Soft Real Time"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Scheduling Algorithms (Rate Monotonic, Earliest Deadline First)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Schedulability Analysis"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Worst Case Execution Time Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Priority Inversion, Inheritance, and Ceiling Protocols"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Real Time Operating Systems (FreeRTOS, Zephyr, QNX, VxWorks, RTEMS)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Real Time Linux (PREEMPT_RT, Xenomai)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Latency, Jitter, and Determinism Measurement"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lock Free and Wait Free Data Structures"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Real Time Memory Management (Preallocation, Pools, mlockall)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "CPU Isolation, Affinity, and Cache Effects"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Clock Synchronization (PTP, NTP)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Control Loop Timing Budgets"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Mixed Criticality Systems and Hypervisors"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Real Time Tracing and Analysis Tools"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Concurrency and Distributed Systems Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Threads, Processes, and Shared Memory"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Synchronization Primitives"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Race Conditions, Deadlocks, and Livelocks"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Message Passing and Actor Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Callback and Executor Concurrency Models"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Parallel Programming Patterns"
+        },
+        {
+          "item_index": 7,
+          "item_title": "GPU Programming and CUDA Fundamentals"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Distributed Systems Fundamentals (Consistency, Ordering, Time)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Network Protocol Fundamentals (TCP, UDP, Multicast)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Wireless Networking for Robots (WiFi, 5G, Mesh)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fault Tolerance in Distributed Systems"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Consensus and Leader Election for Robot Fleets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Network Failure Modes and Partition Handling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "ROS 2 Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ROS 2 Design Goals and Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Distributions, Release Cadence, and Long Term Support"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Workspaces, Overlays, and Packages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nodes, Topics, Services, and Actions"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Custom Interfaces and Message Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Parameters and Dynamic Reconfiguration"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Launch Files (Python, XML, YAML)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Namespaces, Remapping, and Naming"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Quality of Service Policies"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Lifecycle (Managed) Nodes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Composition and Component Containers"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Executors and Callback Groups"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Time, Clocks, and Simulated Time"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Coordinate Frames and the TF2 Library"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Robot Description with URDF and Xacro"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Recording and Replay with rosbag2"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Command Line Tools, rqt, and RViz"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Colcon, Ament, and Rosdep Workflows"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "ROS 2 Advanced Engineering Practices",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Package Design and Repository Organization"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Interface and Message Design Guidelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Middleware Selection (Fast DDS, Cyclone DDS, Connext, Zenoh)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Discovery and Network Configuration Tuning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Intra Process Communication and Zero Copy Transport"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Large Data Transport and Image Pipelines"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Real Time Programming with ROS 2"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Custom Executors and Scheduling Strategies"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Testing with launch_testing, GoogleTest, and pytest"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Performance Tracing with ros2_tracing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Multi Machine and Multi Robot Deployments"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Security with SROS2"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Migration from ROS 1 and the ROS 1 Bridge"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Quality Levels and Contributing to ROS Open Source"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "ROS 2 Ecosystem Frameworks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "ros2_control Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hardware Interface and Controller Plugin Development"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MoveIt 2 Integration"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Nav2 Navigation Stack Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "BehaviorTree.CPP and Nav2 Behavior Trees"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Perception Packages (image_pipeline, PCL, vision_opencv)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Localization and Mapping Packages (robot_localization, SLAM Toolbox)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Diagnostics and Robot State Publishing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gazebo and ROS 2 Integration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Open RMF for Multi Robot Interoperability"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Foxglove and Visualization Ecosystem"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Isaac ROS and Accelerated Computing Packages"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Evaluating Third Party ROS Packages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Middleware, Protocols, and Interoperability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Distribution Service Standard and RTPS"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Zenoh Protocol"
+        },
+        {
+          "item_index": 3,
+          "item_title": "MQTT and Sparkplug"
+        },
+        {
+          "item_index": 4,
+          "item_title": "OPC UA Client Server and PubSub Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "gRPC and Protocol Buffers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "ZeroMQ and Message Queue Systems"
+        },
+        {
+          "item_index": 7,
+          "item_title": "REST, WebSockets, and WebRTC"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Serialization Formats (CDR, Protobuf, FlatBuffers, Cap'n Proto, MessagePack)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Schema Evolution and Compatibility"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Other Robotics Frameworks (YARP, LCM, Orocos, OpenRTM)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Gateways and Bridges Between Middlewares"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Middleware Benchmarking Methodology"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "Industrial Automation Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Automation Pyramid and Control Layers"
+        },
+        {
+          "item_index": 2,
+          "item_title": "PLC Architecture and Scan Cycle"
+        },
+        {
+          "item_index": 3,
+          "item_title": "IEC 61131 Part 3 Programming Languages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Ladder Diagram Programming"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Structured Text Programming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Function Block Diagram and Sequential Function Chart"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IEC 61499 Function Block Architecture"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Object Oriented PLC Programming"
+        },
+        {
+          "item_index": 9,
+          "item_title": "PLC Software Architecture and Modularization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "State Machine Design for Machine Control"
+        },
+        {
+          "item_index": 11,
+          "item_title": "PackML and ISA 88 Batch Standards"
+        },
+        {
+          "item_index": 12,
+          "item_title": "PLCopen Motion Control Function Blocks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Testing and Simulation of PLC Code"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Virtual Commissioning"
+        },
+        {
+          "item_index": 15,
+          "item_title": "SCADA and Distributed Control System Concepts"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Alarm Management (ISA 18.2)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Soft PLCs, Container PLCs, and Virtual PLCs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Industrial Communication and Industry 4.0 Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fieldbus and Industrial Ethernet Overview"
+        },
+        {
+          "item_index": 2,
+          "item_title": "EtherCAT Master and Slave Engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PROFINET and PROFIBUS"
+        },
+        {
+          "item_index": 4,
+          "item_title": "EtherNet/IP and CIP"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modbus and Modbus TCP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CANopen and the CiA 402 Drive Profile"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IO Link Device Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "OPC UA Information Modeling"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Time Sensitive Networking and OPC UA over TSN"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Asset Administration Shell and Digital Twins"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Industrial IoT Platform Architectures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Edge Gateways and Protocol Translation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Manufacturing Execution System and ERP Integration"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Warehouse Management and Logistics System Integration"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Industrial Robot Programming and Cell Integration",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Vendor Robot Languages (RAPID, KRL, URScript, Karel)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Teach Pendant Programming Workflows"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Offline Programming Tools (RoboDK, RobotStudio, Process Simulate)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Tool Center Point and Frame Calibration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "External Control Interfaces (RSI, EGM, RTDE, FRI, Stream Motion)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Robot to PLC Integration Patterns"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vision Guided Robotics Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "End Effector and Gripper Software Integration"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Force Control Applications"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Palletizing, Welding, Painting, and Machine Tending Applications"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Collaborative Robot Application Development"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Multi Robot Cell Coordination"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Robot Cell Commissioning and Handover"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Vendor Agnostic Programming Layers and Extension Plugins"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Control Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Control Loop Architecture and Cascaded Loops"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Discrete Time Controller Implementation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PID Implementation Concerns (Anti Windup, Derivative Filtering, Discretization)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "State Space Controller Implementation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model Predictive Control Software"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Trajectory Generation and Interpolation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Servo Drive and Motor Control Interfaces"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Numerical Robustness and Floating Point Issues"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Controller Tuning Tooling and Workflows"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Automatic Code Generation for Controllers"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fault Detection and Handling in Control Loops"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Safety Functions in Motion Control (STO, SLS, SS1)"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Perception and Sensor Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sensor Driver Design (Camera, LiDAR, IMU, Encoder, Force Torque, GNSS)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Camera Interface Standards (GenICam, GigE Vision, USB3 Vision, MIPI CSI)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Timestamping and Sensor Synchronization"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sensor Calibration Workflows and Tooling"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Perception Pipeline Design"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Image Processing with OpenCV"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Point Cloud Processing with PCL and Open3D"
+        },
+        {
+          "item_index": 8,
+          "item_title": "High Bandwidth Data Transport"
+        },
+        {
+          "item_index": 9,
+          "item_title": "GPU Accelerated Pipelines (CUDA, TensorRT, NITROS)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sensor Fusion and State Estimation Software Structure"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sensor Health Monitoring and Degradation Handling"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Perception Evaluation Metrics and Benchmarks"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Dataset Management and Annotation Tooling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Planning, Navigation, and Manipulation Software",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Kinematics and Dynamics Libraries (Pinocchio, KDL, Drake)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Motion Planning Frameworks (OMPL, MoveIt, Tesseract)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Collision Checking and Geometry Representations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trajectory Execution Interfaces"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Planner Plugin Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Navigation Stack Architecture"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Localization and SLAM Software Integration"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Costmaps and Environment Representation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Grasp Planning Software Integration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Whole Body Control Frameworks"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Time Constrained Planning and Replanning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Planning Benchmarks and Regression Suites"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Task Coordination and Behavior Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Finite State Machine Frameworks (SMACH, FlexBE, YASMIN)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Behavior Trees (BehaviorTree.CPP, py_trees, Groot)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Choosing Between State Machines and Behavior Trees"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Hierarchical Task Networks and PDDL Integration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Skill Based Task Programming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Action Server and Goal Handling Patterns"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Exception Handling and Recovery Behaviors"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Mission Management and Task Allocation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Multi Robot Traffic and Resource Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Teleoperation and Shared Autonomy Software"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Robot Ontologies and Knowledge Representation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Verification of Behavior Models"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Simulation and Digital Twin Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of Simulation in the Development Lifecycle"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Physics Engines (ODE, Bullet, DART, MuJoCo, PhysX)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simulator Platforms (Gazebo, Isaac Sim, Webots, CoppeliaSim, CARLA)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Robot Model Formats (URDF, SDF, MJCF, USD)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Sensor Simulation and Noise Modeling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation Fidelity and Validity"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sim to Real Gap Analysis"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Domain Randomization and Synthetic Data Generation"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario Description Languages (OpenSCENARIO, Scenic)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Co Simulation with FMI and FMU"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Model, Software, Processor, and Hardware in the Loop Testing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Headless, Containerized, and Parallel Simulation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Determinism and Reproducibility in Simulation"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Digital Twin Architectures and Synchronization"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Factory and Process Simulation (Discrete Event Simulation)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Reinforcement Learning Environments and Simulators"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Software Testing Fundamentals",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Testing Principles and Test Strategy"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Test Pyramid and Testing Trophy"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Unit Testing Practices"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Test Doubles (Mocks, Stubs, Fakes, Spies)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Integration Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "System and Acceptance Testing"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Regression and Smoke Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Test Driven Development"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Behavior Driven Development"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Case Design Techniques (Equivalence Classes, Boundary Values, Combinatorial)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Property Based Testing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Fuzz Testing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Mutation Testing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Code Coverage Metrics (Statement, Branch, MC/DC)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Test Frameworks (GoogleTest, Catch2, pytest, Unity, Ceedling, Robot Framework)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Flaky Test Diagnosis and Management"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Test Oracles and Test Data Management"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Testing Robotic and Automation Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Testing Challenges in Cyber Physical Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Testing Timing Dependent and Nondeterministic Behavior"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Testing Asynchronous and Message Driven Code"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Component Testing with Mocked Hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Launch Testing and Integration Testing in ROS 2"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Playback Based Testing with Recorded Data"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Simulation Based Testing"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Scenario Based Testing and Scenario Coverage"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hardware in the Loop Test Benches"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Test Automation for Physical Hardware"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Field Testing Methodology"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Metamorphic Testing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Performance, Load, Stress, and Soak Testing"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Fault Injection, Robustness, and Chaos Engineering"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Testing Machine Learning Components"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Factory Acceptance Test and Site Acceptance Test"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Test Reporting and Traceability to Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Verification, Validation, and Quality Assurance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Verification Versus Validation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reviews, Walkthroughs, and Inspections"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Static Analysis Tools (clang tidy, cppcheck, Coverity, Polyspace, SonarQube)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Abstract Interpretation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Temporal Logic Specification (LTL, CTL, Signal Temporal Logic)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Checking (SPIN, NuSMV, UPPAAL, TLA+)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Theorem Proving Fundamentals (Coq, Isabelle, Lean)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Runtime Verification and Monitoring"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Contract Based Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hybrid and Probabilistic Systems Verification"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Verification of Behavior Trees, State Machines, and Neural Networks"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Formal Methods in Industry Practice"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Software Quality Models (ISO 25010)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Defect Lifecycle, Triage, and Root Cause Analysis"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Bug Reporting with Logs and Recorded Data"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Quality Metrics and Release Readiness Criteria"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Audits and Process Compliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Continuous Integration and Continuous Delivery",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "CI and CD Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pipeline Design and Pipeline as Code"
+        },
+        {
+          "item_index": 3,
+          "item_title": "CI Platforms (GitHub Actions, GitLab CI, Jenkins, Buildkite)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Self Hosted Runners with Attached Hardware"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Build Matrices Across Distributions and Architectures"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Multi Architecture Builds (x86, ARM)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Static Analysis and Linting in Pipelines"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Automated Simulation and Hardware in the Loop Stages"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Artifact and Package Repositories"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Quality Gates and Branch Protection"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Release Pipelines and Versioning Automation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Deployment Strategies (Blue Green, Canary, Staged Rollouts)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Test Analytics and Performance Regression Detection"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Secrets Management in Pipelines"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Compliance Evidence Generation in Regulated Releases"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Containers and Virtualization",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Container Fundamentals (Docker, Podman, OCI Standards)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Dockerfile Best Practices and Multi Stage Builds"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Development Containers and Reproducible Environments"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Container Networking for Robotics Workloads"
+        },
+        {
+          "item_index": 5,
+          "item_title": "GPU and Device Access in Containers"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real Time Constraints in Containers"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Docker Compose for Multi Service Robot Stacks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Image Registries and Vulnerability Scanning"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Container Orchestration (Kubernetes, K3s, KubeEdge, Nomad)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Virtual Machines and Hypervisors"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Software Defined Robots and Application Packaging"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Deployment, Updates, and Fleet Operations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Provisioning Robot Compute Platforms"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Configuration Management (Ansible, Puppet, Nix)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Infrastructure as Code (Terraform)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Over the Air Update Architectures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "A/B Partitions and Rollback Mechanisms"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Update Frameworks (Mender, RAUC, SWUpdate, OSTree, balena)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Fleet Management Platforms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Device Identity and Enrollment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Staged Rollouts and Feature Flags"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Remote Access and Teleoperation Infrastructure"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Connectivity Management (WiFi Roaming, 5G, Private Networks)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Offloading and Bandwidth Management"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Multi Site and Multi Tenant Configuration"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Backup and Disaster Recovery"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Long Term Maintenance, Hotfixes, and End of Life"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Observability, Logging, and Diagnostics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Logging Frameworks and Log Levels"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Structured Logging and Log Aggregation (ELK, Loki)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Metrics Collection and Dashboards (Prometheus, Grafana)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Distributed Tracing with OpenTelemetry"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ROS 2 Diagnostics"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Health Monitoring and Heartbeats"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Watchdog Design"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Data Recording Formats (rosbag2, MCAP)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Event Data Recorders and Black Box Logging"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Visualization Tools (Foxglove, PlotJuggler, RViz)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Alerting and Incident Response"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Crash Dumps and Postmortem Analysis"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Telemetry Design and Privacy"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Service Level Objectives for Robot Fleets"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Debugging, Profiling, and Performance Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Systematic Debugging Methodology"
+        },
+        {
+          "item_index": 2,
+          "item_title": "GDB, LLDB, and Remote Debugging"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Debugging Multithreaded and Asynchronous Code"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Memory Debugging (Valgrind, AddressSanitizer)"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Record and Replay Debugging"
+        },
+        {
+          "item_index": 6,
+          "item_title": "CPU Profiling and Flamegraphs (perf, VTune, Tracy)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tracing (LTTng, eBPF, Perfetto)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Latency and Throughput Analysis"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Memory and Cache Behavior Optimization"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Benchmarking Methodology (Google Benchmark)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Network Analysis (Wireshark, iperf)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "GPU Profiling (Nsight)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Hardware Debugging Instruments (Oscilloscopes, Logic Analyzers)"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Power and Thermal Profiling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Functional Safety Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Safety Concepts (Hazard, Risk, Harm, Safety Function)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Safety Lifecycle Models"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Hazard Identification Techniques (HAZOP, Preliminary Hazard Analysis)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk Assessment and Risk Reduction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Failure Mode and Effects Analysis (FMEA, FMECA)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fault Tree Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Systems Theoretic Process Analysis (STPA)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safety Integrity Levels (SIL, PL, ASIL)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Safety Requirements Derivation and Allocation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Safe States and Fail Safe, Fail Operational Design"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safety Architecture Patterns (Redundancy, Diversity, Monitors, Safety Islands)"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Channel Architectures (1oo1, 1oo2, 2oo3)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Diagnostic Coverage and Failure Rates"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Common Cause Failures"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Safety Assurance Cases (GSN, CAE)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Safety Culture and Incident Learning"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Safety Standards and Regulatory Landscape",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standards Hierarchy (Type A, Type B, Type C)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IEC 61508 Generic Functional Safety"
+        },
+        {
+          "item_index": 3,
+          "item_title": "ISO 12100 Machinery Risk Assessment"
+        },
+        {
+          "item_index": 4,
+          "item_title": "ISO 13849 and IEC 62061 Safety Related Control Systems"
+        },
+        {
+          "item_index": 5,
+          "item_title": "ISO 10218 Industrial Robot Safety"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Collaborative Robot Safety (ISO/TS 15066, Speed and Separation Monitoring, Power and Force Limiting)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "ISO 3691 Part 4 Driverless Industrial Trucks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "ANSI and A3 Robot Safety Standards (R15.06, R15.08)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "ISO 13482 Personal Care Robots"
+        },
+        {
+          "item_index": 10,
+          "item_title": "IEC 61511 Process Industry Functional Safety"
+        },
+        {
+          "item_index": 11,
+          "item_title": "ISO 26262 Automotive Functional Safety"
+        },
+        {
+          "item_index": 12,
+          "item_title": "IEC 62304 Medical Device Software"
+        },
+        {
+          "item_index": 13,
+          "item_title": "DO178C Airborne Software"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Railway Software Standards (EN 50128, EN 50716)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "IEC 60204 Part 1 Electrical Equipment of Machines"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Safety Sensors and Controllers (Safety Lidar, Light Curtains, Safety PLCs)"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Machinery Regulation and CE Marking"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Certification Bodies and Assessment Processes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Safety Critical Software Development",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Software Safety Lifecycle and Safety Requirements"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Safe Coding Standards (MISRA C, MISRA C++, CERT)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Defensive Design and Robustness Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Freedom from Interference and Partitioning"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Safety Certified RTOS and Middleware"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Static Analysis for Safety Compliance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Structural Coverage Requirements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Software Fault Tolerance and Diverse Redundancy"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Safety Monitors and Runtime Checks"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Tool Qualification and Confidence in Tools"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Independent Safety Assessment and Code Review"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Change Impact Analysis for Safety"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Safety Software in PLCs and Safety Controllers"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Use of Open Source and Legacy Software in Safety Systems (SOUP)"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Safety Documentation and Audit Readiness"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Safety of Autonomy and AI Enabled Systems",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Safety Challenges of Autonomous Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Operational Design Domain Monitoring"
+        },
+        {
+          "item_index": 3,
+          "item_title": "SOTIF Analysis (ISO 21448) of Triggering Conditions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety Envelopes and Safety Cages"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Runtime Assurance Architectures (Simplex)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Uncertainty Estimation and Out of Distribution Detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Safety Assurance of Machine Learning Components"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Safety Case Construction for Autonomy (UL 4600)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Scenario Based Safety Validation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Human Machine Responsibility and Handover"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safe Reinforcement Learning and Constrained Learning"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Emerging Guidance for AI Safety (ISO/PAS 8800)"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Incident Investigation for Autonomous Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Cybersecurity Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Security Fundamentals (Confidentiality, Integrity, Availability)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Threat Modeling (STRIDE, Attack Trees)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Secure Software Development Life Cycle"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Secure Coding Practices"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IEC 62443 Industrial Security Standards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "NIST Cybersecurity Framework and OT Guidance"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Automotive Security Standards (ISO 21434, UN R155)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Authentication and Authorization"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cryptography Essentials and Public Key Infrastructure"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Secure Communication (TLS, DTLS, Mutual TLS)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "DDS Security and SROS2"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Secure Boot, Trusted Execution, and TPMs"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Key and Secrets Management"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Network Segmentation and Zero Trust"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Software Supply Chain Security (SBOM, SLSA, Artifact Signing)"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Vulnerability Management and Disclosure"
+        },
+        {
+          "item_index": 17,
+          "item_title": "Security Testing (SAST, DAST, Fuzzing, Penetration Testing)"
+        },
+        {
+          "item_index": 18,
+          "item_title": "Secure Over the Air Updates"
+        },
+        {
+          "item_index": 19,
+          "item_title": "Robot Specific Threats (Sensor Spoofing, Teleoperation Hijacking, Adversarial Inputs)"
+        },
+        {
+          "item_index": 20,
+          "item_title": "Privacy and Data Protection"
+        },
+        {
+          "item_index": 21,
+          "item_title": "EU Cyber Resilience Act and Regulatory Obligations"
+        },
+        {
+          "item_index": 22,
+          "item_title": "Security Incident Response"
+        },
+        {
+          "item_index": 23,
+          "item_title": "Safety and Security Co Engineering"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Reliability, Resilience, and Fault Tolerance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Dependability Taxonomy (Fault, Error, Failure)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Reliability Metrics (MTBF, MTTR, Failure Rate)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Availability and Maintainability Engineering"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Redundancy Strategies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Graceful Degradation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Error Detection and Recovery Patterns"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Retry, Timeout, and Circuit Breaker Patterns"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Health Management and Predictive Maintenance Software"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Software Aging and Rejuvenation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "State Persistence and Crash Recovery"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Safe Shutdown and Restart Procedures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Reliability Growth Testing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Failure Reporting and Corrective Action Systems"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Data and Configuration Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Data Formats (JSON, YAML, XML, Protobuf, HDF5, Parquet)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Parameter and Configuration Management"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Configuration Baselines and Variant Management"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Software Product Line Engineering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Map and Environment Asset Management"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Calibration Data Management"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robot Data Logging Strategies"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Time Series and Relational Databases (InfluxDB, TimescaleDB, PostgreSQL)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Data Pipelines for Robot Logs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Data Versioning and Lineage"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Dataset Curation and Data Quality"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Data Retention, Governance, and Compliance"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Digital Thread and Lifecycle Traceability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Machine Learning Engineering for Robotics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Machine Learning in the Robotics Software Stack"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Collection and Labeling Pipelines"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Training Infrastructure and Workflow Automation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Experiment Tracking and Reproducibility"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Model Versioning and Registries"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Model Optimization (Quantization, Pruning, Distillation)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Edge Inference Runtimes (TensorRT, ONNX Runtime, TFLite, OpenVINO)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Deployment of Models to Robot Fleets"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Model Monitoring and Drift Detection"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Continuous Training and Data Flywheels"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Reinforcement Learning and Imitation Learning Pipelines"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Sim to Real Transfer Engineering"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Vision Language Action Models and Robot Foundation Models"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Responsible AI Practices"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "AI Assisted Software Engineering",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Large Language Models for Code Generation and Review"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Prompt and Context Engineering for Engineering Tasks"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agentic Coding Workflows"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Verifying and Testing AI Generated Code"
+        },
+        {
+          "item_index": 5,
+          "item_title": "AI Assisted Test and Scenario Generation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "AI Assisted Documentation and Knowledge Retrieval"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tool Integration Protocols (Model Context Protocol)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Risks (Hallucination, Licensing, Security, Data Leakage)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "AI Governance in Safety Critical Development"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Evaluating and Selecting AI Development Tools"
+        },
+        {
+          "item_index": 11,
+          "item_title": "LLM Based Agents in Robot Software Architectures"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Guardrails for LLM Driven Robot Behavior"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Hardware Software Integration and Commissioning",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Hardware Software Co Design"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Interface Control Documents"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Electrical Fundamentals for Software Engineers"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Board and Hardware Bring Up Procedures"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Integration Strategies (Incremental, Continuous, Big Bang)"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Sensor and Actuator Integration Workflows"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Robot Network Architecture (Ethernet, VLANs, Multicast, Switching)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Compute Platform Selection (x86, ARM, Jetson, MCU, FPGA)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Power, Thermal, and EMC Considerations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Hardware Revision and Variant Compatibility"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Test Fixtures and End of Line Testing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Calibration and Commissioning Procedures"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Supply Chain and Component Obsolescence"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Human Machine Interfaces and Human Robot Interaction",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "HMI Design Principles for Industrial Systems"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Operator Interface Development (Qt, Web, Dear ImGui)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Web Based Robot Interfaces (rosbridge, roslibjs, WebRTC)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Teach Pendant and Programming Interface Design"
+        },
+        {
+          "item_index": 5,
+          "item_title": "No Code and Low Code Robot Programming"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Augmented and Virtual Reality Interfaces"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Human Factors and Ergonomics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Alarm and Notification Design"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Remote Operations Console Design"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Voice and Natural Language Interfaces"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Usability Testing and User Research"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Trust and Explainability in Human Robot Interaction"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Accessibility and Localization"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Domain Specific Robotics Software Stacks",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Autonomous Mobile Robot and Warehouse Automation Stacks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "UAV Software Stacks (PX4, ArduPilot, MAVLink)"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Autonomous Driving Stacks (Autoware, Apollo)"
+        },
+        {
+          "item_index": 4,
+          "item_title": "AUTOSAR Classic and Adaptive Platforms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Legged Robot and Humanoid Software Stacks"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Space Robotics and Flight Software (cFS, F Prime)"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Maritime and Underwater Robotics Software"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Agricultural and Field Robotics Software"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Surgical and Medical Robotics Software"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Laboratory and Semiconductor Automation Software"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Manufacturing and Assembly Automation Software"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Domain Regulations and Certification Pathways"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Project, Product, and Team Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Estimation and Planning for Hardware Coupled Projects"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Technical Roadmapping"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Risk Management and Mitigation Planning"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Technology and Manufacturing Readiness Levels"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Stage Gate and Design Review Processes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Backlog and Issue Tracking Practices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Release Management Strategy"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Change Control and Configuration Control Boards"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Process Assessment Models (CMMI, Automotive SPICE)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Engineering Metrics (DORA Metrics, Cycle Time, Defect Density)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Vendor, Supplier, and System Integrator Management"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Team Topologies and Communication Structures"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Distributed and Remote Team Collaboration"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Postmortems and Continuous Improvement"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Total Cost of Ownership and Product Management"
+        },
+        {
+          "item_index": 16,
+          "item_title": "Technical Leadership and Mentoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Legal, Ethical, and Professional Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Open Source License Families (Permissive, Weak Copyleft, Strong Copyleft)"
+        },
+        {
+          "item_index": 2,
+          "item_title": "License Compliance and Software Composition Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Contribution Agreements and Open Source Governance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Intellectual Property, Patents, and Trade Secrets"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Product Liability and Warranty"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Export Control and Dual Use Regulation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Data Protection Law (GDPR)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "AI Regulation (EU AI Act)"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Professional Codes of Ethics (ACM, IEEE)"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Ethical Design of Autonomous Systems (IEEE 7000 Series)"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Bias, Fairness, Transparency, and Accountability"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Workforce and Societal Impacts of Automation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Green Software and Sustainable Robotics"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Inclusive and Accessible Design"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Standards Bodies and Participation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Capstone Projects and Mastery Pathways",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "End to End Mobile Robot Software Project"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Robot Arm Pick and Place Cell Project"
+        },
+        {
+          "item_index": 3,
+          "item_title": "PLC Based Conveyor and Sorting Line Project"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Safety Rated Collaborative Application Project"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fleet Management and OTA Update Platform Project"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Simulation Driven CI Pipeline Project"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Legacy Migration Project (ROS 1 or Vendor Code to Modern Stack)"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Open Source Contribution Project"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Safety Case and Full Lifecycle Documentation Project"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Architecture Review and Code Audit Exercise"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Competency Ladder from Novice to Expert"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Certification and Continued Learning Pathways"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Building a Professional Portfolio"
+        }
+      ]
+    }
+  ]
+}

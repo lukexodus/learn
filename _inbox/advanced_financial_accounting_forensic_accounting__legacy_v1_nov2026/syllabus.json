@@ -1,0 +1,2833 @@
+{
+  "topic": "Advanced Financial Accounting & Forensic Accounting",
+  "topic_slug": "advanced_financial_accounting_forensic_accounting",
+  "generated_at": "2026-10-25T12:51:49.413580",
+  "chapters": [
+    {
+      "chapter_index": 1,
+      "chapter_title": "Conceptual Framework, Standard Setting, and Professional Judgment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Conceptual Framework under IFRS and US GAAP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Qualitative Characteristics and Recognition Criteria"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Measurement Bases and Capital Maintenance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IASB and FASB Governance and Due Process"
+        },
+        {
+          "item_index": 5,
+          "item_title": "IFRS and US GAAP Convergence and Remaining Differences"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Accounting Policy Selection, Estimates, and Management Judgment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Materiality in Quantitative and Qualitative Terms"
+        },
+        {
+          "item_index": 8,
+          "item_title": "First Time Adoption of IFRS and IFRS for SMEs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 2,
+      "chapter_title": "Advanced Revenue Recognition under IFRS 15 and ASC 606",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Five Step Revenue Model and Scope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contract Identification, Combination, and Modification"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Performance Obligations and Distinct Goods or Services"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Variable Consideration and the Constraint"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Significant Financing Components and Noncash Consideration"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Transaction Price Allocation and Standalone Selling Prices"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Over Time versus Point in Time Recognition"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Principal versus Agent Assessment"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Licensing, Warranties, Options, and Loyalty Programs"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Bill and Hold, Consignment, and Repurchase Arrangements"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Contract Costs, Contract Balances, and Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 3,
+      "chapter_title": "Inventory and Property, Plant, and Equipment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Inventory Costing and Valuation under IAS 2 and ASC 330"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lower of Cost and Net Realizable Value"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Component Depreciation and Useful Life Estimation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cost Model versus Revaluation Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Borrowing Costs and Capitalized Interest"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Asset Retirement Obligations"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Government Grants and Investment Property"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Assets Held for Sale and Disposal Groups"
+        }
+      ]
+    },
+    {
+      "chapter_index": 4,
+      "chapter_title": "Intangible Assets, Goodwill, and Impairment",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Intangible Asset Recognition under IAS 38 and ASC 350"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Research, Development, Software, and Website Costs"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Goodwill Accounting and Private Company Alternatives"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Impairment Testing under IAS 36"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cash Generating Units and Goodwill Allocation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Impairment of Long Lived Assets and Goodwill under US GAAP"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Discount Rate and Cash Flow Projection Judgments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Impairment Reversals and IFRS and US GAAP Differences"
+        }
+      ]
+    },
+    {
+      "chapter_index": 5,
+      "chapter_title": "Leases under IFRS 16 and ASC 842",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Lease Identification and Scope"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lease Term, Options, and Reassessment"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Lessee Accounting under IFRS 16"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Lessee Classification and Accounting under ASC 842"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Discount Rates and Variable Lease Payments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lessor Accounting and Classification"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lease Modifications and Sale and Leaseback Transactions"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Subleases, Embedded Leases, and Lease Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 6,
+      "chapter_title": "Financial Instruments Classification and Measurement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope and Definitions under IAS 32, IFRS 9, and IFRS 7"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Liability versus Equity Classification and Compound Instruments"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Business Model Assessment and SPPI Test"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Amortized Cost and Effective Interest Method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Fair Value through Profit or Loss and Other Comprehensive Income"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fair Value Option and Own Credit Risk"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Embedded Derivatives and Bifurcation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "US GAAP Models for Debt Securities, Equity Securities, and Loans"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Derecognition, Transfers, Factoring, and Securitizations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Debt Modifications and Extinguishments"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Offsetting and Risk Disclosures under IFRS 7"
+        }
+      ]
+    },
+    {
+      "chapter_index": 7,
+      "chapter_title": "Credit Losses and Impairment of Financial Assets",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IFRS 9 Expected Credit Loss Model and Three Stage Approach"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Significant Increase in Credit Risk"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Simplified Approach for Trade Receivables and Contract Assets"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Current Expected Credit Loss Model under ASC 326"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Loss Estimation Methods and Forward Looking Scenarios"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Management Overlays, Model Governance, and Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 8,
+      "chapter_title": "Derivatives and Hedge Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Derivative Definitions, Instruments, and Valuation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hedge Accounting Eligibility under IFRS 9 and ASC 815"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fair Value Hedges"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cash Flow Hedges and Reclassification from Other Comprehensive Income"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Net Investment Hedges"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Hedge Documentation and Effectiveness Assessment"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hedge Ratio, Rebalancing, and Discontinuation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Hedges of Components, Groups, and Net Positions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Own Use Contracts and Derivative Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 9,
+      "chapter_title": "Fair Value Measurement",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IFRS 13 and ASC 820 Principles"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Unit of Account, Principal Market, and Highest and Best Use"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Market, Income, and Cost Valuation Techniques"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fair Value Hierarchy and Input Classification"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Unobservable Input Measurements and Sensitivity Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Fair Value of Liabilities and Net Asset Value Practical Expedient"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Valuation Specialists and Management Review Controls"
+        }
+      ]
+    },
+    {
+      "chapter_index": 10,
+      "chapter_title": "Debt, Equity, and Share Based Payments",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Debt Issuance Costs, Covenants, and Classification"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Supplier Finance Arrangements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Convertible Debt, Warrants, and Own Equity Contracts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mezzanine Equity and Hybrid Capital"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Treasury Shares, Repurchases, and Dividends"
+        },
+        {
+          "item_index": 6,
+          "item_title": "IFRS 2 and ASC 718 Equity Settled and Cash Settled Awards"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Grant Date Fair Value and Option Pricing Models"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Vesting Conditions, Modifications, and Cancellations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Executive Compensation Disclosure and Backdating Risks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 11,
+      "chapter_title": "Income Taxes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Current and Deferred Tax under IAS 12 and ASC 740"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Temporary Differences and Tax Bases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deferred Tax Asset Recoverability and Valuation Allowance"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Uncertain Tax Positions under IFRIC 23 and ASC 740"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Deferred Taxes in Business Combinations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Outside Basis Differences and Intraperiod Allocation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Global Minimum Tax and Pillar Two Accounting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Rate Reconciliation and Income Tax Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 12,
+      "chapter_title": "Employee Benefits and Pensions",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Defined Contribution versus Defined Benefit Plans"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Projected Benefit Obligation and Actuarial Assumptions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Plan Assets, Funded Status, and Asset Ceiling"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Service Cost, Net Interest, and Remeasurements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pension Cost Components and Amortization under US GAAP"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Curtailments, Settlements, and Multiemployer Plans"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Postretirement and Termination Benefits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 13,
+      "chapter_title": "Provisions, Contingencies, and Subsequent Events",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Recognition and Measurement under IAS 37 and ASC 450"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Onerous Contracts and Restructuring Provisions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Environmental and Litigation Liabilities"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Guarantees and Indemnifications"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Contingent Assets and Gain Contingencies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Subsequent Events under IAS 10 and ASC 855"
+        }
+      ]
+    },
+    {
+      "chapter_index": 14,
+      "chapter_title": "Accounting Changes, Errors, and Restatements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IAS 8 and ASC 250 Framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Changes in Accounting Policy and Estimates"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Prior Period Errors and Correction Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rollover and Iron Curtain Approaches under SAB 108"
+        },
+        {
+          "item_index": 5,
+          "item_title": "SAB 99 Materiality and Qualitative Factors"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Revision versus Reissuance Restatements and Nonreliance"
+        }
+      ]
+    },
+    {
+      "chapter_index": 15,
+      "chapter_title": "Business Combinations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Scope of IFRS 3 and ASC 805 and Definition of a Business"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Concentration Test and Asset Acquisitions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Identifying the Acquirer and Acquisition Method Steps"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Consideration Transferred and Contingent Consideration"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Recognition and Measurement of Identifiable Assets and Liabilities"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Acquired Intangibles and Valuation Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Goodwill, Bargain Purchases, and Noncontrolling Interest Measurement"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Step Acquisitions and Measurement Period Adjustments"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reverse Acquisitions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Common Control Transactions and Push Down Accounting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 16,
+      "chapter_title": "Consolidated Financial Statements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Control under IFRS 10 and Voting Interest Model under ASC 810"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Consolidation Procedures and Uniform Accounting Policies"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Elimination of Intercompany Balances and Transactions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Intercompany Inventory and Fixed Asset Transfers"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Intercompany Debt and Interest Eliminations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Downstream and Upstream Unrealized Profit Attribution"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Noncontrolling Interest Attribution and Presentation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Changes in Ownership Without Loss of Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Loss of Control and Deconsolidation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Indirect, Mutual, and Complex Ownership Structures"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Consolidated Cash Flows, Equity Statement, and Earnings per Share"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Carve Out and Combined Financial Statements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 17,
+      "chapter_title": "Variable Interest Entities and Structured Entities",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Structured Entities and Special Purpose Entities"
+        },
+        {
+          "item_index": 2,
+          "item_title": "VIE Identification under ASC 810"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Primary Beneficiary Determination"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Related Party and De Facto Agent Considerations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Securitization Vehicles and Off Balance Sheet Financing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Disclosures about Interests in Unconsolidated Entities"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Lessons from Enron and Structured Entity Failures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 18,
+      "chapter_title": "Equity Method and Joint Arrangements",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Significant Influence under IAS 28 and ASC 323"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Equity Method Mechanics and Basis Differences"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Intra Entity Profit Eliminations with Investees"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Losses in Excess of Investment and Impairment"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Changes in Level of Influence and Transition"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Joint Arrangements under IFRS 11"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Joint Venture Formation and Fair Value Option"
+        }
+      ]
+    },
+    {
+      "chapter_index": 19,
+      "chapter_title": "Foreign Currency Translation and Hyperinflation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Functional Currency Determination"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Foreign Currency Transactions and Monetary versus Nonmonetary Items"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Current Rate Translation Method"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Remeasurement Using the Temporal Method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Cumulative Translation Adjustment and Recycling"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Net Investment in Foreign Operations and Intragroup Loans"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Hyperinflationary Economies under IAS 29 and ASC 830"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lack of Exchangeability and Foreign Exchange Disclosures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 20,
+      "chapter_title": "Segment, Interim, and Earnings per Share Reporting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Operating Segments under IFRS 8 and ASC 280"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Segment Aggregation, Thresholds, and Expense Disclosures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Entity Wide Disclosures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Interim Financial Reporting under IAS 34 and ASC 270"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Basic and Diluted Earnings per Share"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Treasury Stock, If Converted, and Two Class Methods"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Discontinued Operations Criteria and Presentation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 21,
+      "chapter_title": "Presentation, Cash Flows, and Disclosure Reform",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Presentation of Financial Statements under IAS 1 and US GAAP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IFRS 18 Presentation and Disclosure in Financial Statements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Management Defined Performance Measures and Non GAAP Measures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "IFRS 19 Reduced Disclosures for Subsidiaries"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Statement of Cash Flows Classification Differences"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Related Party and Key Management Personnel Disclosures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Digital Financial Reporting with XBRL"
+        }
+      ]
+    },
+    {
+      "chapter_index": 22,
+      "chapter_title": "SEC Reporting and Capital Markets Disclosure",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Securities Act and Exchange Act Reporting Regimes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Registration Statements and Initial Public Offering Process"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Annual, Quarterly, and Current Reporting Obligations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Pro Forma Financial Information Requirements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Narrative Disclosures including Risk Factors and Critical Accounting Estimates"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Foreign Private Issuer Reporting and SEC Comment Letter Process"
+        }
+      ]
+    },
+    {
+      "chapter_index": 23,
+      "chapter_title": "Insurance and Financial Institutions Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "IFRS 17 Measurement Models and Contractual Service Margin"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Premium Allocation and Variable Fee Approaches"
+        },
+        {
+          "item_index": 3,
+          "item_title": "US GAAP Long Duration Targeted Improvements under ASC 944"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bank Financial Reporting and Regulatory Capital"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Investment Companies and Fund Accounting under ASC 946"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Broker Dealer and Asset Manager Accounting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Islamic Banking and Takaful Accounting under AAOIFI"
+        }
+      ]
+    },
+    {
+      "chapter_index": 24,
+      "chapter_title": "Industry Specific Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Exploration and Evaluation under IFRS 6"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Successful Efforts and Full Cost Methods"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Real Estate Development and Sales Accounting"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Construction Contracts and Long Term Projects"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Rate Regulated Activities and Regulatory Assets and Liabilities"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Biological Assets and Agricultural Produce under IAS 41"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Software as a Service and Cloud Computing Arrangement Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Pharmaceutical Collaboration Arrangements and Milestone Payments"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Media Content Costs and Royalty Accounting"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Franchise, Retail Loyalty, and Gift Card Accounting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Airline and Healthcare Provider Accounting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 25,
+      "chapter_title": "Not for Profit and Governmental Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Not for Profit Financial Statements and Net Asset Classes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Contributions, Conditional Promises, and Donor Restrictions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fund Accounting Concepts"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Government Wide and Fund Financial Statements"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Modified Accrual Basis and Measurement Focus"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Governmental, Proprietary, and Fiduciary Funds"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Budgetary Accounting and Encumbrances"
+        },
+        {
+          "item_index": 8,
+          "item_title": "GASB Standards on Leases, Subscription Based IT Arrangements, and Pensions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Grant Accounting and Single Audit Requirements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 26,
+      "chapter_title": "Partnerships, Funds, and Insolvency Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Partnership Formation and Profit Allocation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Admission, Withdrawal, and Retirement of Partners"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Partnership Liquidation and Installment Distributions"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Limited Liability Companies and Fund Capital Accounts"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Waterfall Distributions and Hypothetical Liquidation at Book Value"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Reorganization Accounting and Fresh Start Reporting under ASC 852"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Liquidation Basis of Accounting"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Estates and Trusts Accounting"
+        }
+      ]
+    },
+    {
+      "chapter_index": 27,
+      "chapter_title": "Digital Assets, SPACs, and Emerging Issues",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Crypto Asset Accounting under US GAAP"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Crypto Asset Accounting under IFRS"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Stablecoins, Tokens, and Custody Obligations"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Mining, Staking, and Decentralized Finance Revenue"
+        },
+        {
+          "item_index": 5,
+          "item_title": "SPAC Structures, Warrants, and Redeemable Shares"
+        },
+        {
+          "item_index": 6,
+          "item_title": "De SPAC Mergers and Earnout Shares"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IFRIC Agenda Decisions and Emerging Issues Monitoring"
+        }
+      ]
+    },
+    {
+      "chapter_index": 28,
+      "chapter_title": "Sustainability and ESG Reporting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Sustainability Reporting Landscape and Frameworks"
+        },
+        {
+          "item_index": 2,
+          "item_title": "IFRS S1 and IFRS S2 Sustainability Disclosure Standards"
+        },
+        {
+          "item_index": 3,
+          "item_title": "European Sustainability Reporting Standards and Double Materiality"
+        },
+        {
+          "item_index": 4,
+          "item_title": "United States Climate Disclosure Developments"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Greenhouse Gas Protocol and Value Chain Emissions Accounting"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Climate Related Effects on Financial Statements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sustainability Assurance under ISSA 5000 and ISAE 3000"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Greenwashing and Sustainability Reporting Fraud Risks"
+        }
+      ]
+    },
+    {
+      "chapter_index": 29,
+      "chapter_title": "Financial Statement Analysis and Earnings Quality",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Liquidity, Solvency, Profitability, and Efficiency Ratios"
+        },
+        {
+          "item_index": 2,
+          "item_title": "DuPont Decomposition of Returns"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Common Size, Trend, and Peer Benchmarking Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cash Flow Analysis and Free Cash Flow"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Accrual Quality and Earnings Persistence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Analytical Adjustments for Leases, Pensions, and Off Balance Sheet Items"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Quality of Earnings and Normalization Adjustments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Credit Analysis and Distress Prediction"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Forecasting and Pro Forma Modeling"
+        }
+      ]
+    },
+    {
+      "chapter_index": 30,
+      "chapter_title": "Corporate Governance, Ethics, and Professional Responsibility",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Corporate Governance Models and Board Oversight"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Audit Committee Responsibilities"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Agency Theory and Management Incentives"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Professional Codes of Conduct under AICPA and IESBA"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Auditor Independence and Objectivity Threats"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Professional Skepticism and Ethical Decision Making Models"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Whistleblowing Duties and Responding to Noncompliance"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Corporate Culture, Tone at the Top, and Compliance Programs"
+        }
+      ]
+    },
+    {
+      "chapter_index": 31,
+      "chapter_title": "Foundations of Forensic Accounting",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Definition, Scope, and History of Forensic Accounting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Forensic Accounting versus Auditing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Investigative Services versus Litigation Support Services"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Skills and Mindset of the Forensic Accountant"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Professional Organizations, Credentials, and Standards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Independence, Objectivity, and Conflicts of Interest"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Engagement Acceptance, Scoping, and Engagement Letters"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Confidentiality, Privilege, and Data Security Obligations"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Forensic Accounting Process from Predication to Testimony"
+        }
+      ]
+    },
+    {
+      "chapter_index": 32,
+      "chapter_title": "Legal Framework and Rules of Evidence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Civil and Criminal Proceedings and Standards of Proof"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Pretrial Discovery and Civil Procedure"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Relevance, Authentication, Hearsay, and Business Records"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Expert Admissibility under Frye, Daubert, and Kumho Tire"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Federal Rule 702 and Its Amendments"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Consulting versus Testifying Experts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Attorney Client Privilege, Work Product, and Kovel Arrangements"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Subpoenas, Search Warrants, and Grand Jury Process"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Federal Fraud Statutes including Mail, Wire, Bank, and Securities Fraud"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Racketeering, Conspiracy, and Obstruction Statutes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Civil Causes of Action including Fiduciary Breach and Unjust Enrichment"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Arbitration, Mediation, and Expert Determination"
+        }
+      ]
+    },
+    {
+      "chapter_index": 33,
+      "chapter_title": "Fraud Theory and Behavioral Foundations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Legal and Accounting Definitions of Fraud"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Occupational Fraud and Abuse Classification System"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Fraud Triangle"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fraud Diamond, Fraud Scale, and MICE Model"
+        },
+        {
+          "item_index": 5,
+          "item_title": "White Collar Crime and Differential Association Theory"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Perpetrator Profiles and Behavioral Red Flags"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Dark Triad Personality Traits in Executive Fraud"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Collusion Dynamics and Organizational Culture"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Cognitive Biases and Investigator Bias"
+        }
+      ]
+    },
+    {
+      "chapter_index": 34,
+      "chapter_title": "Fraud Risk Management and Internal Controls",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "COSO Internal Control Integrated Framework"
+        },
+        {
+          "item_index": 2,
+          "item_title": "COSO Enterprise Risk Management Framework"
+        },
+        {
+          "item_index": 3,
+          "item_title": "COSO and ACFE Fraud Risk Management Guide"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Fraud Risk Assessment and Scenario Development"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Preventive, Detective, and Corrective Controls"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Segregation of Duties and Authorization Controls"
+        },
+        {
+          "item_index": 7,
+          "item_title": "IT General Controls and Application Controls"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Management Override of Controls"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Whistleblower Hotlines and Case Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Antifraud Policy, Training, and Culture"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Fraud Response Plans and Insurance Recovery"
+        }
+      ]
+    },
+    {
+      "chapter_index": 35,
+      "chapter_title": "Auditing and Assurance in the Fraud Context",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Auditor Responsibilities for Fraud under ISA 240 and PCAOB Standards"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Revised ISA 240 Enhancements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Responsibility for Laws and Regulations and Section 10A"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Risk Assessment under ISA 315 and PCAOB Standards"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Professional Skepticism and Engagement Team Discussions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Presumed Revenue Fraud Risk and Management Override Procedures"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Journal Entry Testing and Unpredictability"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Audit Evidence, Confirmations, and Analytical Procedures"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Auditing Estimates, Fair Value, and Related Parties"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Internal Control over Financial Reporting Audits"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Audit Failure Analysis and Auditor Liability"
+        }
+      ]
+    },
+    {
+      "chapter_index": 36,
+      "chapter_title": "Asset Misappropriation Schemes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Skimming, Cash Larceny, and Understated Sales"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Lapping and Receivables Schemes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Refund, Void, and Register Disbursement Schemes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Billing Schemes and Shell Companies"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Pass Through Vendor Schemes"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Payroll Schemes including Ghost Employees"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Expense Reimbursement and Corporate Card Schemes"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Check Tampering and Forgery"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Inventory and Fixed Asset Theft"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Purchasing and Receiving Schemes"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Treasury Fraud including Check Kiting"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Theft of Intellectual Property and Confidential Information"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Concealment Methods and Detection Procedures"
+        }
+      ]
+    },
+    {
+      "chapter_index": 37,
+      "chapter_title": "Corruption, Bribery, and Procurement Fraud",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bribery, Kickbacks, Illegal Gratuities, and Economic Extortion"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Conflicts of Interest and Undisclosed Related Parties"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Bid Rigging Schemes"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Change Order and Contract Administration Abuse"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Foreign Corrupt Practices Act Bribery and Accounting Provisions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Shifts in FCPA Enforcement Priorities and Guidelines"
+        },
+        {
+          "item_index": 7,
+          "item_title": "UK Bribery Act, Sapin II, and OECD Anti Bribery Convention"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Third Party Intermediary and Agent Risk"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Gifts, Hospitality, Facilitation Payments, and Political Contributions"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Public Procurement Fraud and Government Contracting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Anticorruption Compliance Program Design"
+        }
+      ]
+    },
+    {
+      "chapter_index": 38,
+      "chapter_title": "Financial Statement Fraud Schemes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Fictitious Revenues and Sham Transactions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Round Tripping and Barter Transactions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Premature Revenue Recognition and Cutoff Manipulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Channel Stuffing, Side Agreements, and Bill and Hold Abuse"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Percentage of Completion Manipulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Concealed Liabilities and Expenses"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Improper Capitalization of Costs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Improper Asset Valuation including Inventory, Receivables, and Goodwill"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Unobservable Input Valuation Manipulation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Misleading Disclosures and Related Party Concealment"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Off Balance Sheet and Cash Flow Statement Manipulation"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Key Performance Indicator and Non GAAP Misrepresentation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Topside Journal Entries"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Falsified Confirmations and Forged Third Party Documents"
+        }
+      ]
+    },
+    {
+      "chapter_index": 39,
+      "chapter_title": "Earnings Management and Fraud Detection Models",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Accrual Based Earnings Management"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Real Activities Manipulation"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Classification Shifting and Income Smoothing"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Big Bath Accounting and Cookie Jar Reserves"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Meeting or Beating Analyst Expectations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Boundary between Earnings Management and Fraud"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Beneish M Score"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Altman Z Score and Dechow F Score"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Jones and Modified Jones Discretionary Accrual Models"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Sloan Accrual Anomaly and Cash Flow Divergence"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Textual Analysis of Disclosures and Earnings Calls"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Auditor Change, Late Filing, and Restatement Signals"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Machine Learning Models for Financial Statement Fraud Prediction"
+        }
+      ]
+    },
+    {
+      "chapter_index": 40,
+      "chapter_title": "Quantitative Methods for Forensic Analysis",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Descriptive Statistics and Probability Distributions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Hypothesis Testing and Confidence Intervals"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Correlation and Regression Analysis"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Time Series Analysis and Forecasting"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Monte Carlo Simulation"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Event Study Methodology"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Sampling Design and Statistical Extrapolation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Bayesian Reasoning and Base Rate Fallacy"
+        }
+      ]
+    },
+    {
+      "chapter_index": 41,
+      "chapter_title": "Accounting Information Systems and ERP Data",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Enterprise Resource Planning Architecture"
+        },
+        {
+          "item_index": 2,
+          "item_title": "General Ledger Structure and Journal Entry Flow"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Subledgers and Master Data"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Procure to Pay and Order to Cash System Data"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Payroll and Human Resources Systems"
+        },
+        {
+          "item_index": 6,
+          "item_title": "User Access and Segregation of Duties Conflicts"
+        },
+        {
+          "item_index": 7,
+          "item_title": "System Audit Logs and Change Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Data Extraction from ERP Tables"
+        }
+      ]
+    },
+    {
+      "chapter_index": 42,
+      "chapter_title": "Forensic Data Analytics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Forensic Data Lifecycle from Acquisition to Reporting"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Data Completeness, Accuracy, and Reconciliation of Extracts"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Analytics Tools including SQL, Python, R, ACL, and IDEA"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Benford's Law First Digit and Second Digit Testing"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Duplicate, Gap, Sequence, and Outlier Testing"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Journal Entry Analytics for Unusual Postings"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Vendor, Payroll, and Expense Analytics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Employee to Vendor Matching and Entity Resolution"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Clustering, Anomaly Detection, and Supervised Learning"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Model Validation, Explainability, and False Positive Management"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Network and Link Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Text Analytics and Natural Language Processing"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Continuous Controls Monitoring and Dashboards"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Legal and Privacy Limits on Data Analysis"
+        }
+      ]
+    },
+    {
+      "chapter_index": 43,
+      "chapter_title": "Digital Forensics and Electronic Evidence",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Principles and Standards for Digital Evidence Handling"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Evidence Preservation and Legal Hold"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Forensic Imaging, Write Blocking, and Hash Validation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Chain of Custody Documentation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "File Systems, Metadata, and Deleted Data Recovery"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Email, Messaging, and Collaboration Platform Forensics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mobile Device and Cloud Forensics"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Anti Forensics, Encryption, and Data Destruction Detection"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Electronic Discovery Reference Model and Technology Assisted Review"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Questioned Document Examination"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Data Privacy and Cross Border Transfer Constraints"
+        }
+      ]
+    },
+    {
+      "chapter_index": 44,
+      "chapter_title": "Fraud Examination and Investigation Methodology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Predication, Allegation Intake, and Hotline Triage"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Fraud Examination Methodology and Theory of the Case"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Investigation Planning and Scope"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Evidence Collection and Document Review Strategy"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Public Records, Open Source Intelligence, and Background Research"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Following the Money through Bank, Credit, and Tax Records"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Surveillance and Covert Investigative Techniques"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Privileged Investigations and Working with Counsel"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Board and Audit Committee Investigations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Employment Law and Cross Border Investigation Constraints"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Working with Law Enforcement and Prosecutors"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Remediation, Discipline, and Loss Recovery"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Investigative Reporting and Case Documentation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 45,
+      "chapter_title": "Interviewing and Interrogation",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Interview Planning and Preparation"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Rapport Building and Question Typology"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Cognitive Interview and PEACE Model Approaches"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Reid Technique and Its Criticisms"
+        },
+        {
+          "item_index": 5,
+          "item_title": "False Confession Risk and Ethical Safeguards"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deception Indicators and Limits of Lie Detection"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Interviewing Witnesses, Whistleblowers, and Suspects"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Upjohn Warnings and Legal Constraints"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Documenting Interviews and Obtaining Written Statements"
+        }
+      ]
+    },
+    {
+      "chapter_index": 46,
+      "chapter_title": "Financial Tracing, Net Worth Methods, and Asset Recovery",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Direct versus Indirect Methods of Proof"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Net Worth Method"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Expenditures and Sources and Applications of Funds Methods"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bank Deposits Method"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Specific Items Method"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lifestyle Analysis"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Tracing Commingled Funds and Lowest Intermediate Balance Rule"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Separate versus Marital Property Tracing"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Hidden Asset Detection and Asset Searches"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nominees, Trusts, and Offshore Structures"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Beneficial Ownership Registers and Transparency Regimes"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Freezing Orders, Receiverships, and Asset Forfeiture"
+        },
+        {
+          "item_index": 13,
+          "item_title": "International Asset Recovery"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Fraudulent Transfer Analysis and Badges of Fraud"
+        }
+      ]
+    },
+    {
+      "chapter_index": 47,
+      "chapter_title": "Insolvency and Bankruptcy Forensics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bankruptcy Fraud Schemes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Preference and Fraudulent Transfer Actions"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Solvency Analysis Tests"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Trustee, Examiner, and Receiver Investigations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Ponzi Scheme Receiverships and Clawback Methodologies"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cross Border Insolvency Frameworks"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Director Liability and Fiduciary Duties near Insolvency"
+        }
+      ]
+    },
+    {
+      "chapter_index": 48,
+      "chapter_title": "Money Laundering Typologies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Placement, Layering, and Integration"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Structuring and Smurfing"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Shell Companies and Complex Ownership Structures"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cash Intensive Business Laundering"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Trade Based Money Laundering"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real Estate, Luxury Goods, and Art Market Laundering"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Casino and Money Service Business Risks"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Informal Value Transfer Systems"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Correspondent Banking and Professional Enablers"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Terrorist and Proliferation Financing"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sanctions Evasion Typologies"
+        }
+      ]
+    },
+    {
+      "chapter_index": 49,
+      "chapter_title": "Anti Money Laundering and Sanctions Compliance",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Bank Secrecy Act and USA PATRIOT Act"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Anti Money Laundering Act and Beneficial Ownership Reporting Regimes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "European Union AML Directives and AML Authority"
+        },
+        {
+          "item_index": 4,
+          "item_title": "UK Proceeds of Crime Act and Money Laundering Regulations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "FATF Recommendations and Mutual Evaluations"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Risk Based AML Program Elements"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Know Your Customer and Customer Due Diligence"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Enhanced Due Diligence and Politically Exposed Persons"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Transaction Monitoring and Alert Investigation"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Suspicious Activity and Currency Transaction Reporting"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Sanctions Programs and Screening Controls"
+        },
+        {
+          "item_index": 12,
+          "item_title": "AML Lookbacks, Remediation, and Independent Monitors"
+        }
+      ]
+    },
+    {
+      "chapter_index": 50,
+      "chapter_title": "Cryptoasset and Blockchain Forensics",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Blockchain Architecture and Ledger Models"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Bitcoin and Ethereum Transaction Structures"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Smart Contracts and Token Standards"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Wallets, Exchanges, and Custody Models"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Address Clustering and Transaction Graph Analysis"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Blockchain Analytics Platforms and Workflows"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Mixers, Privacy Coins, and Cross Chain Bridges"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Decentralized Finance Exploits and Rug Pulls"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pig Butchering and Romance Investment Scams"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Exchange and Lender Collapses"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Ransomware Payment Tracing"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Seizure and Recovery of Digital Assets"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Crypto Regulation including MiCA and Travel Rule"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Valuation of Crypto Assets in Disputes"
+        }
+      ]
+    },
+    {
+      "chapter_index": 51,
+      "chapter_title": "Cyber Enabled and Payment Fraud",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Business Email Compromise"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Phishing and Social Engineering"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Account Takeover and SIM Swap Fraud"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Identity Theft and Synthetic Identity Fraud"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Card Not Present and Ecommerce Fraud"
+        },
+        {
+          "item_index": 6,
+          "item_title": "ACH, Wire, and Real Time Payment Fraud"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Authorized Push Payment Fraud"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Deepfake and Generative AI Enabled Fraud"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Insider Threat and Data Exfiltration"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Cyber Incident Loss Quantification and Insurance Claims"
+        }
+      ]
+    },
+    {
+      "chapter_index": 52,
+      "chapter_title": "Securities and Investment Fraud",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Ponzi and Pyramid Schemes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Advance Fee and Affinity Fraud"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Offering Frauds and Boiler Rooms"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Insider Trading Theories and Detection"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Market Manipulation including Pump and Dump, Spoofing, and Wash Trades"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Front Running, Churning, and Rogue Trading"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Benchmark and Foreign Exchange Manipulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Private Fund Valuation and Fee Abuse"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Forensic Analysis of Trading Data"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Securities Class Actions and Fraud on the Market"
+        }
+      ]
+    },
+    {
+      "chapter_index": 53,
+      "chapter_title": "Banking, Insurance, Healthcare, and Public Sector Fraud",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Commercial Loan Fraud and Collateral Schemes"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Mortgage Fraud for Profit and for Property"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Trade Finance and Letter of Credit Fraud"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Bank Insider Abuse"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Insurance Claims, Premium, and Agent Fraud"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Special Investigation Unit Practices and Analytics"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Healthcare Billing Fraud including Upcoding and Unbundling"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Healthcare Kickbacks, False Claims Act, and Qui Tam Actions"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Pandemic Relief, Grant, and Government Program Fraud"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Nonprofit and Charity Fraud"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Elder Financial Exploitation"
+        }
+      ]
+    },
+    {
+      "chapter_index": 54,
+      "chapter_title": "Tax Fraud and Tax Investigations",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Tax Evasion, Avoidance, and Planning Distinctions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Unreported Income and False Deduction Schemes"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Payroll and Employment Tax Fraud"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Sales Tax and VAT Fraud including Carousel Schemes"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Customs Duty Evasion"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Abusive Tax Shelters and Promoter Schemes"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Transfer Pricing Risk and Manipulation"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Offshore Reporting under FATCA, FBAR, and Common Reporting Standard"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Criminal Tax Investigation Process and Methods of Proof"
+        }
+      ]
+    },
+    {
+      "chapter_index": 55,
+      "chapter_title": "Regulatory Enforcement and Corporate Accountability",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "SEC Enforcement Process, Wells Notices, and Remedies"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Accounting and Auditing Enforcement Releases"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Sarbanes Oxley Certification and Internal Control Requirements"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Clawback Rules for Erroneously Awarded Compensation"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Whistleblower Programs and Protections across Jurisdictions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "DOJ Corporate Enforcement and Self Disclosure Policies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Evaluation of Corporate Compliance Programs"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Deferred and Nonprosecution Agreements and Monitorships"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Federal Sentencing Guidelines for Organizations"
+        },
+        {
+          "item_index": 10,
+          "item_title": "PCAOB Inspections and Enforcement"
+        },
+        {
+          "item_index": 11,
+          "item_title": "United Kingdom SFO, FCA, and FRC Enforcement"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Responding to Subpoenas and Regulatory Inquiries"
+        }
+      ]
+    },
+    {
+      "chapter_index": 56,
+      "chapter_title": "Litigation Support and Damages Methodology",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Role of the Damages Expert and Engagement Types"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Legal Basis of Damages in Contract, Tort, Statute, and Equity"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Causation and Liability versus Damages"
+        },
+        {
+          "item_index": 4,
+          "item_title": "But For Scenario Construction"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Lost Profits Methods including Before and After and Yardstick"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Cost Behavior, Incremental Costs, and Mitigation"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Discounting, Prejudgment Interest, and Tax Effects"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Lost Business Value and Diminution in Value"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Reasonable Royalty and Intellectual Property Damages"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Unjust Enrichment and Disgorgement of Profits"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Rebuttal and Critique of Opposing Damages Analyses"
+        }
+      ]
+    },
+    {
+      "chapter_index": 57,
+      "chapter_title": "Damages in Specific Disputes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Personal Injury and Wrongful Death Economic Loss"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Employment Litigation and Wage and Hour Claims"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Construction Delay and Disruption Claims"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Eichleay, Measured Mile, and Total Cost Methods"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Business Interruption and Extra Expense Insurance Claims"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Securities Litigation Damages and Event Studies"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Antitrust Overcharge and Lost Profit Damages"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Class Certification and Damages Methodology Requirements"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Shareholder, Partner, and Joint Venture Disputes"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Dissenting Shareholder and Appraisal Proceedings"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Matrimonial Income, Lifestyle, and Support Analysis"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Professional Liability and Malpractice Damages"
+        }
+      ]
+    },
+    {
+      "chapter_index": 58,
+      "chapter_title": "Business Valuation for Disputes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Standards of Value and Premises of Value"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Valuation Standards and Engagement Types"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Income Approach including Discounted Cash Flow and Capitalization of Earnings"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Cost of Capital including CAPM, Build Up Method, and WACC"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Market Approach using Guideline Companies and Transactions"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Asset Based Approach and Adjusted Net Asset Value"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Normalization Adjustments"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Discounts and Premiums for Marketability, Minority Interest, and Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Valuation of Intangible Assets and Intellectual Property"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Valuation of Professional Practices and Personal Goodwill"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Tax Affecting Pass Through Entities"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Option Pricing and Waterfall Allocation"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Valuation of Distressed Businesses"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Common Valuation Errors and Daubert Challenges"
+        }
+      ]
+    },
+    {
+      "chapter_index": 59,
+      "chapter_title": "Forensic Due Diligence and Transaction Disputes",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Financial Due Diligence Scope and Workstreams"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Quality of Earnings Analysis"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Net Working Capital, Net Debt, and Debt Like Items"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Integrity Due Diligence and Third Party Risk Management"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Anticorruption and Sanctions Due Diligence"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Purchase Price Adjustment Disputes and Expert Determination"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Earnout Disputes and Representations and Warranties Claims"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Royalty, License, and Contract Compliance Audits"
+        }
+      ]
+    },
+    {
+      "chapter_index": 60,
+      "chapter_title": "Expert Reports, Testimony, and Courtroom Practice",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Expert Report Requirements under Rule 26"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Structuring Opinions, Bases, Assumptions, and Limitations"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Demonstrative Exhibits and Summary Schedules"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Rebuttal and Supplemental Reports"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Working with Attorneys and Discoverability of Drafts"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Deposition Preparation and Testimony"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Direct and Cross Examination Techniques"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Daubert Hearings and Admissibility Challenges"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Ethics, Independence, and Compensation of Experts"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Expert Testimony in International Arbitration"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Concurrent Expert Evidence and Court Appointed Experts"
+        },
+        {
+          "item_index": 12,
+          "item_title": "Peer Review and Mock Examination Practice"
+        }
+      ]
+    },
+    {
+      "chapter_index": 61,
+      "chapter_title": "Landmark Fraud and Financial Crime Case Studies",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Enron and Special Purpose Entity Abuse"
+        },
+        {
+          "item_index": 2,
+          "item_title": "WorldCom and Capitalization of Operating Expenses"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Waste Management and Depreciation Estimate Manipulation"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Parmalat and Falsified Bank Confirmations"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Satyam Fabricated Cash and Revenue"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Lehman Brothers and Repo 105 Transactions"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Toshiba Percentage of Completion Overstatement"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Wirecard and Third Party Acquirer Fabrication"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Luckin Coffee Fabricated Sales"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Carillion Contract Accounting and Supplier Finance"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Madoff Investment Securities Ponzi Scheme"
+        },
+        {
+          "item_index": 12,
+          "item_title": "FTX and Customer Fund Commingling"
+        },
+        {
+          "item_index": 13,
+          "item_title": "Siemens, Petrobras, and 1MDB Corruption Matters"
+        },
+        {
+          "item_index": 14,
+          "item_title": "Danske Bank and HSBC Money Laundering Failures"
+        },
+        {
+          "item_index": 15,
+          "item_title": "Cross Case Lessons on Governance, Incentives, and Audit Failure"
+        }
+      ]
+    },
+    {
+      "chapter_index": 62,
+      "chapter_title": "Emerging Technology and Forensic Practice Management",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Artificial Intelligence in Fraud Detection"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Generative AI for Document Review and Investigation Support"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Deepfake and Synthetic Media Evidence Authentication"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Explainable AI, Model Risk, and Bias"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Robotic Process Automation and Continuous Assurance"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Real Time and Digital Financial Reporting"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Practice Models and Engagement Management"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Workpaper Documentation and Quality Control"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Fee Arrangements and Professional Liability Management"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Certification Pathways including CFE, CFF, CPA, ACCA, CAMS, and ABV"
+        }
+      ]
+    },
+    {
+      "chapter_index": 63,
+      "chapter_title": "Capstone Integrative Practicums",
+      "items": [
+        {
+          "item_index": 1,
+          "item_title": "Multiple Entity Consolidation with Complex Intercompany Transactions"
+        },
+        {
+          "item_index": 2,
+          "item_title": "Restatement Analysis and Forensic Review of Financial Statements"
+        },
+        {
+          "item_index": 3,
+          "item_title": "Full Cycle Fraud Investigation from Allegation to Report"
+        },
+        {
+          "item_index": 4,
+          "item_title": "Procure to Pay Forensic Data Analytics Project"
+        },
+        {
+          "item_index": 5,
+          "item_title": "Asset Tracing and Net Worth Reconstruction"
+        },
+        {
+          "item_index": 6,
+          "item_title": "Anti Money Laundering Investigation and Suspicious Activity Narrative"
+        },
+        {
+          "item_index": 7,
+          "item_title": "Cryptoasset Tracing Exercise"
+        },
+        {
+          "item_index": 8,
+          "item_title": "Economic Damages Expert Report and Rebuttal"
+        },
+        {
+          "item_index": 9,
+          "item_title": "Business Valuation in a Shareholder Dispute"
+        },
+        {
+          "item_index": 10,
+          "item_title": "Forensic Due Diligence on an Acquisition Target"
+        },
+        {
+          "item_index": 11,
+          "item_title": "Mock Deposition and Trial Testimony"
+        }
+      ]
+    }
+  ]
+}
